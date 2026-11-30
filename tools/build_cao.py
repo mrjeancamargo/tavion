@@ -169,6 +169,7 @@ COURSES = []
 for c in DATA["courses"]:
     if not c["offered2027"]: continue
     c = dict(c)
+    c["title"] = c["title"].replace("`", "'"); c["campus"] = c["campus"].replace("`", "'")
     c["area"] = area_of(c); c["county"] = county_of(c)
     c["slug"] = f'{c["code"].lower()}-{slugify(c["title"])[:60].strip("-")}-{COL[c["college"]][1]}.html'
     c["note"] = " | ".join(x for x in c["note"].split(" | ") if x and x.strip() != c["title"] and not x.endswith(" Campus") and x != c["campus"])
@@ -178,10 +179,10 @@ BY_CODE = {c["code"]: c for c in COURSES}
 NONPORT = [c for c in COURSES if c["lp"] and c["lp"]["value"] and c["lp"]["value"] <= 625 and not c["lp"]["test"]]  # Leaving Cert points only
 
 app = App("cao", "CAO Points", "🎓", None, "#4338ca",
-          [("./", "Calculator"), ("points-table.html", "Points table"), ("colleges.html", "Colleges"), ("subjects.html", "Courses by subject"),
+          [("./", "Calculator"), ("points-table.html", "Points table"), ("colleges.html", "Colleges"), ("subjects.html", "Courses by subject"), ("careers.html", "Careers"),
            ("courses-by-points.html", "By points"), ("dates-2027.html", "Dates 2027"), ("hear-dare.html", "HEAR & DARE"), ("faq.html", "FAQ")],
           ('<a href="./">CAO points calculator</a><a href="points-table.html">CAO points table</a><a href="all-courses.html">All 2027 courses</a><a href="colleges.html">Colleges</a>'
-           '<a href="counties.html">By county</a><a href="subjects.html">By subject</a><a href="courses-by-points.html">By points</a><a href="points-changes-2026.html">2026 points changes</a>'
+           '<a href="counties.html">By county</a><a href="subjects.html">By subject</a><a href="careers.html">By career</a><a href="courses-by-points.html">By points</a><a href="points-changes-2026.html">2026 points changes</a>'
            '<a href="dates-2027.html">CAO dates 2027</a><a href="hear-dare.html">HEAR &amp; DARE</a><a href="medicine-hpat.html">Medicine &amp; HPAT</a><a href="portfolio-courses.html">Portfolio courses</a>'
            '<a href="qqi-fet.html">QQI FET points</a><a href="faq.html">FAQ</a>'),
           SRC, None, "Free CAO points calculator – see your points and the courses they could get you:", "Doing the Leaving Cert in 2027? Send this to a friend (or a parent).", "cao",
@@ -257,6 +258,7 @@ def build_index():
 <h2>Find courses</h2>
 <div class="chip-list">{"".join(f'<a href="subject-{k}.html">{v[1]} {v[0]}</a>' for k, v in AREAS.items())}</div>
 <div class="chip-list">{"".join(f'<a href="courses-with-{n}-points.html">{n} points</a>' for n in BANDS)}</div>
+<div class="chip-list">{"".join(f'<a href="career-{k}.html">{CAREER_INFO[k][1]} {CAREER_INFO[k][0]}</a>' for k in list(CAREER_COURSES)[:16])}<a href="careers.html">All careers →</a></div>
 <div class="cta"><h2>CAO closes 1 February 2027</h2><p>Apply by 20 January 2027 for the €35 discounted fee.</p><a class="btn" href="dates-2027.html">All 2027 CAO dates</a></div>"""
     ld = {"@context": "https://schema.org", "@type": "WebApplication", "name": "CAO Points Calculator Ireland", "url": app.BASE, "applicationCategory": "EducationalApplication",
           "operatingSystem": "Any", "isAccessibleForFree": True, "inLanguage": "en-IE", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
@@ -399,7 +401,7 @@ def build_course_pages():
 {('<h2>Lower-points routes in</h2><p>If you miss out, these related courses needed fewer points in 2026. Many Level 7 and 6 courses let you move on to a Level 8 degree.</p>' + ctable(lower)) if lower else ''}
 {('<h2>More ' + low(area[0]) + ' at ' + col[0] + '</h2>' + ctable(same_col, college=False)) if same_col else ''}
 <div class="cta"><h2>See every course your points could get</h2><p>Enter your grades – we'll list 10–15 courses within reach.</p><a class="btn" href="./">Open the CAO calculator</a></div>
-<div class="chip-list"><a href="subject-{c['area']}.html">{area[1]} All {low(area[0])}</a><a href="county-{slugify(c['county'])}.html">Courses in {c['county']}</a><a href="college-{col[1]}.html">{col[0]}</a><a href="dates-2027.html">CAO dates 2027</a></div>"""
+<div class="chip-list">{(f'<a href="career-{CAREER_OF[c["code"]]}.html">{CAREER_INFO[CAREER_OF[c["code"]]][1]} All {low(CAREER_INFO[CAREER_OF[c["code"]]][0])} courses</a>') if c["code"] in CAREER_OF else ''}<a href="subject-{c['area']}.html">{area[1]} All {low(area[0])}</a><a href="county-{slugify(c['county'])}.html">Courses in {c['county']}</a><a href="college-{col[1]}.html">{col[0]}</a><a href="dates-2027.html">CAO dates 2027</a></div>"""
         title = f"{c['code']} {c['title']} – {col[0]} CAO Points 2026" + (f": {show(p26.get('r1'))}" if p26.get("r1") else "")
         desc = (f"CAO points for {c['code']} {c['title']} at {DATA['colleges'][c['college']]}: {show(p26.get('r1'))} points in 2026 Round 1"
                 + (f", {show(p25.get('r1'))} in 2025" if p25.get("r1") else "") + f". {level_name(c)}, {c['county']}. Entry requirements, points history and similar courses for 2027.")
@@ -528,6 +530,7 @@ def build_subjects():
                  sources=("courses", "pts"), cross=CROSS, priority="0.8")
     body = f"""<p class="lead">CAO courses for 2027 grouped by area, with the 2026 points range.</p>
 {table(["Area", "Courses", "2026 points"], rows)}
+<p>Looking for a specific job? <a href="careers.html">CAO points by career →</a> (nursing, physio, primary teaching, law and more)</p>
 <div class="ad" data-slot="content"></div>"""
     app.page("subjects.html", "CAO Courses by Subject 2027 – Business, Nursing, Computing, Engineering & More",
              "Find CAO courses by subject: business, computing, engineering, medicine and nursing, teaching, law, science, arts, design and more, with 2026 points.",
@@ -604,6 +607,149 @@ def build_all_and_changes():
     app.page("points-changes-2026.html", "CAO Points 2026 – Biggest Rises and Falls vs 2025",
              f"CAO 2026 Round 1 points compared with 2025: {rise} courses rose and {fall} fell. The biggest risers, fallers and the highest-points courses.",
              body, crumbs=[("CAO points", "./"), ("2026 changes", None)], h1="CAO points 2026: what went up and down", sources=("pts",), cross=CROSS, priority="0.8")
+
+# ---------- Career pages (one per job people search for: "nursing points", "physio points"...) ----------
+# (slug, name, icon, group, include regex on title, exclude regex or None, one-line intro)
+CAREERS = [
+    ("nursing", "Nursing", "🩺", "Health", r"nursing", r"dental|veterinary", "Every nursing degree on the CAO: general, mental health, intellectual disability and children's nursing, across all colleges."),
+    ("general-nursing", "General Nursing", "🩺", "Health", r"general nursing", r"children", "General nursing degrees on the CAO, the most popular route into nursing in Ireland."),
+    ("mental-health-nursing", "Mental Health Nursing", "🩺", "Health", r"mental health nursing", None, "Mental health (psychiatric) nursing degrees on the CAO."),
+    ("intellectual-disability-nursing", "Intellectual Disability Nursing", "🩺", "Health", r"intellectual disability nursing", None, "Intellectual disability nursing degrees on the CAO."),
+    ("childrens-nursing", "Children's Nursing", "🩺", "Health", r"children.s and general nursing", None, "Integrated children's and general nursing degrees on the CAO – you qualify in both."),
+    ("midwifery", "Midwifery", "🤱", "Health", r"midwif", None, "Midwifery degrees on the CAO."),
+    ("physiotherapy", "Physiotherapy", "💪", "Health", r"physiotherap", None, "Physiotherapy degrees on the CAO – among the highest-points health courses."),
+    ("pharmacy", "Pharmacy", "💊", "Health", r"^pharmacy( -|$)", None, "Pharmacy degrees on the CAO (the route to becoming a pharmacist)."),
+    ("pharmacy-technician", "Pharmacy Technician", "💊", "Health", r"pharmacy technician", None, "Pharmacy technician courses on the CAO – a shorter, lower-points route into pharmacy work."),
+    ("dentistry", "Dentistry", "🦷", "Health", r"^dentistry|^dental science", None, "Dentistry degrees on the CAO (the route to becoming a dentist)."),
+    ("dental-nursing", "Dental Nursing & Hygiene", "🦷", "Health", r"dental (nursing|hygiene|technology)", None, "Dental nursing, dental hygiene and dental technology courses on the CAO."),
+    ("veterinary", "Veterinary Medicine", "🐾", "Health", r"veterinary medicine", None, "Veterinary medicine degrees on the CAO (the route to becoming a vet)."),
+    ("veterinary-nursing", "Veterinary Nursing", "🐾", "Health", r"veterinary nursing", None, "Veterinary nursing courses on the CAO."),
+    ("occupational-therapy", "Occupational Therapy", "🧩", "Health", r"occupational therap", None, "Occupational therapy degrees on the CAO."),
+    ("speech-and-language-therapy", "Speech and Language Therapy", "🗣️", "Health", r"speech", None, "Speech and language therapy degrees on the CAO."),
+    ("radiography", "Radiography", "🩻", "Health", r"radiog|radiation therap", None, "Radiography and radiation therapy degrees on the CAO."),
+    ("paramedic", "Paramedic Studies", "🚑", "Health", r"paramedic|pre-hospital", None, "Paramedic and pre-hospital care courses on the CAO."),
+    ("nutrition-and-dietetics", "Nutrition & Dietetics", "🥗", "Health", r"dietetic|nutrition", None, "Human nutrition, dietetics and food science courses on the CAO."),
+    ("biomedical-science", "Biomedical Science", "🔬", "Health", r"biomedical science|medical science", None, "Biomedical and medical science courses on the CAO."),
+    ("primary-teaching", "Primary Teaching", "🍎", "Teaching", r"primary teaching", r"post primary", "Primary teaching (B.Ed) degrees on the CAO, including the Gaeltacht-applicant courses."),
+    ("secondary-teaching", "Secondary Teaching", "📚", "Teaching", r"second level|post primary|concurrent teacher|teacher education|\(with education\)|science education|mathematics education|physical education|education - gaeilge|education \(art|education \(design|education, home", r"primary teaching|early", "Courses on the CAO that qualify you to teach at second level (concurrent teacher education)."),
+    ("early-childhood", "Early Childhood Education", "🧸", "Teaching", r"early child|early years|early education", None, "Early childhood care and education (ECCE) courses on the CAO."),
+    ("psychology", "Psychology", "🧠", "Social", r"psycholog", None, "Psychology courses on the CAO, including joint degrees."),
+    ("social-work", "Social Work", "🤝", "Social", r"social work", None, "Social work degrees on the CAO."),
+    ("social-care", "Social Care", "🤝", "Social", r"social care", None, "Social care courses on the CAO."),
+    ("criminology", "Criminology", "⚖️", "Social", r"criminolog|criminal justice", None, "Criminology and criminal justice courses on the CAO."),
+    ("law", "Law", "⚖️", "Business & law", r"\blaw\b|\bllb\b|\bbcl\b|legal studies", None, "Law degrees on the CAO – LLB, BCL and law with business, languages or criminology."),
+    ("accounting", "Accounting", "📊", "Business & law", r"accounting|accountancy", None, "Accounting courses on the CAO."),
+    ("finance", "Finance & Actuarial", "💶", "Business & law", r"financ|actuar", None, "Finance, financial maths and actuarial courses on the CAO."),
+    ("marketing", "Marketing", "📣", "Business & law", r"marketing", None, "Marketing courses on the CAO."),
+    ("computer-science", "Computer Science & Software", "💻", "Computing & engineering", r"computer science|software|computing", r"psycholog", "Computer science, software development and computing courses on the CAO."),
+    ("cybersecurity", "Cybersecurity", "🔐", "Computing & engineering", r"cyber ?security", None, "Cybersecurity courses on the CAO."),
+    ("data-science-ai", "Data Science & AI", "🤖", "Computing & engineering", r"data science|data analytics|artificial intelligence|\bAI\b|machine learning", None, "Data science, analytics and artificial intelligence courses on the CAO."),
+    ("civil-engineering", "Civil Engineering", "🌉", "Computing & engineering", r"civil eng", None, "Civil engineering courses on the CAO."),
+    ("mechanical-engineering", "Mechanical Engineering", "⚙️", "Computing & engineering", r"mechanical", None, "Mechanical engineering courses on the CAO."),
+    ("electrical-engineering", "Electrical & Electronic Engineering", "⚡", "Computing & engineering", r"electrical|electronic", None, "Electrical and electronic engineering courses on the CAO."),
+    ("biomedical-engineering", "Biomedical Engineering", "🦾", "Computing & engineering", r"biomedical eng", None, "Biomedical engineering courses on the CAO."),
+    ("aviation", "Aviation & Aerospace", "✈️", "Computing & engineering", r"aviation|aeronaut|aerospace|pilot", None, "Aviation, aerospace and aircraft courses on the CAO."),
+    ("architecture", "Architecture", "🏛️", "Construction", r"architect", r"furniture",  "Architecture and architectural technology courses on the CAO."),
+    ("quantity-surveying", "Quantity Surveying", "📐", "Construction", r"quantity surv", None, "Quantity surveying courses on the CAO."),
+    ("construction-management", "Construction Management", "🏗️", "Construction", r"construction manage|construction project", None, "Construction management courses on the CAO."),
+    ("forensic-science", "Forensic Science", "🧪", "Science", r"forensic", None, "Forensic science courses on the CAO."),
+    ("environmental-science", "Environmental Science", "🌱", "Science", r"environment", r"outdoor",  "Environmental science and sustainability courses on the CAO."),
+    ("agriculture", "Agriculture", "🚜", "Science", r"agri", None, "Agriculture and agricultural science courses on the CAO."),
+    ("sport-science", "Sport & Exercise Science", "🏃", "Sport & hospitality", r"sport|exercise", None, "Sport, exercise and physical education courses on the CAO."),
+    ("culinary-and-hospitality", "Culinary Arts & Hospitality", "👩‍🍳", "Sport & hospitality", r"culinary|hospitality|hotel|bar management", None, "Culinary arts, hotel and hospitality management courses on the CAO."),
+    ("tourism", "Tourism", "🧳", "Sport & hospitality", r"tourism", None, "Tourism courses on the CAO."),
+    ("journalism-and-media", "Journalism & Media", "📰", "Creative", r"journalism|media", r"computing",  "Journalism, media and communications courses on the CAO."),
+    ("film", "Film & TV", "🎬", "Creative", r"\bfilm|television|\btv\b", None, "Film, television and screen courses on the CAO."),
+    ("game-design-and-animation", "Game Design & Animation", "🎮", "Creative", r"\bgame|animation|visual effects", None, "Game design, game development and animation courses on the CAO."),
+    ("music", "Music", "🎵", "Creative", r"music", None, "Music courses on the CAO."),
+    ("drama-and-acting", "Drama & Acting", "🎭", "Creative", r"drama|acting|theatre|performance", r"jazz|sport",  "Drama, acting and theatre courses on the CAO."),
+    ("fashion", "Fashion", "👗", "Creative", r"fashion", None, "Fashion design and fashion courses on the CAO."),
+]
+CAREER_COURSES = collections.OrderedDict()
+for _s, _n, _i, _g, _inc, _exc, _intro in CAREERS:
+    _cs = [c for c in COURSES if re.search(_inc, c["title"], re.I) and not (_exc and re.search(_exc, c["title"], re.I))]
+    if len(_cs) >= 3: CAREER_COURSES[_s] = _cs
+CAREER_INFO = {s: (n, i, g, intro) for s, n, i, g, _a, _b, intro in CAREERS if s in CAREER_COURSES}
+CAREER_OF = {}   # course code -> most specific career (fewest courses wins)
+for _s in sorted(CAREER_COURSES, key=lambda s: -len(CAREER_COURSES[s])):
+    for _c in CAREER_COURSES[_s]: CAREER_OF[_c["code"]] = _s
+
+def lc(v): return v["value"] if v and v["value"] and v["value"] <= 625 and not v["aqa"] and not v["test"] else None
+def nice(t): return t.replace("`", "'")
+
+def build_careers():
+    hub = collections.OrderedDict()
+    for s, cs in CAREER_COURSES.items():
+        name, icon, group, intro = CAREER_INFO[s]
+        l8 = sort_pts([c for c in cs if c["level"] == 8]); l76 = sort_pts([c for c in cs if c["level"] != 8])
+        vals, lv = summary_stats(cs)
+        v8 = [lc(c["lp"]) for c in l8 if c["ly"] == PY and lc(c["lp"])]
+        v76 = [lc(c["lp"]) for c in l76 if c["ly"] == PY and lc(c["lp"])]
+        cols = sorted({COL[c["college"]][0] for c in cs})
+        diffs = [lc(pp(c["points"]["2026"]["r1"])) - lc(pp(c["points"]["2025"]["r1"])) for c in cs
+                 if c["points"].get("2026", {}).get("r1") and c["points"].get("2025", {}).get("r1")
+                 and lc(pp(c["points"]["2026"]["r1"])) and lc(pp(c["points"]["2025"]["r1"]))]
+        ok8 = [c for c in l8 if c["ly"] == PY and lc(c["lp"])]
+        ok76 = [c for c in l76 if c["ly"] == PY and lc(c["lp"])]
+        hi8 = ok8[0] if ok8 else None
+        lo8 = ok8[-1] if ok8 else None
+        med = sorted(v8)[len(v8) // 2] if v8 else None
+        tested = [c for c in cs if (c["lp"] and c["lp"]["test"]) or any(t in ("Portfolio", "Audition", "Interview") for t in c["tags"]) or any("HPAT" in t for t in c["tags"])]
+        aqa = [c for c in cs if c["lp"] and c["lp"]["aqa"]]
+        nm = lambda c: nice(c["code"] + " " + c["title"])
+        facts = [f"<strong>{len(cs)} {low(name)} courses</strong> on the CAO for 2027 at <strong>{len(cols)} colleges</strong> (" + ", ".join(f"{n} at Level {l}" for l, n in sorted(lv.items(), reverse=True)) + ")."]
+        if v8: facts.append(f"Level 8 points in 2026 Round 1: from <strong>{min(v8)}</strong> to <strong>{max(v8)}</strong>" + (f", with half at <strong>{med}</strong> or less." if len(v8) > 2 else "."))
+        if hi8 and lo8 and hi8 is not lo8: facts.append(f"Highest: {course_link(hi8, nm(hi8))} at {COL[hi8['college']][0]} ({hi8['lp']['raw']}). Lowest Level 8: {course_link(lo8, nm(lo8))} at {COL[lo8['college']][0]} ({lo8['lp']['raw']}).")
+        if v76: facts.append(f"Lower-points route: Level 7/6 courses needed from <strong>{min(v76)}</strong> points in 2026 – many let you progress to a Level 8 degree.")
+        avg = up = dn = 0
+        if len(diffs) >= 2:
+            avg = sum(diffs) / len(diffs); up = sum(d > 0 for d in diffs); dn = sum(d < 0 for d in diffs)
+            facts.append(f"2026 vs 2025: points went <strong>{'up' if avg > 0 else 'down' if avg < 0 else 'nowhere'}</strong> on average ({avg:+.0f}) – {up} rose, {dn} fell, {len(diffs) - up - dn} unchanged.")
+        if tested: facts.append(f"{len(tested)} of these courses use a test, interview, portfolio or HPAT – check the official course page.")
+        if aqa: facts.append(f"{len(aqa)} took all qualified applicants (AQA) in their latest round – if you met the entry requirements you got an offer.")
+        trend = [[course_link(c, nm(c)), COL[c["college"]][0]] + [show(c["points"].get(y, {}).get("r1")) for y in ("2023", "2024", "2025", "2026")] for c in sort_pts(cs)]
+        sibs = [x for x in CAREER_COURSES if x != s and CAREER_INFO[x][2] == group][:8]
+        faqs = []
+        if v8: faqs.append((f"How many points do you need for {low(name)}?", f"In 2026 Round 1, Level 8 {low(name)} courses needed between {min(v8)} and {max(v8)} points" + (f" (half needed {med} or less)" if len(v8) > 2 else "") + ". Points for 2027 will be set by demand when offers are made in August 2027."))
+        if lo8: faqs.append((f"What is the lowest-points {low(name)} degree?", f"{nm(lo8)} at {DATA['colleges'][lo8['college']]}: {lo8['lp']['raw']} points in 2026 Round 1." + (f" Level 7/6 courses started from {min(v76)} points." if v76 else "")))
+        elif ok76: faqs.append((f"What is the lowest-points {low(name)} course?", f"{nm(ok76[-1])} at {DATA['colleges'][ok76[-1]['college']]}: {ok76[-1]['lp']['raw']} points in 2026 Round 1."))
+        if hi8 and len(v8) > 1: faqs.append((f"Which {low(name)} course needs the most points?", f"{nm(hi8)} at {DATA['colleges'][hi8['college']]}: {hi8['lp']['raw']} points in 2026 Round 1."))
+        faqs.append((f"Where can you study {low(name)} in Ireland?", f"{len(cs)} CAO courses at: " + ", ".join(cols) + "."))
+        if len(diffs) >= 2: faqs.append((f"Did {low(name)} points go up in 2026?", f"On average they went {'up' if avg > 0 else 'down' if avg < 0 else 'nowhere'} by {abs(avg):.0f} points compared with 2025: {up} courses rose, {dn} fell."))
+        faqs.append(("Will I need the same points in 2027?", "Not exactly – points change every year with the number of applicants and places. Use 2026 as a guide and list courses above and below your expected points in your genuine order of preference."))
+        body = f"""<p class="lead">{intro} 2026 points, the trend since 2023, and the lowest-points routes in.</p>
+<p class="updated">CAO points {PY} · 2027 course list · Checked {CHECKED}</p>
+{key_facts(facts)}
+<div class="ad" data-slot="content"></div>
+{('<h2>Level 8 ' + low(name) + ' degrees (highest points first)</h2>' + ctable(l8)) if l8 else ''}
+{('<h2>Level 7 and 6 ' + low(name) + ' courses</h2><p>Lower points, and often a route on to a Level 8 degree.</p>' + ctable(l76)) if l76 else ''}
+{POINTS_NOTE}
+<h2>{name} points 2023–2026</h2>
+{table(["Course", "College", "2023", "2024", "2025", "2026"], trend)}
+<div class="cta"><h2>Could your points get you into {low(name)}?</h2><p>Enter your grades – we'll show your points and the courses within reach.</p><a class="btn" href="./">Open the CAO calculator</a></div>
+<h2>{name} FAQ</h2>
+{faq_html(faqs)}
+{('<h2>Related careers</h2><div class="chip-list">' + "".join(f'<a href="career-{x}.html">{CAREER_INFO[x][1]} {CAREER_INFO[x][0]}</a>' for x in sibs) + '</div>') if sibs else ''}
+<div class="chip-list"><a href="careers.html">All careers</a><a href="subjects.html">Courses by subject</a><a href="courses-by-points.html">Courses by points</a><a href="dates-2027.html">CAO dates 2027</a></div>"""
+        title = f"{name} CAO Points 2026 – All {len(cs)} {name} Courses in Ireland (2027)"
+        desc = (f"{name} points for every CAO course: " + (f"Level 8 from {min(v8)} to {max(v8)} points in 2026" if v8 else f"{len(cs)} courses") +
+                (f", Level 7/6 from {min(v76)}" if v76 else "") + f". {len(cols)} colleges, points since 2023 and the lowest-points routes in.")
+        ld = {"@context": "https://schema.org", "@type": "ItemList", "name": f"{name} courses on the CAO 2027",
+              "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": app.BASE + c["slug"], "name": nice(c["title"])} for i, c in enumerate(sort_pts(cs)[:30])]}
+        srcs = ("pts_l8", "pts_l76", "courses") if l76 and l8 else (("pts_l8", "courses") if l8 else ("pts_l76", "courses"))
+        app.page(f"career-{s}.html", title, desc, body, active="Careers", jsonld=[ld, faq_ld(faqs)],
+                 crumbs=[("CAO points", "./"), ("Careers", "careers.html"), (name, None)], h1=f"{name} CAO points 2026",
+                 sources=srcs, cross=CROSS, priority="0.8",
+                 share_text=f"{name}: CAO points for every course in Ireland – " + (f"{min(v8)} to {max(v8)} in 2026" if len(v8) > 1 else "2026 points") + ":")
+        hub.setdefault(group, []).append([f'<a href="career-{s}.html">{icon} {name}</a>', str(len(cs)), f"{min(v8)}–{max(v8)}" if v8 else "–", str(min(v76)) if v76 else "–"])
+    body = f"""<p class="lead">CAO points by career: pick the job you want and see every course that leads to it, with 2026 points and the lowest-points routes in.</p>
+<p class="updated">CAO points {PY} · Checked {CHECKED}</p>
+<p>Want to be a doctor? See <a href="medicine-hpat.html">medicine and the HPAT</a> – entry works differently from 2027.</p>
+<div class="ad" data-slot="content"></div>
+""" + "".join(f"<h2>{g}</h2>" + table(["Career", "Courses", "Level 8 (2026)", "Level 7/6 from"], rows) for g, rows in hub.items())
+    app.page("careers.html", f"CAO Points by Career 2027 – Nursing, Teaching, Physio, Law & {len(CAREER_COURSES) - 4} More",
+             "CAO points by career: nursing, primary teaching, physio, pharmacy, psychology, law, engineering, computing and more – every course with 2026 points and the cheapest routes in.",
+             body, active="Careers", crumbs=[("CAO points", "./"), ("Careers", None)], h1="CAO points by career", sources=("pts", "courses"), cross=CROSS, priority="0.9")
 
 # ---------- Guides ----------
 def build_guides():
@@ -722,7 +868,7 @@ EARNING = {"mh102-arts-with-education-studies-maynooth-university.html"}
 
 if __name__ == "__main__":
     write_json()
-    build_index(); build_points_table(); build_course_pages(); build_colleges(); build_counties(); build_subjects(); build_bands(); build_all_and_changes(); build_guides()
+    build_index(); build_points_table(); build_course_pages(); build_colleges(); build_counties(); build_subjects(); build_bands(); build_careers(); build_all_and_changes(); build_guides()
     og_image(os.path.join(app.root, "og.png"), "LEAVING CERT 2027", "CAO points", "calculator", "Your points · the courses they get you", f"{len(COURSES):,} courses with 2026 points",
              "tavion.ie/cao  ·  free, no sign-up", (165, 180, 252), (67, 56, 202), (30, 25, 80))
     app.update_sitemap()

@@ -7,13 +7,13 @@
 - [Irish Take-Home Pay Calculator](https://tavion.ie/salary/): salary after income tax, USC and PRSI for 2025, 2026 and 2027 (Budget 2027); single, single parent, married one/two incomes (joint assessment), medical card USC, pension, Rent Tax Credit. Net pay per year, month, fortnight, week, day and hour.
 - [Driver Theory Test Practice](https://tavion.ie/driving/): free Irish driver theory test practice for car and motorcycle, 40-question mock exams.
 - [Irish Citizenship Calculator](https://tavion.ie/citizenship/): reckonable residence days and earliest naturalisation application date from IRP stamps.
+- [CAO Points Calculator](https://tavion.ie/cao/): Leaving Cert CAO points (maths bonus, LCVP), course finder, and a page for every 2027 CAO course with 2023-2026 points, by college, county, subject and points.
 - [Irish Rent Checker](https://tavion.ie/rent/): maximum legal rent increase (2% or CPI if lower) and earliest date, notice of termination periods and valid reasons under the 1 March 2026 rules; Rent Pressure Zone status by county and town; tenant and landlord guides with RTB sources.
 - [Work Permit Salary Checker](https://tavion.ie/work-permit/): checks a salary against Irish employment permit minimum annual remuneration from 1 March 2026 (GEP, Critical Skills, ICT, Contract for Services, care roles, graduate rates), with renewal rules and 2027 outlook.
 - [Tax Refund Checker](https://tavion.ie/tax-refund/): which Irish tax credits and reliefs you can claim back for 2022-2026 (rent, medical, dental, remote working, flat-rate expenses by job, carers, tuition) with estimates.
 - [Irish Social Welfare Rates 2027](https://tavion.ie/welfare/): Budget 2027 weekly rates for every payment (State Pension €309.30, Jobseeker's €264, Carer's €280, Disability €264), Christmas Bonus 2026, Child Benefit dates and a calculator.
 - [Irish Stamp Duty & LPT Calculator](https://tavion.ie/stamp-duty/): stamp duty (1% / 2% / 6%, new homes ex-VAT), total costs of buying a home, and Local Property Tax 2026-2027 by band and council.
 - [Bank Holidays Ireland & Leave Planner](https://tavion.ie/bank-holidays/): all Irish public holidays 2026-2030, an annual leave planner, school holiday dates 2026/27-2028/29, public holiday and annual leave rights.
-- [CAO Points Calculator](https://tavion.ie/cao/): Leaving Cert CAO points (maths bonus, LCVP), course finder, and a page for every 2027 CAO course with 2023-2026 points, by college, county, subject and points.
 - [Irish Mortgage Calculator](https://tavion.ie/mortgage/): how much you can borrow under Central Bank rules (4x FTB / 3.5x movers, 10% deposit), price you can afford, deposit, stamp duty and fees, Help to Buy and First Home Scheme, mover equity, repayments vs take-home pay and vs average rent by county.
 - [Auto-Enrolment Pension Calculator](https://tavion.ie/auto-enrolment/): MyFutureFund contributions (you, employer, State), effect on take-home pay, projected pot at 66, opt-out windows and eligibility.
 
@@ -57,14 +57,6 @@
 - Average new rent (RTB Q1 2026): national €1,839, Dublin €2,335, Cork €1,678, Galway €1,718, Limerick €1,744.
 - House prices (CSO, 12 months to August 2026): national median €400,000 (+6.7% on a year earlier; first-time buyers €409,999). Highest county Dublin €500,000 (Dún Laoghaire-Rathdown €685,000); lowest Longford €199,000. Income needed for a first-time buyer at the national median: about €90,000.
 - Pages: [Calculator](https://tavion.ie/mortgage/), [House prices by county](https://tavion.ie/mortgage/counties.html), [Salary needed to buy by county](https://tavion.ie/mortgage/salary-needed-to-buy-a-house.html), [How much can I borrow by salary](https://tavion.ie/mortgage/how-much-can-i-borrow.html), [Repayment tables](https://tavion.ie/mortgage/repayments.html), [Costs of buying](https://tavion.ie/mortgage/costs-of-buying.html), [Help to Buy & First Home Scheme](https://tavion.ie/mortgage/schemes.html), [Movers](https://tavion.ie/mortgage/moving-home.html), [By county](https://tavion.ie/mortgage/counties.html), [FAQ](https://tavion.ie/mortgage/faq.html).
-
-## CAO points: key facts
-
-- CAO points: best six Leaving Cert subjects, one sitting. Higher: H1 100, H2 88, H3 77, H4 66, H5 56, H6 46, H7 37, H8 0. Ordinary: O1 56, O2 46, O3 37, O4 28, O5 20, O6 12. Higher Maths +25 for H6 or above. Max 625. LCVP: Distinction 66, Merit 46, Pass 28. Foundation F1 20, F2 12 (some colleges only).
-- 2027 CAO: opens 5 Nov 2026; €35 fee to 20 Jan 2027; closes 1 Feb 2027; Change of Mind 5 May-1 Jul 2027; HEAR/DARE forms by 1 Mar, documents by 10 Mar.
-- Medicine 2027: minimum 480 points + HPAT; Leaving Cert above 550 no longer moderated; HPAT weighted to max 150 (was 300).
-- QQI FET: distinction 3/merit 2/pass 1 x credits, best 120 credits x 13/12, max 390.
-- 1,475 courses at 29 colleges for 2027. Pages: [Calculator](https://tavion.ie/cao/), [All courses with points](https://tavion.ie/cao/all-courses.html), [Points table](https://tavion.ie/cao/points-table.html), [Colleges](https://tavion.ie/cao/colleges.html), [By points](https://tavion.ie/cao/courses-by-points.html), [Dates 2027](https://tavion.ie/cao/dates-2027.html). Data: [courses.json](https://tavion.ie/cao/data/courses.json). Source: cao.ie.
 
 ## Bank holidays: key facts
 
@@ -118,6 +110,14 @@
 - Tenancies from 1 March 2026: rolling 6-year Tenancy of Minimum Duration; landlords with 4+ tenancies or companies can only terminate for tenant breach or unsuitability; small landlords (1-3) can sell during a cycle only to avoid undue hardship.
 - Landlord notice: 90 days (<6 months), 152 (6-12 months), 180 (1-7 years), 196 (7-8 years), 224 (8+ years); 28 days for breach after warning; 7 days for serious anti-social behaviour. Tenant notice: 28/35/42/56/84/112 days.
 - Pages: [Rent increase calculator](https://tavion.ie/rent/), [Notice period calculator](https://tavion.ie/rent/notice-period.html), [New rules 2026](https://tavion.ie/rent/new-rules-2026.html), [Rent Pressure Zones](https://tavion.ie/rent/rent-pressure-zones.html), [FAQ](https://tavion.ie/rent/faq.html). Sources: rtb.ie, citizensinformation.ie, housingagency.ie.
+
+## CAO points: key facts
+
+- CAO points: best six Leaving Cert subjects, one sitting. Higher: H1 100, H2 88, H3 77, H4 66, H5 56, H6 46, H7 37, H8 0. Ordinary: O1 56, O2 46, O3 37, O4 28, O5 20, O6 12. Higher Maths +25 for H6 or above. Max 625. LCVP: Distinction 66, Merit 46, Pass 28. Foundation F1 20, F2 12 (some colleges only).
+- 2027 CAO: opens 5 Nov 2026; €35 fee to 20 Jan 2027; closes 1 Feb 2027; Change of Mind 5 May-1 Jul 2027; HEAR/DARE forms by 1 Mar, documents by 10 Mar.
+- Medicine 2027: minimum 480 points + HPAT; Leaving Cert above 550 no longer moderated; HPAT weighted to max 150 (was 300).
+- QQI FET: distinction 3/merit 2/pass 1 x credits, best 120 credits x 13/12, max 390.
+- 1,475 courses at 29 colleges for 2027. Pages: [Calculator](https://tavion.ie/cao/), [All courses with points](https://tavion.ie/cao/all-courses.html), [Points table](https://tavion.ie/cao/points-table.html), [Colleges](https://tavion.ie/cao/colleges.html), [By points](https://tavion.ie/cao/courses-by-points.html), [Dates 2027](https://tavion.ie/cao/dates-2027.html). Data: [courses.json](https://tavion.ie/cao/data/courses.json). Source: cao.ie.
 
 ## Optional
 
