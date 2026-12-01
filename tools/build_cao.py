@@ -31,6 +31,7 @@ SRC = {
     "pts_l76": ("CAO – Level 7/6 points 2026", "https://www2.cao.ie/points/l76.php"),
     "courses": ("CAO – Course search (2027 courses)", "https://www.cao.ie/courses.php"),
     "grid": ("CAO – Leaving Certificate points calculation grid", "https://www.cao.ie/index.php?page=scoring&s=lcepointsgrid"),
+    "apply": ("CAO – 2027 online application (fees)", "https://www.cao.ie/apply.php"),
     "dates": ("CAO – Timetable of events 2027", "https://www.cao.ie/index.php?page=timetableevents&bb=importantdates"),
     "access": ("CAO – Access routes (HEAR and DARE)", "https://www.cao.ie/index.php?page=accessroutes"),
     "accesscollege": ("AccessCollege.ie – HEAR and DARE (official)", "https://accesscollege.ie/"),
@@ -183,7 +184,7 @@ app = App("cao", "CAO Points", "🎓", None, "#4338ca",
            ("courses-by-points.html", "By points"), ("dates-2027.html", "Dates 2027"), ("hear-dare.html", "HEAR & DARE"), ("faq.html", "FAQ")],
           ('<a href="./">CAO points calculator</a><a href="points-table.html">CAO points table</a><a href="all-courses.html">All 2027 courses</a><a href="colleges.html">Colleges</a>'
            '<a href="counties.html">By county</a><a href="subjects.html">By subject</a><a href="careers.html">By career</a><a href="courses-by-points.html">By points</a><a href="points-changes-2026.html">2026 points changes</a>'
-           '<a href="dates-2027.html">CAO dates 2027</a><a href="hear-dare.html">HEAR &amp; DARE</a><a href="medicine-hpat.html">Medicine &amp; HPAT</a><a href="portfolio-courses.html">Portfolio courses</a>'
+           '<a href="dates-2027.html">CAO dates 2027</a><a href="how-to-fill-in-cao-form.html">How to fill in the CAO form</a><a href="hear-dare.html">HEAR &amp; DARE</a><a href="medicine-hpat.html">Medicine &amp; HPAT</a><a href="portfolio-courses.html">Portfolio courses</a>'
            '<a href="qqi-fet.html">QQI FET points</a><a href="faq.html">FAQ</a>'),
           SRC, None, "Free CAO points calculator – see your points and the courses they could get you:", "Doing the Leaving Cert in 2027? Send this to a friend (or a parent).", "cao",
           f"Points and course lists from the CAO, checked {CHECKED}. A free, independent tool from <a href='../'>Tavion</a>, not affiliated with the CAO or any college. "
@@ -259,7 +260,7 @@ def build_index():
 <div class="chip-list">{"".join(f'<a href="subject-{k}.html">{v[1]} {v[0]}</a>' for k, v in AREAS.items())}</div>
 <div class="chip-list">{"".join(f'<a href="courses-with-{n}-points.html">{n} points</a>' for n in BANDS)}</div>
 <div class="chip-list">{"".join(f'<a href="career-{k}.html">{CAREER_INFO[k][1]} {CAREER_INFO[k][0]}</a>' for k in list(CAREER_COURSES)[:16])}<a href="careers.html">All careers →</a></div>
-<div class="cta"><h2>CAO closes 1 February 2027</h2><p>Apply by 20 January 2027 for the €35 discounted fee.</p><a class="btn" href="dates-2027.html">All 2027 CAO dates</a></div>"""
+<div class="cta"><h2>CAO closes 1 February 2027</h2><p>Apply by 20 January 2027 for the €35 discounted fee.</p><a class="btn" href="how-to-fill-in-cao-form.html">How to fill in the CAO form</a> <a class="btn" href="dates-2027.html">All 2027 CAO dates</a></div>"""
     ld = {"@context": "https://schema.org", "@type": "WebApplication", "name": "CAO Points Calculator Ireland", "url": app.BASE, "applicationCategory": "EducationalApplication",
           "operatingSystem": "Any", "isAccessibleForFree": True, "inLanguage": "en-IE", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
           "description": "Calculate Leaving Certificate CAO points (with the Higher Level Maths bonus and LCVP) and see which 2027 CAO courses your points could get, using 2026 points."}
@@ -764,6 +765,7 @@ def build_guides():
     ["5 Mar 2027", "Late applications open"], ["10 Mar 2027", "HEAR/DARE documents must reach the CAO"], ["1 May 2027", "Late applications close"], ["5 May 2027", "Change of Mind opens (free)"],
     ["23 Jun 2027", "HEAR/DARE outcomes"], ["1 Jul 2027", "Change of Mind closes"], ["August 2027", "Results, Round 1 offers (date TBC)"]])}
 <div class="ad" data-slot="content"></div>
+<p><strong>Applying now?</strong> <a href="how-to-fill-in-cao-form.html">Step-by-step guide to filling in the CAO form →</a></p>
 <h2>Tips</h2>{lis(["List courses in your <strong>genuine order of preference</strong> – you're offered the highest one your points reach, so a 'safe' choice high up can cost you a course you'd prefer.",
     "Use all 10 Level 8 and 10 Level 7/6 places.", "Restricted courses (portfolio, audition, some tests) can't be added after 1 February.", "Apply for a <a href='https://susi.ie/' rel='noopener' target='_blank'>SUSI grant</a> from spring – you don't need an offer first."])}"""
     app.page("dates-2027.html", "CAO Dates 2027 – Closing Date 1 February, Change of Mind, Offers",
@@ -845,7 +847,7 @@ def build_guides():
            ("What does * mean on CAO points?", "Not everyone on that score got a place – places went to some applicants on that score by random selection."),
            ("What does # mean?", "The course has a test, interview, portfolio or audition. Scores over 625 include that element."),
            ("What does AQA mean?", "All qualified applicants – everyone who met the minimum entry requirements and applied got an offer."),
-           ("How many courses can I list?", "Up to 10 Level 8 and 10 Level 7/6 courses, in order of preference. The lists are separate – you can get an offer from each."),
+           ("How many courses can I list?", "Up to 10 Level 8 and 10 Level 7/6 courses, in order of preference. The lists are separate – you can get an offer from each. See our step-by-step guide: tavion.ie/cao/how-to-fill-in-cao-form.html"),
            ("What is the difference between Level 6, 7 and 8?", "Level 8 is an honours bachelor degree (usually 4 years), Level 7 an ordinary degree (3 years), Level 6 a higher certificate (2 years). Many Level 6/7 courses lead on to Level 8."),
            ("When does the CAO close for 2027?", "1 February 2027 at 17:00 (discounted €35 fee if you apply by 20 January). Change of Mind is free from 5 May to 1 July 2027."),
            ("What is HEAR and DARE?", "Access routes giving reduced-points places to students from disadvantaged backgrounds (HEAR) or with a disability (DARE). Apply by 1 February."),
@@ -854,6 +856,75 @@ def build_guides():
              "CAO questions answered: how points are calculated, the maths bonus, LCVP, what *, # and AQA mean, levels 6/7/8, the 2027 closing date and HEAR/DARE.",
              f'<p class="lead">Common CAO questions, answered simply.</p><p class="updated">Checked {CHECKED}</p>' + faq_html(FAQ),
              active="FAQ", jsonld=[faq_ld(FAQ)], crumbs=[("CAO points", "./"), ("FAQ", None)], h1="CAO points FAQ", sources=("grid", "dates", "ci"), cross=CROSS, priority="0.8")
+
+    # ----- How to fill in the CAO form (order of preference) -----
+    ex8 = [c for c in sort_pts([c for c in CAREER_COURSES.get("general-nursing", []) if c["ly"] == PY and lc(c["lp"])])]
+    ex_rows = []
+    if len(ex8) >= 5:
+        pick = [ex8[0], ex8[len(ex8) // 3], ex8[len(ex8) // 2], ex8[2 * len(ex8) // 3], ex8[-1]]
+        for i, c in enumerate(pick, 1):
+            ex_rows.append([str(i), course_link(c, c["code"] + " " + c["title"]), COL[c["college"]][0] + (f' · {c["campus"]}' if c["campus"] else ""), c["lp"]["raw"]])
+    steps = [
+        "<strong>Get your details ready</strong>: email address and mobile you check (offers come by email and text), PPS number, your school's roll number, and a Visa or Mastercard for the fee.",
+        "<strong>Apply online at cao.ie</strong> (Apply → Proceed with Application). Make <strong>only one application</strong> – a second one costs an extra €10 and isn't refunded.",
+        "<strong>Pay the fee</strong>: <strong>€35</strong> if you apply by <strong>20 January 2027 (17:00)</strong>, €50 after that up to the 1 February closing date.",
+        "<strong>Write down your CAO number and password</strong>. You need them to log in to My Application, change courses and accept offers.",
+        "<strong>Tick HEAR and/or DARE</strong> if they could apply to you – you can't add them after 1 February. <a href='hear-dare.html'>HEAR and DARE explained</a>",
+        "<strong>Add your courses</strong>: up to 10 Level 8 and 10 Level 7/6, each list in your genuine order of preference. You can leave this until later – the course list can be changed for free from 5 May to 1 July.",
+        "<strong>Add restricted courses by 1 February</strong> – courses with a portfolio, audition, interview or test (and some mature and HPAT routes) generally can't be added later. <a href='portfolio-courses.html'>Which courses are restricted?</a>",
+        "<strong>Check your email</strong> for the acknowledgement, and keep your Statement of Application Record (check your name, date of birth and exam details are right).",
+    ]
+    rules = [
+        "<strong>You get one offer from each list</strong>: the highest course on your Level 8 list your points reach, and the same for your Level 7/6 list. You can accept only one.",
+        "<strong>The order is the only thing that matters</strong>. Colleges never see where a course is on your list, or what else you applied for.",
+        "<strong>Never put a 'safe' course above one you'd prefer</strong>. If you'd rather do course B, put it first – if your points reach it, you get it; if not, you'll be offered A. Listing A first means you could lose B for nothing.",
+        "<strong>Don't leave out a course because the points look too high</strong>. Points change every year, and you only find out what you got in August.",
+        "<strong>Include lower-points choices further down</strong> – a few courses below your expected points, so you have a fallback.",
+        "<strong>Use the Level 7/6 list too</strong>. It's a separate list and a separate offer – a good safety net, and many Level 7/6 courses lead on to a Level 8 degree.",
+    ]
+    mistakes = [
+        "Missing the <strong>20 January</strong> discount (€15 more) or the <strong>1 February</strong> closing date.",
+        "Ranking courses by points instead of by what you actually want to do.",
+        "Forgetting <strong>restricted</strong> courses before 1 February – they usually can't be added at Change of Mind.",
+        "Not checking <strong>minimum entry requirements</strong> (for example a H4 in Higher Maths for some engineering, or a language for NUI colleges). Points alone won't get you in.",
+        "Using an email you don't check – offers in August come by email and text, and have short acceptance deadlines.",
+        "Leaving the lists empty after 1 July – Change of Mind closes then.",
+    ]
+    faqs = [("How many courses can I put on my CAO form?", "Up to 20: 10 Level 8 courses and 10 Level 7/6 courses, each in order of preference. You don't have to fill every place."),
+            ("Does the order of courses on the CAO matter?", "Yes – it's the only thing that matters. You're offered the highest course on each list that your points reach, so list courses in your genuine order of preference. Colleges don't see your order."),
+            ("Can I change my CAO courses after 1 February?", "Yes. From 5 February to 1 March 2027 you can amend choices for €10, and Change of Mind is free from 5 May to 1 July 2027. Restricted courses usually can't be added after 1 February."),
+            ("How much does the CAO cost in 2027?", "€35 if you apply online by 20 January 2027 (17:00), or €50 up to the 1 February closing date. Late applications from 5 March cost more."),
+            ("Do I need to pick courses when I apply?", "No. You can apply by 1 February with an empty or partial list and add courses later, free, at Change of Mind (5 May – 1 July 2027). The exception is restricted courses, which must be listed by 1 February."),
+            ("What if I don't get enough points for any course?", "You'll get no offer from that list in Round 1, but you can use the Available Places facility after Round 1 and may get an offer in later rounds as places free up. Also look at PLC (QQI FET) courses, which can lead back into college."),
+            ("Can I get offers from both lists?", "Yes – one from your Level 8 list and one from your Level 7/6 list, but you can accept only one of them.")]
+    body = f"""<p class="lead">How to fill in your CAO application for 2027 – step by step, how the order of preference works, and the mistakes to avoid. Apply by <strong>20 January</strong> to pay €35 instead of €50.</p>
+<p class="updated">CAO 2027 · Checked {CHECKED} · Always follow the official CAO Handbook</p>
+{key_facts(["Applications are open now. <strong>€35</strong> online until <strong>20 January 2027 (17:00)</strong>, then <strong>€50</strong>. Closing date <strong>1 February 2027 (17:00)</strong>.",
+            "Up to <strong>10 Level 8</strong> and <strong>10 Level 7/6</strong> courses, each in your <strong>genuine order of preference</strong>.",
+            "You don't need your final list yet – <strong>Change of Mind is free from 5 May to 1 July 2027</strong>. But restricted courses and HEAR/DARE must be in by 1 February.",
+            "In August you're offered the <strong>highest course on each list your points reach</strong>."])}
+<div class="ad" data-slot="content"></div>
+<h2>Step by step: applying to the CAO</h2>
+<div class="card"><ol class="steps">{"".join(f"<li>{s}</li>" for s in steps)}</ol></div>
+<p><a class="btn primary" href="https://www.cao.ie/apply.php" target="_blank" rel="noopener" data-track="official_apply" data-label="cao_apply">Apply at cao.ie ↗</a></p>
+<h2>How the order of preference works</h2>
+{lis(rules)}
+{('<h3>Example: a nursing Level 8 list</h3><p>Someone who most wants nursing might put their favourite courses first, whatever the points, and keep lower-points nursing courses further down as a fallback. 2026 Round 1 points for reference:</p>' + table(["Order", "Course", "College", "2026 points"], ex_rows) + '<p class="muted small">Example only – put courses in the order you would most like to go. <a href="career-nursing.html">All nursing courses and points →</a></p>') if ex_rows else ''}
+<h2>After 1 February: changing your courses</h2>
+{table(["When", "What you can do", "Cost"], [["5 Feb – 1 Mar 2027", "Amend course choices", "€10"], ["5 Mar – 1 May 2027", "Late applications", "Higher fee"], ["5 May – 1 Jul 2027", "Change of Mind – add, remove and reorder courses", "Free"], ["August 2027", "Round 1 offers (date TBC)", "–"]])}
+<div class="ad" data-slot="content"></div>
+<h2>Common mistakes</h2>
+{lis(mistakes)}
+<div class="cta"><h2>Not sure what to put on your list?</h2><p>Enter your expected grades – we'll show your points and courses within reach.</p><a class="btn" href="./">Open the CAO calculator</a></div>
+<div class="chip-list"><a href="careers.html">Courses by career</a><a href="courses-by-points.html">Courses by points</a><a href="dates-2027.html">All CAO dates 2027</a><a href="hear-dare.html">HEAR &amp; DARE</a><a href="portfolio-courses.html">Restricted / portfolio courses</a></div>
+<h2>FAQ</h2>
+{faq_html(faqs)}"""
+    howto = {"@context": "https://schema.org", "@type": "HowTo", "name": "How to fill in the CAO application form (2027)",
+             "step": [{"@type": "HowToStep", "position": i + 1, "text": strip_html(s)} for i, s in enumerate(steps)]}
+    app.page("how-to-fill-in-cao-form.html", "How to Fill In the CAO Form 2027 – Order of Preference, Fees & Mistakes to Avoid",
+             "Step-by-step guide to the 2027 CAO application: €35 until 20 January, closes 1 February, how to order your 10 Level 8 and 10 Level 7/6 choices, Change of Mind and common mistakes.",
+             body, active="Dates 2027", jsonld=[howto, faq_ld(faqs)], crumbs=[("CAO points", "./"), ("How to fill in the CAO form", None)], h1="How to fill in the CAO form (2027)",
+             sources=("apply", "dates", "ci"), cross=CROSS, priority="0.9")
 
 # ---------------------------------------------------------------- engagement
 def _cao_next(fn):
