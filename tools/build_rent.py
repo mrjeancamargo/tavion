@@ -169,7 +169,7 @@ def NEXT_STEP(fn):
 CHECKS = {}
 
 def page(filename, title, desc, body, active=None, jsonld=(), crumbs=None, slot="content", scripts=(), share_text=None, h1=None, sources=("rtb_rent", "rtb_changes", "ci_rent")):
-    body = engage(body, filename, NEXT_STEP, CHECKS)
+    body = engage(body, filename, NEXT_STEP, CHECKS, folder="rent")
     url = BASE if filename == "index.html" else BASE + filename
     on = ' class="on"'
     tabs = "".join(f'<a href="{href}"{on if label == active else ""}>{label}</a>' for href, label in TABS)

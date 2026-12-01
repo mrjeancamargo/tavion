@@ -73,7 +73,26 @@ def insert_next(body, card):
     j = body.find("</p>")
     return body[:j + 4] + card + body[j + 4:] if j >= 0 else card + body
 
-def engage(body, filename, next_fn=None, checks=None):
+# ---------------------------------------------------------------- partner links (referral / affiliate)
+# One small, clearly labelled card per page, only on apps where it's relevant. rel="sponsored" for Google;
+# clicks tracked as GA event affiliate_click (label = partner_app).
+WISE = "https://wise.com/invite/ilpc/jeanm201"
+def _wise(app):
+    return ('<div class="card partner"><div class="tl">💸 Sending money home or getting paid from abroad?</div>'
+            '<p class="small" style="margin:4px 0 10px">Wise uses the real mid-market exchange rate with a low, upfront fee – usually cheaper than a bank transfer – '
+            'and gives you an Irish IBAN in minutes.</p>'
+            f'<a class="btn" href="{WISE}" target="_blank" rel="sponsored nofollow noopener" data-track="affiliate_click" data-label="wise_{app}">Open a free Wise account ↗</a>'
+            '<p class="muted small" style="margin:8px 0 0">Referral link – Tavion may get a reward if you sign up. It doesn’t change the price you pay. '
+            '<a href="../editorial-policy.html#partners">How we choose partners</a></p></div>')
+PARTNERS = {"work-permit": lambda fn: _wise("work_permit"), "citizenship": lambda fn: _wise("citizenship"),
+            "rent": lambda fn: _wise("rent") if fn == "index.html" else ""}
+def add_partner(body, folder, filename):
+    card = PARTNERS.get(folder, lambda fn: "")(filename)
+    if not card or filename in ("404.html",): return body
+    k = body.find('<div class="cta"')
+    return body[:k] + card + body[k:] if k >= 0 else body + card
+
+def engage(body, filename, next_fn=None, checks=None, folder=None):
     """For builders with their own page(): add the next-step card and any quick check to a page body."""
     nx = next_fn(filename) if next_fn else None
     if nx: body = insert_next(body, next_card(nx))
@@ -81,6 +100,7 @@ def engage(body, filename, next_fn=None, checks=None):
     if chk:
         k = body.find('<div class="ad"')
         body = body[:k] + chk + body[k:] if k >= 0 else body + chk
+    if folder: body = add_partner(body, folder, filename)
     return body
 
 def node(engine_path, script, q):
@@ -123,6 +143,7 @@ class App:
     def page(self, filename, title, desc, body, active=None, jsonld=(), crumbs=None, slot="content", scripts=(), share_text=None, h1=None,
              sources=(), cross=None, cross_over=None, priority="0.6", next=None, noindex=False):
         noindex = noindex or f"{self.folder}/{filename}" in NOINDEX
+        body = add_partner(body, self.folder, filename)
         url = self.BASE if filename == "index.html" else self.BASE + filename
         nx = next if next is not None else (self.next_for(filename) if hasattr(self, "next_for") else None)
         if nx: body = insert_next(body, next_card(nx))

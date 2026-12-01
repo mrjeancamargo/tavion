@@ -228,7 +228,7 @@ _SQ = quick_check("stamp2", "Were you ever on Stamp 2 (student)?", [
 CHECKS = {"stamps.html": _SQ, "stamp-2.html": _SQ, "stamp-1g.html": _SQ, "requirements.html": _SQ}
 
 def page(filename, title, desc, body, active=None, jsonld=(), crumbs=None, slot="content", scripts=(), share_text=None, h1=None):
-    body = engage(body, filename, NEXT_STEP, CHECKS)
+    body = engage(body, filename, NEXT_STEP, CHECKS, folder="citizenship")
     url = BASE if filename == "index.html" else BASE + filename
     on = ' class="on"'
     tabs = "".join(f'<a href="{href}"{on if label == active else ""}>{label}</a>' for href, label in TABS)

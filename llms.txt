@@ -7,13 +7,14 @@
 - [Irish Take-Home Pay Calculator](https://tavion.ie/salary/): salary after income tax, USC and PRSI for 2025, 2026 and 2027 (Budget 2027); single, single parent, married one/two incomes (joint assessment), medical card USC, pension, Rent Tax Credit. Net pay per year, month, fortnight, week, day and hour.
 - [Driver Theory Test Practice](https://tavion.ie/driving/): free Irish driver theory test practice for car and motorcycle, 40-question mock exams.
 - [Irish Citizenship Calculator](https://tavion.ie/citizenship/): reckonable residence days and earliest naturalisation application date from IRP stamps.
+- [Irish Rent Checker](https://tavion.ie/rent/): maximum legal rent increase (2% or CPI if lower) and earliest date, notice of termination periods and valid reasons under the 1 March 2026 rules; Rent Pressure Zone status by county and town; tenant and landlord guides with RTB sources.
+- [Work Permit Salary Checker](https://tavion.ie/work-permit/): checks a salary against Irish employment permit minimum annual remuneration from 1 March 2026 (GEP, Critical Skills, ICT, Contract for Services, care roles, graduate rates), with renewal rules and 2027 outlook.
 - [Irish Social Welfare Rates 2027](https://tavion.ie/welfare/): Budget 2027 weekly rates for every payment (State Pension €309.30, Jobseeker's €264, Carer's €280, Disability €264), Christmas Bonus 2026, Child Benefit dates and a calculator.
 - [Tax Refund Checker](https://tavion.ie/tax-refund/): which Irish tax credits and reliefs you can claim back for 2022-2026 (rent, medical, dental, remote working, flat-rate expenses by job, carers, tuition) with estimates.
 - [Irish Stamp Duty & LPT Calculator](https://tavion.ie/stamp-duty/): stamp duty (1% / 2% / 6%, new homes ex-VAT), total costs of buying a home, and Local Property Tax 2026-2027 by band and council.
 - [Solar Panel Calculator](https://tavion.ie/solar/): solar PV payback, SEAI grant, savings and export income for every Irish county, with grant, battery, export, tax and planning guides.
 - [Auto-Enrolment Pension Calculator](https://tavion.ie/auto-enrolment/): MyFutureFund contributions (you, employer, State), effect on take-home pay, projected pot at 66, opt-out windows and eligibility.
 - [Irish Mortgage Calculator](https://tavion.ie/mortgage/): how much you can borrow under Central Bank rules (4x FTB / 3.5x movers, 10% deposit), price you can afford, deposit, stamp duty and fees, Help to Buy and First Home Scheme, mover equity, repayments vs take-home pay and vs average rent by county.
-- [Irish Rent Checker](https://tavion.ie/rent/): maximum legal rent increase (2% or CPI if lower) and earliest date, notice of termination periods and valid reasons under the 1 March 2026 rules; Rent Pressure Zone status by county and town; tenant and landlord guides with RTB sources.
 
 ## Take-home pay: key pages
 
@@ -37,16 +38,6 @@
 - €60,000 after tax (single PAYE): €44,925/year (€3,744/month) in 2026; €45,601/year (€3,800/month) in 2027. Details: https://tavion.ie/salary/60000-after-tax.html
 - €80,000 after tax (single PAYE): €54,979/year (€4,582/month) in 2026; €55,625/year (€4,635/month) in 2027. Details: https://tavion.ie/salary/80000-after-tax.html
 - €100,000 after tax (single PAYE): €64,532/year (€5,378/month) in 2026; €65,148/year (€5,429/month) in 2027. Details: https://tavion.ie/salary/100000-after-tax.html
-
-## Rent: key facts
-
-- Since 20 June 2025 the whole of Ireland is a Rent Pressure Zone; since 1 March 2026 a national rent control system applies to all private tenancies.
-- Rent may rise once every 12 months by at most 2% a year (pro rata) or CPI inflation if lower; 90 days' written notice sent to tenant and RTB the same day. CPI: 4.1% (September 2026).
-- Areas first designated on 20 June 2025: first review of an existing tenancy only 24 months after rent was last set.
-- New apartments (construction commenced after 10 June 2025): CPI increases, no 2% cap. AHB and cost rental: not covered.
-- Tenancies from 1 March 2026: rolling 6-year Tenancy of Minimum Duration; landlords with 4+ tenancies or companies can only terminate for tenant breach or unsuitability; small landlords (1-3) can sell during a cycle only to avoid undue hardship.
-- Landlord notice: 90 days (<6 months), 152 (6-12 months), 180 (1-7 years), 196 (7-8 years), 224 (8+ years); 28 days for breach after warning; 7 days for serious anti-social behaviour. Tenant notice: 28/35/42/56/84/112 days.
-- Pages: [Rent increase calculator](https://tavion.ie/rent/), [Notice period calculator](https://tavion.ie/rent/notice-period.html), [New rules 2026](https://tavion.ie/rent/new-rules-2026.html), [Rent Pressure Zones](https://tavion.ie/rent/rent-pressure-zones.html), [FAQ](https://tavion.ie/rent/faq.html). Sources: rtb.ie, citizensinformation.ie, housingagency.ie.
 
 ## Mortgages: key facts
 
@@ -100,6 +91,24 @@
 - Christmas Bonus 2026: 100% of the weekly payment, minimum €20, week starting 7 December 2026, long-term payments only (not Fuel Allowance).
 - Jobseeker's Pay-Related Benefit (unemployed from 31 March 2025): 60% of earnings up to €450 (weeks 1-13), 55% up to €375 (14-26), 50% up to €300 (27-39); minimum €125.
 - Pages: [Calculator](https://tavion.ie/welfare/), [Rates 2027](https://tavion.ie/welfare/rates-2027.html), [Christmas Bonus](https://tavion.ie/welfare/christmas-bonus.html), [Child Benefit dates](https://tavion.ie/welfare/child-benefit-payment-dates.html), [All payments](https://tavion.ie/welfare/all-payments.html). Source: Department of Social Protection Budget 2027 factsheet, Citizens Information.
+
+## Work permits: key facts
+
+- Employment permit minimum annual remuneration from 1 March 2026 (DETE), for new and renewal applications: General Employment Permit €36,605 (recent Irish graduates €34,009); Critical Skills with relevant degree €40,904 (recent graduates €36,848); Critical Skills other occupations €68,911; Intra-Company Transfer and Contract for Services €49,523; ICT trainee €36,605; healthcare assistants, home carers, care workers, meat and horticulture operatives €32,691 (€16.12/hour).
+- Previous rates: GEP €34,000, CSEP €38,000 / €64,000, ICT/CFS €46,000, care/agri €30,000. Most rose 7.66%.
+- Only basic salary and employer-paid health insurance count (plus board and accommodation for Contract for Services); bonuses and overtime do not. Thresholds assume a 39-hour week.
+- From 2027 to 2030 thresholds are reviewed annually in line with CSO average weekly earnings; lower-paid care/agri-food rates phased out by 2030. No 2027 figures announced as of November 2026.
+- Pages: [Checker](https://tavion.ie/work-permit/), [2026 minimums](https://tavion.ie/work-permit/salary-thresholds.html), [GEP](https://tavion.ie/work-permit/general-employment-permit.html), [Critical Skills](https://tavion.ie/work-permit/critical-skills-permit.html), [Renewals](https://tavion.ie/work-permit/renewals.html), [FAQ](https://tavion.ie/work-permit/faq.html). Source: enterprise.gov.ie.
+
+## Rent: key facts
+
+- Since 20 June 2025 the whole of Ireland is a Rent Pressure Zone; since 1 March 2026 a national rent control system applies to all private tenancies.
+- Rent may rise once every 12 months by at most 2% a year (pro rata) or CPI inflation if lower; 90 days' written notice sent to tenant and RTB the same day. CPI: 4.1% (September 2026).
+- Areas first designated on 20 June 2025: first review of an existing tenancy only 24 months after rent was last set.
+- New apartments (construction commenced after 10 June 2025): CPI increases, no 2% cap. AHB and cost rental: not covered.
+- Tenancies from 1 March 2026: rolling 6-year Tenancy of Minimum Duration; landlords with 4+ tenancies or companies can only terminate for tenant breach or unsuitability; small landlords (1-3) can sell during a cycle only to avoid undue hardship.
+- Landlord notice: 90 days (<6 months), 152 (6-12 months), 180 (1-7 years), 196 (7-8 years), 224 (8+ years); 28 days for breach after warning; 7 days for serious anti-social behaviour. Tenant notice: 28/35/42/56/84/112 days.
+- Pages: [Rent increase calculator](https://tavion.ie/rent/), [Notice period calculator](https://tavion.ie/rent/notice-period.html), [New rules 2026](https://tavion.ie/rent/new-rules-2026.html), [Rent Pressure Zones](https://tavion.ie/rent/rent-pressure-zones.html), [FAQ](https://tavion.ie/rent/faq.html). Sources: rtb.ie, citizensinformation.ie, housingagency.ie.
 
 ## Optional
 
