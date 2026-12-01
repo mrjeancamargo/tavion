@@ -31,6 +31,8 @@ SRC = {
     "pts_l76": ("CAO – Level 7/6 points 2026", "https://www2.cao.ie/points/l76.php"),
     "courses": ("CAO – Course search (2027 courses)", "https://www.cao.ie/courses.php"),
     "grid": ("CAO – Leaving Certificate points calculation grid", "https://www.cao.ie/index.php?page=scoring&s=lcepointsgrid"),
+    "gce": ("CAO – GCE A-level/AS level/GCSE scoring scheme", "https://www.cao.ie/index.php?page=scoring&s=gce"),
+    "euguide": ("Irish HEIs – Guidelines for EU, EFTA and UK applicants: 2027 entry (PDF)", "https://www2.cao.ie/downloads/documents/2027/Guidelines-EU-EFTA-UK-2027.pdf"),
     "apply": ("CAO – 2027 online application (fees)", "https://www.cao.ie/apply.php"),
     "dates": ("CAO – Timetable of events 2027", "https://www.cao.ie/index.php?page=timetableevents&bb=importantdates"),
     "access": ("CAO – Access routes (HEAR and DARE)", "https://www.cao.ie/index.php?page=accessroutes"),
@@ -185,7 +187,7 @@ app = App("cao", "CAO Points", "🎓", None, "#4338ca",
           ('<a href="./">CAO points calculator</a><a href="points-table.html">CAO points table</a><a href="all-courses.html">All 2027 courses</a><a href="colleges.html">Colleges</a>'
            '<a href="counties.html">By county</a><a href="subjects.html">By subject</a><a href="careers.html">By career</a><a href="courses-by-points.html">By points</a><a href="points-changes-2026.html">2026 points changes</a>'
            '<a href="dates-2027.html">CAO dates 2027</a><a href="how-to-fill-in-cao-form.html">How to fill in the CAO form</a><a href="hear-dare.html">HEAR &amp; DARE</a><a href="medicine-hpat.html">Medicine &amp; HPAT</a><a href="portfolio-courses.html">Portfolio courses</a>'
-           '<a href="qqi-fet.html">QQI FET points</a><a href="faq.html">FAQ</a>'),
+           '<a href="qqi-fet.html">QQI FET points</a><a href="a-level-cao-points.html">A-level to CAO points</a><a href="ib-cao-points.html">IB to CAO points</a><a href="faq.html">FAQ</a>'),
           SRC, None, "Free CAO points calculator – see your points and the courses they could get you:", "Doing the Leaving Cert in 2027? Send this to a friend (or a parent).", "cao",
           f"Points and course lists from the CAO, checked {CHECKED}. A free, independent tool from <a href='../'>Tavion</a>, not affiliated with the CAO or any college. "
           "Last year's points are a guide only – they change every year with demand. Always check entry requirements on the college's own course page and in the CAO Handbook.")
@@ -253,6 +255,7 @@ def build_index():
 <li><strong>Higher Level</strong>: H1 100, H2 88, H3 77, H4 66, H5 56, H6 46, H7 37. <strong>Ordinary</strong>: O1 56, O2 46, O3 37, O4 28, O5 20, O6 12.</li>
 <li><strong>Higher Level Maths</strong>: +25 bonus points for H6 or above, so a H6 is worth 71.</li>
 <li><strong>LCVP</strong> Link Modules can count as a sixth subject: Distinction 66, Merit 46, Pass 28.</li>
+<li><strong>Not doing the Leaving Cert?</strong> Convert <a href="a-level-cao-points.html">A-levels</a>, the <a href="ib-cao-points.html">IB</a> or <a href="qqi-fet.html">QQI FET</a> to CAO points.</li>
 <li><strong>Points aren't everything</strong>: you must also meet the course's minimum entry requirements (for example a H4 in Maths for engineering).</li>
 </ol></div>
 <p>Example: H3 English, H4 Irish, H5 Maths, O2 French, H4 Biology, H3 Business, H5 Geography = <strong>{ex['total']} points</strong> (best six, including the {ex['bonus']}-point maths bonus). <a href="points-table.html">Full points table →</a></p>
@@ -851,6 +854,7 @@ def build_guides():
            ("What is the difference between Level 6, 7 and 8?", "Level 8 is an honours bachelor degree (usually 4 years), Level 7 an ordinary degree (3 years), Level 6 a higher certificate (2 years). Many Level 6/7 courses lead on to Level 8."),
            ("When does the CAO close for 2027?", "1 February 2027 at 17:00 (discounted €35 fee if you apply by 20 January). Change of Mind is free from 5 May to 1 July 2027."),
            ("What is HEAR and DARE?", "Access routes giving reduced-points places to students from disadvantaged backgrounds (HEAR) or with a disability (DARE). Apply by 1 February."),
+           ("How do A-levels or the IB convert to CAO points?", "A-levels: best 3 score up to 192 each (A* 192, A 165, B 142, C 120), a 4th subject up to 24, +25 for Maths. IB: 24 = 360 up to 44-45 = 600, +25 for HL Maths. See our A-level and IB calculators."),
            ("Is this the official CAO site?", "No – this is a free, independent tool. Apply only at cao.ie.")]
     app.page("faq.html", "CAO Points FAQ 2027 – Bonus Points, LCVP, AQA, *, # and Levels Explained",
              "CAO questions answered: how points are calculated, the maths bonus, LCVP, what *, # and AQA mean, levels 6/7/8, the 2027 closing date and HEAR/DARE.",
@@ -925,6 +929,96 @@ def build_guides():
              "Step-by-step guide to the 2027 CAO application: €35 until 20 January, closes 1 February, how to order your 10 Level 8 and 10 Level 7/6 choices, Change of Mind and common mistakes.",
              body, active="Dates 2027", jsonld=[howto, faq_ld(faqs)], crumbs=[("CAO points", "./"), ("How to fill in the CAO form", None)], h1="How to fill in the CAO form (2027)",
              sources=("apply", "dates", "ci"), cross=CROSS, priority="0.9")
+
+    # ----- A-level and IB conversions (CAO scoring pages + 2027 EU/EFTA/UK guidelines) -----
+    AL = {"A*": (192, 24, 24), "A": (165, 24, 24), "B": (142, 20, 20), "C": (120, 18, 18), "D": (100, 16, 16), "E": (67, 14, 14)}
+    def al_score(gs, maths=False):
+        """Best 3/4 A-levels in one sitting: top 3 at the full rate, a 4th at the lower rate."""
+        gs = sorted(gs, key=lambda g: -AL[g][0])
+        t = sum(AL[g][0] for g in gs[:3]) + sum(AL[g][1] for g in gs[3:4])
+        return min(625, t + (25 if maths else 0))
+    ex = [("A*A*A*", ["A*"] * 3), ("A*A*A", ["A*", "A*", "A"]), ("A*AA", ["A*", "A", "A"]), ("AAA", ["A"] * 3), ("AAB", ["A", "A", "B"]), ("ABB", ["A", "B", "B"]),
+          ("BBB", ["B"] * 3), ("BBC", ["B", "B", "C"]), ("BCC", ["B", "C", "C"]), ("CCC", ["C"] * 3), ("CCD", ["C", "C", "D"]), ("DDD", ["D"] * 3), ("EEE", ["E"] * 3)]
+    ex_rows = [[k, str(al_score(g)), str(al_score(g + ["A"])), str(al_score(g + ["A"], True))] for k, g in ex]
+    opts = "".join(f"<option>{g}</option>" for g in AL)
+    sel = lambda i, lab: f'<label>{lab}<select id="al{i}"><option value="">–</option>{opts}</select></label>'
+    faqs = [("How many CAO points is A*A*A*?", f"{al_score(['A*'] * 3)} points from three A-levels. A fourth A-level or an AS/EPQ adds up to 24 more, and A-level Maths (grade E or better) adds 25, to a maximum of 625."),
+            ("How many CAO points is AAA?", f"{al_score(['A'] * 3)} points from three A-levels; {al_score(['A'] * 4)} with a fourth A-level at grade A, and {al_score(['A'] * 4, True)} if one of them is Maths."),
+            ("How many CAO points is ABB?", f"{al_score(['A', 'B', 'B'])} points from three A-levels."),
+            ("Do A-levels get the maths bonus?", "Yes – 25 extra points for grade E or better in A-level Mathematics, Further Mathematics or Pure Mathematics (only one of them), if it's one of the subjects counted."),
+            ("Do AS levels and the EPQ count?", "Yes, at a lower rate (A* or A = 24 down to E = 14). They can make up your fourth subject, and AS levels must be in different subjects from your A-levels."),
+            ("What is the minimum to get into an Irish university with A-levels?", "For most Level 8 courses: six different subjects, including two (or at some colleges three) A-levels at grade C, with passes in the rest (GCSE 4/C or better counts as a pass). Many courses also have specific subject requirements."),
+            ("Do I apply through UCAS for Irish universities?", "No – for undergraduate courses in the Republic of Ireland you apply through the CAO (cao.ie). The CAO closes on 1 February 2027.")]
+    body = f"""<p class="lead">Doing A-levels in Northern Ireland, England, Wales or abroad and applying to college in Ireland? Here's how your grades convert to <strong>CAO points</strong> for 2027 – with a calculator.</p>
+<p class="updated">CAO GCE scoring scheme · 2027 entry · Checked {CHECKED}</p>
+{key_facts(["Your <strong>best 3 A-levels</strong> score up to <strong>192 each</strong>: A* 192, A 165, B 142, C 120, D 100, E 67.",
+            "A <strong>4th subject</strong> (A-level, AS level or EPQ) adds up to <strong>24</strong>: A*/A 24, B 20, C 18, D 16, E 14.",
+            "<strong>+25 bonus</strong> for A-level Maths at grade E or better (if counted). Maximum <strong>625</strong> – the same as the Leaving Cert.",
+            "A-levels must be from a <strong>single sitting</strong> (one academic year). AS levels can come from the same or the previous year.",
+            "You still need the <strong>minimum entry requirements</strong> – usually 6 subjects including 2 or 3 A-levels at grade C."])}
+<div class="card"><div class="tl">A-level to CAO points calculator</div>
+<div class="three">{sel(1, "A-level 1")}{sel(2, "A-level 2")}{sel(3, "A-level 3")}{sel(4, "A-level 4")}</div>
+<div class="three">{sel(5, "AS / EPQ 1")}{sel(6, "AS / EPQ 2")}{sel(7, "AS / EPQ 3")}</div>
+<label class="check"><input type="checkbox" id="alm"><span>One of my A-levels is Maths (grade E or better) <small>+25</small></span></label>
+<div class="pts-hero"><div class="amt" id="alout">0</div><p>CAO points</p></div><p class="small" id="alhow"></p><p class="small" id="allink"></p></div>
+<div class="ad" data-slot="content"></div>
+<h2>A-level grades to CAO points</h2>
+{table(["Grade", "Each of best 3 A-levels", "4th A-level", "AS level / EPQ"], [[g, str(v[0]), str(v[1]), str(v[2])] for g, v in AL.items()])}
+<h2>Common A-level results in CAO points</h2>
+{table(["Grades", "3 A-levels", "+ 4th A-level at A", "+ 4th at A and Maths bonus"], ex_rows)}
+<p class="muted small">Up to 4 subjects count: 4 A-levels, 3 A-levels + 1 AS, 2 A-levels + 2 AS, or 1 A-level + 3 AS. You can't count the same subject at A and AS level. The colleges, not the CAO, set these rules – check the college if in doubt.</p>
+<div class="cta"><h2>What could your points get you?</h2><p>See every 2027 course by points, or by the career you want.</p><a class="btn" href="courses-by-points.html">Courses by points</a> <a class="btn" href="careers.html">Courses by career</a></div>
+<h2>FAQ</h2>
+{faq_html(faqs)}
+<script>(function(){{var F={json.dumps({g: v[0] for g, v in AL.items()})},L={json.dumps({g: v[1] for g, v in AL.items()})},S={json.dumps({g: v[2] for g, v in AL.items()})};
+function v(i){{return document.getElementById("al"+i).value}}
+function r(){{var a=[1,2,3,4].map(v).filter(Boolean).sort(function(x,y){{return F[y]-F[x]}}),s=[5,6,7].map(v).filter(Boolean).sort(function(x,y){{return S[y]-S[x]}}),best=0,how="";
+for(var k=Math.min(a.length,4);k>=1;k--){{var t=0,used=[];a.slice(0,k).forEach(function(g,i){{t+=i<3?F[g]:L[g];used.push(g)}});var as=s.slice(0,Math.max(0,4-k));as.forEach(function(g){{t+=S[g]}});if(t>best){{best=t;how=k+" A-level"+(k>1?"s":"")+" ("+used.join(", ")+")"+(as.length?" + "+as.length+" AS/EPQ ("+as.join(", ")+")":"")}}}}
+if(best&&document.getElementById("alm").checked)best+=25;best=Math.min(625,best);
+document.getElementById("alout").textContent=best;document.getElementById("alhow").textContent=best?"Counted: "+how+(document.getElementById("alm").checked?" + 25 maths bonus":""):"Pick your grades (at least one A-level).";
+var b=[200,250,300,350,400,450,500,550,600].filter(function(n){{return n<=best}}).pop();document.getElementById("allink").innerHTML=b?'<a href="courses-with-'+b+'-points.html">See courses you could get with '+best+' points →</a>':""}}
+for(var i=1;i<=7;i++)document.getElementById("al"+i).addEventListener("change",r);document.getElementById("alm").addEventListener("change",r);
+document.getElementById("al1").value="A";document.getElementById("al2").value="A";document.getElementById("al3").value="B";r()}})();</script>"""
+    app.page("a-level-cao-points.html", "A-Level to CAO Points 2027 – Calculator & Table (A*A*A* = 576, AAA = 495)",
+             "Convert A-levels to CAO points for 2027: A* 192, A 165, B 142, C 120 each for your best 3, up to 24 for a 4th A-level or AS, +25 for Maths. Calculator, examples and entry rules.",
+             body, jsonld=[faq_ld(faqs)], crumbs=[("CAO points", "./"), ("A-level to CAO points", None)], h1="A-level to CAO points (2027)",
+             sources=("gce", "euguide"), cross=CROSS, priority="0.8", share_text="A-levels to CAO points – calculator for 2027 entry:")
+
+    IB = {45: 600, 44: 600, 43: 594, 42: 577, 41: 566, 40: 554, 39: 542, 38: 530, 37: 519, 36: 502, 35: 486, 34: 475, 33: 463, 32: 452, 31: 433, 30: 421, 29: 410, 28: 399, 27: 389, 26: 378, 25: 369, 24: 360}
+    faqs = [("How many CAO points is 45 in the IB?", "600 points (44 is also 600). With the Higher Level Maths bonus (grade 4 or better) it's 625, the maximum."),
+            ("How many CAO points is 40 in the IB?", f"{IB[40]} points, or {IB[40] + 25} with the Higher Level Maths bonus."),
+            ("How many CAO points is 35 in the IB?", f"{IB[35]} points, or {IB[35] + 25} with the Higher Level Maths bonus."),
+            ("How many CAO points is 30 in the IB?", f"{IB[30]} points, or {IB[30] + 25} with the Higher Level Maths bonus."),
+            ("What is the minimum IB score for Irish universities?", "The full IB Diploma with at least 24 points. Colleges that need three H5s (Level 8) look for 3 Higher Level subjects at grade 5 and 3 Standard Level subjects at grade 4. Many courses ask for more."),
+            ("Does the IB get the maths bonus?", "Yes – 25 extra points for grade 4 or better in Higher Level Maths (either Analysis and Approaches or Applications and Interpretation), if maths is part of your diploma score."),
+            ("What IB grade equals a H4?", "For subject requirements, HL 5 is treated like H4/H5, HL 6 like H2/H3 and HL 7 like H1. At Standard Level, 4 is treated like O6, 5 like O4/O5 and 6 like O2/O3. This is for entry requirements only, not points.")]
+    body = f"""<p class="lead">Taking the International Baccalaureate and applying to college in Ireland? Your overall IB Diploma score converts to <strong>CAO points</strong> using an official table – here it is for 2027, with a calculator.</p>
+<p class="updated">Guidelines for EU, EFTA and UK applicants 2027 · Checked {CHECKED}</p>
+{key_facts(["Points are based on your <strong>overall IB Diploma score</strong> (out of 45) from a single sitting.",
+            "<strong>24 = 360 points</strong>, <strong>30 = 421</strong>, <strong>35 = 486</strong>, <strong>40 = 554</strong>, <strong>44–45 = 600</strong>.",
+            "<strong>+25 bonus</strong> for grade 4 or better in Higher Level Maths. Maximum <strong>625</strong>.",
+            "Minimum to apply: the <strong>full Diploma with 24 points</strong>; for many Level 8 courses, 3 HL subjects at grade 5 and 3 SL at grade 4.",
+            "May 2027 candidates: ask your IB coordinator to give the <strong>CAO</strong> access to your results."])}
+<div class="card"><div class="tl">IB to CAO points calculator</div>
+<label>Your IB Diploma score (out of 45)<input type="number" id="ibs" min="0" max="45" value="36" inputmode="numeric"></label>
+<label class="check"><input type="checkbox" id="ibm"><span>Higher Level Maths grade 4 or better <small>+25</small></span></label>
+<div class="pts-hero"><div class="amt" id="ibout">–</div><p>CAO points</p></div><p class="small" id="iblink"></p></div>
+<div class="ad" data-slot="content"></div>
+<h2>IB to CAO points table 2027</h2>
+{table(["IB score", "CAO points", "With HL Maths bonus"], [[str(k), str(v), str(min(625, v + 25))] for k, v in IB.items()])}
+<p class="muted small">Official conversion from the Irish higher education institutions' guidelines for EU/EFTA/UK applicants (2027 entry). The steps aren't even because they're based on statistical comparisons. Scores under 24 don't meet the minimum.</p>
+<div class="cta"><h2>What could your points get you?</h2><p>See every 2027 course by points, or by the career you want.</p><a class="btn" href="courses-by-points.html">Courses by points</a> <a class="btn" href="careers.html">Courses by career</a></div>
+<h2>FAQ</h2>
+{faq_html(faqs)}
+<script>(function(){{var T={json.dumps(IB)};function r(){{var s=parseInt(document.getElementById("ibs").value,10),o=document.getElementById("ibout"),l=document.getElementById("iblink");
+if(!(s in T)){{o.textContent="–";l.textContent=s<24?"Under 24 doesn't meet the minimum for the IB Diploma route.":"";return}}
+var p=Math.min(625,T[s]+(document.getElementById("ibm").checked?25:0));o.textContent=p;
+var b=[200,250,300,350,400,450,500,550,600].filter(function(n){{return n<=p}}).pop();l.innerHTML=b?'<a href="courses-with-'+b+'-points.html">See courses you could get with '+p+' points →</a>':""}}
+document.getElementById("ibs").addEventListener("input",r);document.getElementById("ibm").addEventListener("change",r);r()}})();</script>"""
+    app.page("ib-cao-points.html", "IB to CAO Points 2027 – International Baccalaureate Conversion Table & Calculator",
+             "Convert your IB Diploma score to CAO points for 2027: 24 = 360, 30 = 421, 35 = 486, 40 = 554, 45 = 600, +25 for HL Maths. Official table, calculator and minimum entry requirements.",
+             body, jsonld=[faq_ld(faqs)], crumbs=[("CAO points", "./"), ("IB to CAO points", None)], h1="IB to CAO points (2027)",
+             sources=("euguide",), cross=CROSS, priority="0.8", share_text="IB score to CAO points – official 2027 table and calculator:")
 
 # ---------------------------------------------------------------- engagement
 def _cao_next(fn):
