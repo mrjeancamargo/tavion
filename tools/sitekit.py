@@ -80,7 +80,7 @@ WISE = "https://wise.com/invite/ilpc/jeanm201"
 def _wise(app):
     return ('<div class="card partner"><div class="tl">💸 Sending money home or getting paid from abroad?</div>'
             '<p class="small" style="margin:4px 0 10px">Wise uses the real mid-market exchange rate with a low, upfront fee – usually cheaper than a bank transfer – '
-            'and gives you an Irish IBAN in minutes.</p>'
+            'and you can hold euro and other currencies in one account.</p>'
             f'<a class="btn" href="{WISE}" target="_blank" rel="sponsored nofollow noopener" data-track="affiliate_click" data-label="wise_{app}">Open a free Wise account ↗</a>'
             '<p class="muted small" style="margin:8px 0 0">Referral link – Tavion may get a reward if you sign up. It doesn’t change the price you pay. '
             '<a href="../editorial-policy.html#partners">How we choose partners</a></p></div>')
