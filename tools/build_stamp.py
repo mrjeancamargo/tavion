@@ -85,7 +85,7 @@ def share_html(text, url, label):
 # ---------------------------------------------------------------- engagement: next step + quick checks
 import sys as _sys
 _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from sitekit import engage, quick_check
+from sitekit import engage, quick_check, NOINDEX
 CTY = ["carlow", "cavan", "clare", "cork", "donegal", "dublin", "galway", "kerry", "kildare", "kilkenny", "laois", "leitrim", "limerick", "longford", "louth", "mayo",
        "meath", "monaghan", "offaly", "roscommon", "sligo", "tipperary", "waterford", "westmeath", "wexford", "wicklow"]
 def _cty(slug):
@@ -139,7 +139,7 @@ def page(filename, title, desc, body, active=None, jsonld=(), crumbs=None, slot=
 <script src="/assets/tavion.js"></script>
 <title>{title}</title>
 <meta name="description" content="{desc}">
-<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="robots" content="{'noindex, follow' if 'stamp-duty/' + filename in NOINDEX else 'index, follow, max-snippet:-1, max-image-preview:large'}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tavion">
@@ -176,7 +176,7 @@ def page(filename, title, desc, body, active=None, jsonld=(), crumbs=None, slot=
     <p>Stamp duty on: {pop}</p>
     <p>Also free: <a href="../mortgage/" data-track="cross_app" data-label="mortgage">🔑 Mortgage calculator</a> · <a href="../salary/" data-track="cross_app" data-label="salary">💶 Take-home pay</a> · <a href="../rent/" data-track="cross_app" data-label="rent">🏠 Rent checker</a> · <a href="../welfare/" data-track="cross_app" data-label="welfare">🤝 Social welfare rates 2027</a> · <a href="../auto-enrolment/" data-track="cross_app" data-label="pension">🌱 Auto-enrolment pension</a></p>
     <p>Figures checked against Revenue in {CHECKED}. A free, independent tool from <a href="../">Tavion</a>, not affiliated with Revenue. Fees are typical estimates – get quotes. For your exact LPT use <a href="https://lpt.revenue.ie/lpt-web/reckoner/lpt.html" rel="noopener">Revenue's LPT calculator</a>.</p>
-    <p><a href="../privacy.html">Privacy &amp; cookies</a> · <a href="../" data-track="apps_click" data-label="stamp_footer">More free apps from Tavion</a></p>
+    <p><a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../editorial-policy.html">Editorial policy</a> · <a href="../privacy.html">Privacy &amp; cookies</a> · <a href="../" data-track="apps_click" data-label="stamp_footer">More free apps from Tavion</a></p>
   </div>
 </footer>
 <script src="js/site.js"></script>{extra}
@@ -524,5 +524,6 @@ if __name__ == "__main__":
     files = [("index.html", "0.9"), ("lpt.html", "0.9"), ("prices.html", "0.8"), ("lpt-bands.html", "0.8"), ("lpt-councils.html", "0.8"), ("lpt-payment-dates-2027.html", "0.8"), ("guide.html", "0.7"), ("faq.html", "0.7"),
              ("lpt-band-over-2-1-million.html", "0.5")] + [(pslug(p), "0.6") for p in PRICES] + [(f"lpt-band-{i + 1}.html", "0.6") for i in range(len(BANDS))] + \
             [(f"lpt-{k}.html", "0.6") for k in COUNCILS]
+    files = [f for f in files if 'stamp-duty/' + f[0] not in NOINDEX]
     update_sitemap(files); update_llms()
     print("Built", len(files), "pages in", os.path.normpath(ROOT))

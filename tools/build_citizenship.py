@@ -283,7 +283,7 @@ def page(filename, title, desc, body, active=None, jsonld=(), crumbs=None, slot=
     <nav aria-label="Citizenship pages"><a href="./">Calculator</a><a href="tracker.html">Application tracker</a><a href="stamps.html">All stamps</a><a href="requirements.html">Requirements &amp; fees</a><a href="faq.html">FAQ</a></nav>
     <p>Stamps explained: {footer_stamps}</p>
     <p>Information checked against Immigration Service Delivery (ISD) guidance in {CHECKED}. This is an independent, free tool from <a href="../">Tavion</a> and is not affiliated with ISD or the Department of Justice. It is general information, not legal advice – your official reckonable residence is assessed by ISD when you apply. Official source: <a href="{ISD}" rel="noopener">irishimmigration.ie</a>.</p>
-    <p><a href="../privacy.html">Privacy &amp; cookies</a> · <a href="../" data-track="apps_click" data-label="citizenship_footer">More free apps from Tavion</a></p>
+    <p><a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../editorial-policy.html">Editorial policy</a> · <a href="../privacy.html">Privacy &amp; cookies</a> · <a href="../" data-track="apps_click" data-label="citizenship_footer">More free apps from Tavion</a></p>
   </div>
 </footer>
 <script src="js/site.js"></script>{extra}

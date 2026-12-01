@@ -112,7 +112,7 @@ def share_html(text, url, label):
 # ---------------------------------------------------------------- engagement: next step + quick checks
 import sys as _sys
 _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from sitekit import engage, quick_check
+from sitekit import engage, quick_check, NOINDEX
 CTY = ["carlow", "cavan", "clare", "cork", "donegal", "dublin", "galway", "kerry", "kildare", "kilkenny", "laois", "leitrim", "limerick", "longford", "louth", "mayo",
        "meath", "monaghan", "offaly", "roscommon", "sligo", "tipperary", "waterford", "westmeath", "wexford", "wicklow"]
 def _cty(slug):
@@ -168,7 +168,7 @@ def page(filename, title, desc, body, active=None, jsonld=(), crumbs=None, slot=
 <script src="/assets/tavion.js"></script>
 <title>{title}</title>
 <meta name="description" content="{desc}">
-<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="robots" content="{'noindex, follow' if 'mortgage/' + filename in NOINDEX else 'index, follow, max-snippet:-1, max-image-preview:large'}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tavion">
@@ -205,7 +205,7 @@ def page(filename, title, desc, body, active=None, jsonld=(), crumbs=None, slot=
     <p>How much can I borrow on: {pop}</p>
     <p>House prices by county: {" · ".join(f'<a href="mortgage-{k}.html">{NAMES[k]}</a>' for k in ("dublin", "cork", "galway", "limerick", "kildare", "meath", "wicklow", "louth", "waterford"))} · <a href="counties.html">all counties</a> · <a href="salary-needed-to-buy-a-house.html">salary needed to buy</a></p>
     <p>Figures checked against the Central Bank of Ireland, Revenue, Citizens Information and the RTB in {CHECKED}. This is a free, independent tool from <a href="../">Tavion</a>, not financial advice and not a mortgage offer. Lenders decide what they'll lend – speak to a lender or an authorised mortgage broker, and compare costs on <a href="https://www.ccpc.ie/consumers/money/mortgages/" rel="noopener">ccpc.ie</a>.</p>
-    <p><a href="../privacy.html">Privacy &amp; cookies</a> · <a href="../" data-track="apps_click" data-label="mortgage_footer">More free apps from Tavion</a></p>
+    <p><a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../editorial-policy.html">Editorial policy</a> · <a href="../privacy.html">Privacy &amp; cookies</a> · <a href="../" data-track="apps_click" data-label="mortgage_footer">More free apps from Tavion</a></p>
   </div>
 </footer>
 <script src="js/site.js"></script>{extra}
@@ -758,5 +758,6 @@ if __name__ == "__main__":
     files = [("index.html", "0.9"), ("how-much-can-i-borrow.html", "0.9"), ("repayments.html", "0.8"), ("costs-of-buying.html", "0.8"), ("schemes.html", "0.8"),
              ("moving-home.html", "0.8"), ("first-time-buyers.html", "0.8"), ("central-bank-rules.html", "0.7"), ("counties.html", "0.9"), ("salary-needed-to-buy-a-house.html", "0.9"), ("faq.html", "0.7")] + \
             [(f"borrow-{a}.html", "0.6") for a in INCOMES] + [(f"repayments-{L}.html", "0.6") for L in LOANS] + [(f"mortgage-{k}.html", "0.8") for k in NAMES]
+    files = [f for f in files if 'mortgage/' + f[0] not in NOINDEX]
     update_sitemap(files); update_llms()
     print("Built", len(files), "pages in", os.path.normpath(ROOT))

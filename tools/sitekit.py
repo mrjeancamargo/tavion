@@ -87,6 +87,10 @@ def node(engine_path, script, q):
     p = subprocess.run(["node", "-e", script, engine_path], input=json.dumps(q), capture_output=True, text=True, encoding="utf-8", check=True)
     return json.loads(p.stdout)
 
+# Pages kept live but noindexed until they're expanded (see tools/data/noindex.txt). Delete a line and rebuild to re-index.
+_NI = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "noindex.txt")
+NOINDEX = {l.strip() for l in open(_NI, encoding="utf-8") if l.strip() and not l.startswith("#")} if os.path.exists(_NI) else set()
+
 class App:
     def __init__(self, folder, name, logo, brand, theme, tabs, footer_nav, src, cross, share_default, share_intro, label, disclaimer):
         self.folder, self.name, self.logo, self.theme, self.tabs = folder, name, logo, theme, tabs
@@ -118,6 +122,7 @@ class App:
 
     def page(self, filename, title, desc, body, active=None, jsonld=(), crumbs=None, slot="content", scripts=(), share_text=None, h1=None,
              sources=(), cross=None, cross_over=None, priority="0.6", next=None, noindex=False):
+        noindex = noindex or f"{self.folder}/{filename}" in NOINDEX
         url = self.BASE if filename == "index.html" else self.BASE + filename
         nx = next if next is not None else (self.next_for(filename) if hasattr(self, "next_for") else None)
         if nx: body = insert_next(body, next_card(nx))
@@ -184,7 +189,7 @@ class App:
     <nav aria-label="{self.name} pages">{self.footer_nav}</nav>
     <p>Also free from Tavion: {others}</p>
     <p>{self.disclaimer}</p>
-    <p><a href="../privacy.html">Privacy &amp; cookies</a> · <a href="../" data-track="apps_click" data-label="{self.label}_footer">More free apps from Tavion</a></p>
+    <p><a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../editorial-policy.html">Editorial policy</a> · <a href="../privacy.html">Privacy &amp; cookies</a> · <a href="../" data-track="apps_click" data-label="{self.label}_footer">More free apps from Tavion</a></p>
   </div>
 </footer>
 <script src="js/site.js"></script>{extra}
