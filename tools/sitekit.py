@@ -217,7 +217,7 @@ class App:
     <nav aria-label="{self.name} pages">{self.footer_nav}</nav>
     <p>Also free from Tavion: {others}</p>
     <p>{self.disclaimer}</p>
-    <p><a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../editorial-policy.html">Editorial policy</a> · <a href="../privacy.html">Privacy &amp; cookies</a> · <a href="../" data-track="apps_click" data-label="{self.label}_footer">More free apps from Tavion</a></p>
+    <p><a href="https://www.facebook.com/groups/1654910890013938" target="_blank" rel="noopener" data-track="community_click" data-label="fb_group_footer">👥 Facebook community</a> · <a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../editorial-policy.html">Editorial policy</a> · <a href="../privacy.html">Privacy &amp; cookies</a> · <a href="../" data-track="apps_click" data-label="{self.label}_footer">More free apps from Tavion</a></p>
   </div>
 </footer>
 <script src="js/site.js"></script>{extra}

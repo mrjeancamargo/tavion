@@ -176,7 +176,7 @@ def page(filename, title, desc, body, active=None, jsonld=(), crumbs=None, slot=
     <p>Stamp duty on: {pop}</p>
     <p>Also free: <a href="../mortgage/" data-track="cross_app" data-label="mortgage">🔑 Mortgage calculator</a> · <a href="../salary/" data-track="cross_app" data-label="salary">💶 Take-home pay</a> · <a href="../rent/" data-track="cross_app" data-label="rent">🏠 Rent checker</a> · <a href="../welfare/" data-track="cross_app" data-label="welfare">🤝 Social welfare rates 2027</a> · <a href="../auto-enrolment/" data-track="cross_app" data-label="pension">🌱 Auto-enrolment pension</a></p>
     <p>Figures checked against Revenue in {CHECKED}. A free, independent tool from <a href="../">Tavion</a>, not affiliated with Revenue. Fees are typical estimates – get quotes. For your exact LPT use <a href="https://lpt.revenue.ie/lpt-web/reckoner/lpt.html" rel="noopener">Revenue's LPT calculator</a>.</p>
-    <p><a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../editorial-policy.html">Editorial policy</a> · <a href="../privacy.html">Privacy &amp; cookies</a> · <a href="../" data-track="apps_click" data-label="stamp_footer">More free apps from Tavion</a></p>
+    <p><a href="https://www.facebook.com/groups/1654910890013938" target="_blank" rel="noopener" data-track="community_click" data-label="fb_group_footer">👥 Facebook community</a> · <a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../editorial-policy.html">Editorial policy</a> · <a href="../privacy.html">Privacy &amp; cookies</a> · <a href="../" data-track="apps_click" data-label="stamp_footer">More free apps from Tavion</a></p>
   </div>
 </footer>
 <script src="js/site.js"></script>{extra}

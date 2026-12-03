@@ -205,7 +205,7 @@ def page(filename, title, desc, body, active=None, jsonld=(), crumbs=None, slot=
     <p>How much can I borrow on: {pop}</p>
     <p>House prices by county: {" · ".join(f'<a href="mortgage-{k}.html">{NAMES[k]}</a>' for k in ("dublin", "cork", "galway", "limerick", "kildare", "meath", "wicklow", "louth", "waterford"))} · <a href="counties.html">all counties</a> · <a href="salary-needed-to-buy-a-house.html">salary needed to buy</a></p>
     <p>Figures checked against the Central Bank of Ireland, Revenue, Citizens Information and the RTB in {CHECKED}. This is a free, independent tool from <a href="../">Tavion</a>, not financial advice and not a mortgage offer. Lenders decide what they'll lend – speak to a lender or an authorised mortgage broker, and compare costs on <a href="https://www.ccpc.ie/consumers/money/mortgages/" rel="noopener">ccpc.ie</a>.</p>
-    <p><a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../editorial-policy.html">Editorial policy</a> · <a href="../privacy.html">Privacy &amp; cookies</a> · <a href="../" data-track="apps_click" data-label="mortgage_footer">More free apps from Tavion</a></p>
+    <p><a href="https://www.facebook.com/groups/1654910890013938" target="_blank" rel="noopener" data-track="community_click" data-label="fb_group_footer">👥 Facebook community</a> · <a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../editorial-policy.html">Editorial policy</a> · <a href="../privacy.html">Privacy &amp; cookies</a> · <a href="../" data-track="apps_click" data-label="mortgage_footer">More free apps from Tavion</a></p>
   </div>
 </footer>
 <script src="js/site.js"></script>{extra}
