@@ -310,3 +310,15 @@ ul.todo li::before { content: "☐"; position: absolute; left: 4px; top: 5px; co
 #miniOut { margin-top: 10px; font-weight: 600; }
 .filter-input { width: 100%; min-height: 46px; margin: 8px 0; }
 td.code { font-family: ui-monospace, Consolas, monospace; font-size: 14px; white-space: nowrap; }
+
+/* points finder + share card */
+.finder-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.tbl { overflow-x: auto; }
+button.star { background: none; border: 0; font-size: 22px; line-height: 1; cursor: pointer; color: var(--brand); padding: 2px 4px; }
+button.star.on { color: #d97706; }
+ol.picks { margin: 0; padding-left: 22px; }
+ol.picks li { display: flex; justify-content: space-between; gap: 8px; align-items: center; padding: 6px 0; border-bottom: 1px solid rgba(127,127,127,.2); }
+.pk-btns { white-space: nowrap; }
+button.mini { border: 1px solid rgba(127,127,127,.4); background: transparent; color: inherit; border-radius: 8px; padding: 2px 9px; margin-left: 4px; cursor: pointer; }
+#cardImg { width: 100%; max-width: 540px; border-radius: 12px; display: block; margin: 12px 0; }
+.cao-cd { font-weight: 700; }

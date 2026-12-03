@@ -182,9 +182,9 @@ BY_CODE = {c["code"]: c for c in COURSES}
 NONPORT = [c for c in COURSES if c["lp"] and c["lp"]["value"] and c["lp"]["value"] <= 625 and not c["lp"]["test"]]  # Leaving Cert points only
 
 app = App("cao", "CAO Points", "🎓", None, "#4338ca",
-          [("./", "Calculator"), ("points-table.html", "Points table"), ("colleges.html", "Colleges"), ("subjects.html", "Courses by subject"), ("careers.html", "Careers"),
+          [("./", "Calculator"), ("what-can-i-get.html", "What can I get?"), ("points-table.html", "Points table"), ("colleges.html", "Colleges"), ("subjects.html", "Courses by subject"), ("careers.html", "Careers"),
            ("courses-by-points.html", "By points"), ("dates-2027.html", "Dates 2027"), ("hear-dare.html", "HEAR & DARE"), ("faq.html", "FAQ")],
-          ('<a href="./">CAO points calculator</a><a href="points-table.html">CAO points table</a><a href="all-courses.html">All 2027 courses</a><a href="colleges.html">Colleges</a>'
+          ('<a href="./">CAO points calculator</a><a href="what-can-i-get.html">What can I get with my points?</a><a href="points-table.html">CAO points table</a><a href="all-courses.html">All 2027 courses</a><a href="colleges.html">Colleges</a>'
            '<a href="counties.html">By county</a><a href="subjects.html">By subject</a><a href="careers.html">By career</a><a href="courses-by-points.html">By points</a><a href="points-changes-2026.html">2026 points changes</a>'
            '<a href="dates-2027.html">CAO dates 2027</a><a href="how-to-fill-in-cao-form.html">How to fill in the CAO form</a><a href="hear-dare.html">HEAR &amp; DARE</a><a href="medicine-hpat.html">Medicine &amp; HPAT</a><a href="portfolio-courses.html">Portfolio courses</a>'
            '<a href="qqi-fet.html">QQI FET points</a><a href="a-level-cao-points.html">A-level to CAO points</a><a href="ib-cao-points.html">IB to CAO points</a><a href="faq.html">FAQ</a>'),
@@ -261,6 +261,7 @@ def build_index():
 <p>Example: H3 English, H4 Irish, H5 Maths, O2 French, H4 Biology, H3 Business, H5 Geography = <strong>{ex['total']} points</strong> (best six, including the {ex['bonus']}-point maths bonus). <a href="points-table.html">Full points table →</a></p>
 <h2>Find courses</h2>
 <div class="chip-list">{"".join(f'<a href="subject-{k}.html">{v[1]} {v[0]}</a>' for k, v in AREAS.items())}</div>
+<p><a class="btn" href="what-can-i-get.html" data-track="finder_click" data-label="calc_index">🔎 What can I get with my points? Course finder + share card</a></p>
 <div class="chip-list">{"".join(f'<a href="courses-with-{n}-points.html">{n} points</a>' for n in BANDS)}</div>
 <div class="chip-list">{"".join(f'<a href="career-{k}.html">{CAREER_INFO[k][1]} {CAREER_INFO[k][0]}</a>' for k in list(CAREER_COURSES)[:16])}<a href="careers.html">All careers →</a></div>
 <div class="cta"><h2>CAO closes 1 February 2027</h2><p>Apply by 20 January 2027 for the €35 discounted fee.</p><a class="btn" href="how-to-fill-in-cao-form.html">How to fill in the CAO form</a> <a class="btn" href="dates-2027.html">All 2027 CAO dates</a></div>"""
@@ -1020,6 +1021,52 @@ document.getElementById("ibs").addEventListener("input",r);document.getElementBy
              body, jsonld=[faq_ld(faqs)], crumbs=[("CAO points", "./"), ("IB to CAO points", None)], h1="IB to CAO points (2027)",
              sources=("euguide",), cross=CROSS, priority="0.8", share_text="IB score to CAO points – official 2027 table and calculator:")
 
+# ---------- "What can I get with my points?" finder + share card ----------
+def build_finder():
+    n = {k: len([c for c in NONPORT if c["lp"]["value"] <= k and c["ly"] == "2026"]) for k in (300, 400, 500)}
+    body = f"""<p class="lead">Type in your points (or the points you're aiming for) and see every CAO course that last year's Round 1 cut-off says you could get, by county, subject and level. Then star your favourites and make a shareable “My top CAO choices” card.</p>
+<p class="small"><span class="cao-cd">CAO 2027 closes 1 February 2027 at 17:00.</span></p>
+<form id="finder" class="card" novalidate>
+  <label for="fPts" class="big-label">Your CAO points</label>
+  <input id="fPts" type="number" inputmode="numeric" min="0" max="625" placeholder="e.g. 450">
+  <p class="muted small" style="margin:4px 0 10px">Don't know them yet? <a href="./">Work out your points from your grades</a>.</p>
+  <div class="finder-row">
+    <label>County<select id="fCounty"><option value="">Anywhere</option></select></label>
+    <label>Subject area<select id="fArea"><option value="">Any subject</option></select></label>
+    <label>Level<select id="fLevel"><option value="">Level 8, 7 and 6</option><option value="8">Level 8 (honours degree)</option><option value="7">Level 7 (ordinary degree)</option><option value="6">Level 6 (higher certificate)</option></select></label>
+  </div>
+  <div class="btn-row"><button type="submit" class="btn primary">Show my courses</button></div>
+  <p class="muted small" style="margin-bottom:0">🔒 Runs on your phone. Your points and list are not sent to us.</p>
+</form>
+<div id="finderOut" aria-live="polite"></div>
+<div class="ad" data-slot="result"></div>
+<h2>⭐ My CAO list</h2>
+<div class="card"><div id="myList"></div>
+<div id="cardBox" hidden><div class="btn-row"><button type="button" class="btn primary" id="mkCard">Make my share card</button></div>
+<img id="cardImg" alt="My top CAO choices card" hidden>
+<div id="cardActs" class="btn-row" hidden><button type="button" class="btn" id="dlCard">⬇ Download image</button> <button type="button" class="btn" id="shCard" hidden>📤 Share</button></div>
+<p class="muted small" style="margin:6px 0 0">Post it to your story or send it to your family group. Your top 5 go on the card.</p></div></div>
+<h2>How to use last year's points</h2>
+<div class="card"><ol class="steps">
+<li><strong>Points are set by demand.</strong> A cut-off is the points of the last person offered a place in Round 1, so it moves every year.</li>
+<li><strong>List courses in your genuine order of preference</strong>: dream courses at the top, even if they're above your points, and safer ones below.</li>
+<li><strong>Use both lists</strong>: up to 10 Level 8 and 10 Level 7/6 courses. They're handled separately.</li>
+<li><strong>Check minimum entry requirements</strong> (for example Maths or a language) on each course page: points alone are not enough.</li>
+<li><strong>Courses marked #</strong> include a test, interview or portfolio, so those points can go above 625 and aren't shown here.</li>
+</ol></div>
+<p>For scale: in 2026 about <strong>{n[300]}</strong> courses had a cut-off at or below 300 points, <strong>{n[400]}</strong> at or below 400 and <strong>{n[500]}</strong> at or below 500. <a href="courses-by-points.html">Courses by points band →</a></p>"""
+    faqs = [("What courses can I get with my points?", f"Enter your points to see every CAO course whose 2026 Round 1 cut-off was at or below them. For example about {n[400]} courses were at or below 400 points in 2026."),
+            ("Are last year's CAO points a guarantee?", "No. Points depend on how many people apply and how they do, so they can go up or down. Use them as a guide and put courses in your genuine order of preference."),
+            ("How many courses can I put on my CAO form?", "Up to 10 on the Level 8 list and up to 10 on the Level 7/6 list.")]
+    ld = {"@context": "https://schema.org", "@type": "WebApplication", "name": "What can I get with my CAO points?", "url": app.BASE + "what-can-i-get.html",
+          "applicationCategory": "EducationalApplication", "operatingSystem": "Any", "isAccessibleForFree": True, "inLanguage": "en-IE",
+          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}
+    app.page("what-can-i-get.html", "What Can I Get With My Points? CAO 2027 Course Finder | Ireland",
+             "Type your CAO points and see every 2027 course you could get on 2026 points, by county, subject and level. Star your favourites and make a shareable top-choices card.",
+             body, active="What can I get?", jsonld=[ld, faq_ld(faqs)], slot="calculator", scripts=["js/finder.js"], crumbs=[("CAO points", "./"), ("What can I get?", None)],
+             h1="What can I get with my points?", sources=("pts", "courses"), cross=CROSS, priority="0.9",
+             share_text="Type your CAO points and see every course you could get (2026 points):")
+
 # ---------------------------------------------------------------- engagement
 def _cao_next(fn):
     if fn == "index.html": return None
@@ -1033,7 +1080,7 @@ EARNING = {"mh102-arts-with-education-studies-maynooth-university.html"}
 
 if __name__ == "__main__":
     write_json()
-    build_index(); build_points_table(); build_course_pages(); build_colleges(); build_counties(); build_subjects(); build_bands(); build_careers(); build_all_and_changes(); build_guides()
+    build_index(); build_points_table(); build_course_pages(); build_colleges(); build_counties(); build_subjects(); build_bands(); build_careers(); build_all_and_changes(); build_guides(); build_finder()
     og_image(os.path.join(app.root, "og.png"), "LEAVING CERT 2027", "CAO points", "calculator", "Your points · the courses they get you", f"{len(COURSES):,} courses with 2026 points",
              "tavion.ie/cao  ·  free, no sign-up", (165, 180, 252), (67, 56, 202), (30, 25, 80))
     app.update_sitemap()

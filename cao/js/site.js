@@ -60,3 +60,13 @@
   inp.addEventListener("input", function () { check(false); });
   if (inp.value) check(false);
 })();
+
+// CAO deadline countdown: <span class="cao-cd"></span>
+(function () {
+  var els = document.querySelectorAll(".cao-cd"); if (!els.length) return;
+  var end = Date.UTC(2027, 1, 1, 17, 0, 0), ms = end - Date.now(), d = Math.ceil(ms / 864e5), t;
+  if (ms <= 0) t = "The 1 February 2027 CAO deadline has passed – Change of Mind opens 5 May.";
+  else if (d <= 1) t = "⏳ The CAO closes TODAY at 17:00!";
+  else t = "⏳ " + d + " days left to apply to the CAO (closes 1 February 2027, 17:00)";
+  [].forEach.call(els, function (e) { e.textContent = t; });
+})();

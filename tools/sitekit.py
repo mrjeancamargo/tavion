@@ -91,8 +91,18 @@ def _group(app):
             'Every Thursday members post their dates so you can see what to expect.</p>'
             f'<a class="btn" href="{PERMITS_GROUP}" target="_blank" rel="noopener" data-track="community_click" data-label="fb_group_{app}">Join the group on Facebook ↗</a>'
             '<p class="muted small" style="margin:8px 0 0">Run by Tavion. Posts are from members and are general information, not legal advice.</p></div>')
+CAO_GROUP = "https://www.facebook.com/groups/1490182719917621"
+def _cao_group(app):
+    return ('<div class="card partner"><div class="tl">👥 CAO 2027 help group on Facebook</div>'
+            '<p class="small" style="margin:4px 0 6px"><span class="cao-cd">CAO 2027 closes 1 February 2027 at 17:00.</span></p>'
+            '<p class="small" style="margin:0 0 10px">Free group for Leaving Cert students and parents: ask about points, courses, HEAR/DARE and the CAO form, '
+            'get the deadline reminders, and hear from current students what courses are really like.</p>'
+            f'<a class="btn" href="{CAO_GROUP}" target="_blank" rel="noopener" data-track="community_click" data-label="fb_cao_group_{app}">Join the CAO group on Facebook ↗</a> '
+            f'<a class="btn" href="what-can-i-get.html" data-track="finder_click" data-label="card_{app}">What can I get with my points?</a>'
+            '<p class="muted small" style="margin:8px 0 0">Run by Tavion. Members share general information, not official advice: always check cao.ie.</p></div>')
 PARTNERS = {"work-permit": lambda fn: _group("work_permit") + _wise("work_permit"), "citizenship": lambda fn: _group("citizenship") + _wise("citizenship"),
-            "rent": lambda fn: _wise("rent") if fn == "index.html" else ""}
+            "rent": lambda fn: _wise("rent") if fn == "index.html" else "",
+            "cao": lambda fn: _cao_group("cao_" + fn.replace(".html", "").replace("-", "_")[:40])}
 def add_partner(body, folder, filename):
     card = PARTNERS.get(folder, lambda fn: "")(filename)
     if not card or filename in ("404.html",): return body
@@ -217,7 +227,7 @@ class App:
     <nav aria-label="{self.name} pages">{self.footer_nav}</nav>
     <p>Also free from Tavion: {others}</p>
     <p>{self.disclaimer}</p>
-    <p><a href="https://www.facebook.com/groups/1654910890013938" target="_blank" rel="noopener" data-track="community_click" data-label="fb_group_footer">👥 Facebook community</a> · <a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../editorial-policy.html">Editorial policy</a> · <a href="../privacy.html">Privacy &amp; cookies</a> · <a href="../" data-track="apps_click" data-label="{self.label}_footer">More free apps from Tavion</a></p>
+    <p><a href="{CAO_GROUP if self.folder == 'cao' else PERMITS_GROUP}" target="_blank" rel="noopener" data-track="community_click" data-label="{'fb_cao_group_footer' if self.folder == 'cao' else 'fb_group_footer'}">👥 Facebook community</a> · <a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../editorial-policy.html">Editorial policy</a> · <a href="../privacy.html">Privacy &amp; cookies</a> · <a href="../" data-track="apps_click" data-label="{self.label}_footer">More free apps from Tavion</a></p>
   </div>
 </footer>
 <script src="js/site.js"></script>{extra}
