@@ -84,7 +84,14 @@ def _wise(app):
             f'<a class="btn" href="{WISE}" target="_blank" rel="sponsored nofollow noopener" data-track="affiliate_click" data-label="wise_{app}">Open a free Wise account ↗</a>'
             '<p class="muted small" style="margin:8px 0 0">Referral link – Tavion may get a reward if you sign up. It doesn’t change the price you pay. '
             '<a href="../editorial-policy.html#partners">How we choose partners</a></p></div>')
-PARTNERS = {"work-permit": lambda fn: _wise("work_permit"), "citizenship": lambda fn: _wise("citizenship"),
+PERMITS_GROUP = "https://www.facebook.com/groups/1654910890013938"
+def _group(app):
+    return ('<div class="card partner"><div class="tl">👥 Join the community: Ireland Work Permits, Stamps &amp; Citizenship</div>'
+            '<p class="small" style="margin:4px 0 10px">A free Facebook group where people share real application timelines, ask questions about permits, stamps and citizenship, and help each other. '
+            'Every Thursday members post their dates so you can see what to expect.</p>'
+            f'<a class="btn" href="{PERMITS_GROUP}" target="_blank" rel="noopener" data-track="community_click" data-label="fb_group_{app}">Join the group on Facebook ↗</a>'
+            '<p class="muted small" style="margin:8px 0 0">Run by Tavion. Posts are from members and are general information, not legal advice.</p></div>')
+PARTNERS = {"work-permit": lambda fn: _group("work_permit") + _wise("work_permit"), "citizenship": lambda fn: _group("citizenship") + _wise("citizenship"),
             "rent": lambda fn: _wise("rent") if fn == "index.html" else ""}
 def add_partner(body, folder, filename):
     card = PARTNERS.get(folder, lambda fn: "")(filename)
