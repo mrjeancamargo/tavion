@@ -100,9 +100,22 @@ def _cao_group(app):
             f'<a class="btn" href="{CAO_GROUP}" target="_blank" rel="noopener" data-track="community_click" data-label="fb_cao_group_{app}">Join the CAO group on Facebook ↗</a> '
             f'<a class="btn" href="what-can-i-get.html" data-track="finder_click" data-label="card_{app}">What can I get with my points?</a>'
             '<p class="muted small" style="margin:8px 0 0">Run by Tavion. Members share general information, not official advice: always check cao.ie.</p></div>')
+def _visa_route(app):
+    """Course pages: the student-to-work visa route for non-EU students (facts from the citizenship and work-permit pages)."""
+    t = lambda href, txt, lab: f'<a href="{href}" data-track="visa_route_click" data-label="{lab}_{app}">{txt}</a>'
+    return ('<div class="card partner"><div class="tl">🌍 Studying here from outside the EU? Your visa route after the course</div>'
+            '<ol class="small" style="margin:6px 0 8px;padding-left:20px">'
+            f'<li><b>Stamp 2 while you study:</b> casual work only, up to 20 hours a week in term and 40 in holidays. These years don’t count towards citizenship. {t("../citizenship/stamp-2.html", "Stamp 2 →", "stamp2")}</li>'
+            f'<li><b>Stamp 1G when you graduate:</b> usually 12 months (a possible further 12 for master’s graduates) to work full-time without a permit. This time does count towards citizenship. {t("../citizenship/stamp-1g.html", "Stamp 1G →", "stamp1g")}</li>'
+            f'<li><b>A work permit before your 1G ends:</b> recent graduates can qualify at a lower salary, €34,009 for a General Employment Permit or €36,848 for Critical Skills. {t("../work-permit/graduate-rates.html", "Graduate rates →", "grad_rates")}</li>'
+            '</ol>'
+            f'<a class="btn" href="{PERMITS_GROUP}" target="_blank" rel="noopener" data-track="community_click" data-label="fb_group_visa_{app}">Ask in the work permits group ↗</a> '
+            f'<a class="btn" href="../citizenship/" data-track="visa_route_click" data-label="citizenship_{app}">When could I get citizenship?</a>'
+            '<p class="muted small" style="margin:8px 0 0">General information from ISD and DETE guidance, not legal advice. Always check irishimmigration.ie.</p></div>')
 PARTNERS = {"work-permit": lambda fn: _group("work_permit") + _wise("work_permit"), "citizenship": lambda fn: _group("citizenship") + _wise("citizenship"),
             "rent": lambda fn: _wise("rent") if fn == "index.html" else "",
-            "cao": lambda fn: _cao_group("cao_" + fn.replace(".html", "").replace("-", "_")[:40])}
+            "cao": lambda fn: _cao_group("cao_" + fn.replace(".html", "").replace("-", "_")[:40])
+                    + (_visa_route("cao_" + fn[:5]) if re.match(r"[a-z]{2}\d{3}-", fn) else "")}
 def add_partner(body, folder, filename):
     card = PARTNERS.get(folder, lambda fn: "")(filename)
     if not card or filename in ("404.html",): return body
