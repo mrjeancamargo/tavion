@@ -18,6 +18,13 @@ ISD_PROOFS = "https://www.irishimmigration.ie/how-to-become-a-citizen/become-an-
 TABS = [("./", "Calculator"), ("tracker.html", "Tracker"), ("stamps.html", "Stamps"),
         ("requirements.html", "Requirements"), ("faq.html", "FAQ")]
 
+# Immigration & citizenship updates (official-source news). One entry per real change, newest first.
+# Filled by the daily "tavion-immigration-updates" task; see tools/data/README-updates.md.
+UPDATES_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "immigration_updates.json")
+UPDATES = json.load(open(UPDATES_FILE, encoding="utf-8")) if os.path.exists(UPDATES_FILE) else []
+if UPDATES:
+    TABS.append(("updates.html", "Updates"))
+
 WA_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>'
 FB_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>'
 
@@ -604,7 +611,62 @@ def build_faq():
                            body, active="FAQ", jsonld=[ld], crumbs=[("Citizenship", "./"), ("FAQ", None)], h1="Irish citizenship: frequently asked questions",
                            share_text="Irish citizenship questions answered – days needed, stamps, fees and more:"))
 
+# ---------------------------------------------------------------- updates (official-source news)
+def _date_long(iso):
+    import datetime as _d
+    d = _d.date.fromisoformat(iso)
+    return f"{d.day} {d.strftime('%B %Y')}"
+
+def build_updates():
+    if not UPDATES:
+        return []
+    import re
+    items = sorted(UPDATES, key=lambda u: u["date"], reverse=True)
+    files = []
+    for u in items:
+        fn = "update-" + u["slug"] + ".html"
+        src = "".join(f'<li><a href="{url}" rel="noopener" target="_blank">{label}</a></li>' for label, url in u["sources"])
+        faq = u.get("faq") or []
+        faq_html = "".join(f'<details class="faq"><summary>{q}</summary><div>{a}</div></details>' for q, a in faq)
+        ld = [{"@context": "https://schema.org", "@type": "NewsArticle", "headline": u["title"][:110], "description": u["desc"],
+               "datePublished": u["date"], "dateModified": u.get("updated", u["date"]), "mainEntityOfPage": BASE + fn,
+               "author": {"@type": "Organization", "name": "Tavion"}, "publisher": {"@type": "Organization", "name": "Tavion", "url": "https://tavion.ie/"},
+               "isBasedOn": [url for _, url in u["sources"]]}]
+        if faq:
+            ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a).strip()}} for q, a in faq]})
+        body = f"""<p class="updated">{u["category"]} · Published {_date_long(u["date"])}{(" · Updated " + _date_long(u["updated"])) if u.get("updated") else ""}</p>
+<p class="lead">{u["summary"]}</p>
+{u["body_html"]}
+{('<h2>Questions</h2>' + faq_html) if faq else ''}
+<h2>Official sources</h2><ul>{src}</ul>
+<p class="muted">Tavion is independent and not affiliated with the Department of Justice or ISD. This is general information based on the official sources above, not legal advice.</p>
+<div class="cta"><h2>When can you apply for citizenship?</h2><p>Add your stamps and trips abroad to see your earliest application date.</p><a class="btn" href="./">Open the calculator</a></div>
+<p><a href="updates.html">← All immigration &amp; citizenship updates</a></p>"""
+        write(fn, page(fn, u["title"], u["desc"], body, active="Updates", jsonld=ld,
+                       crumbs=[("Citizenship", "./"), ("Updates", "updates.html"), (u["h1"][:60], None)], h1=u["h1"],
+                       share_text=u["h1"] + " –"))
+        files.append(fn)
+    rows = "".join(f'<li><a href="update-{u["slug"]}.html"><strong>{u["h1"]}</strong></a><br><span class="muted">{_date_long(u["date"])} · {u["category"]}</span><br>{u["summary"]}</li>' for u in items)
+    body = f"""<p class="lead">Changes to Irish immigration, naturalisation and citizenship rules, explained in plain English. Every update is based only on official Irish Government sources (gov.ie, irishimmigration.ie, the Oireachtas and the Irish Statute Book).</p>
+<ul class="updates">{rows}</ul>"""
+    write("updates.html", page("updates.html", "Irish Immigration & Citizenship Updates – Official Changes Explained",
+                               "The latest official changes to Irish naturalisation, citizenship ceremonies, immigration permissions and fees, explained in plain English with links to gov.ie and ISD.",
+                               body, active="Updates", crumbs=[("Citizenship", "./"), ("Updates", None)], h1="Immigration & citizenship updates"))
+    files.append("updates.html")
+    # make sure every update page is in the sitemap (citizenship entries are kept by hand)
+    sm = os.path.join(ROOT, "..", "sitemap.xml")
+    xml = open(sm, encoding="utf-8").read()
+    import datetime as _d
+    add = "".join(f'\n  <url><loc>{BASE}{fn}</loc><lastmod>{_d.date.today().isoformat()}</lastmod><priority>0.6</priority></url>'
+                  for fn in files if f"<loc>{BASE}{fn}</loc>" not in xml)
+    if add:
+        xml = xml.replace("\n</urlset>", add + "\n</urlset>")
+        open(sm, "w", encoding="utf-8", newline="\n").write(xml)
+    import sitemap_dates; sitemap_dates.run(quiet=True)
+    return files
+
 if __name__ == "__main__":
     os.makedirs(ROOT, exist_ok=True)
-    build_index(); build_tracker(); build_stamps(); build_requirements(); build_faq()
+    build_index(); build_tracker(); build_stamps(); build_requirements(); build_faq(); build_updates()
     print("Built", len(os.listdir(ROOT)), "entries in", os.path.normpath(ROOT))
