@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sitekit import App, eur, lis, table, faq_ld, faq_html, key_facts, node, og_image, TODAY
 
 ENGINE = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "welfare", "js", "welfare.js"))
-CHECKED = "12 December 2026"
+CHECKED = "18 December 2026"
 CI = "https://www.citizensinformation.ie"
 SRC = {
     "dsp27": ("Department of Social Protection – Budget 2027 factsheet (rates from January 2027)", "https://www.inou.ie/assets/files/pdf/budget_factsheet_2027_-_department_of_social_protection.pdf"),
@@ -366,8 +366,9 @@ def build_dates():
 <div class="ad" data-slot="content"></div>
 <h2>Child Benefit questions</h2>{faq_html(cb_faq)}
 <p>Also for families: <a href="child-support-payment.html">Child Support Payment</a> · <a href="working-family-payment.html">Working Family Payment</a> · <a href="back-to-school-allowance.html">Back to School Allowance</a> · <a href="one-parent-family-payment.html">One-Parent Family Payment</a> · <a href="payment-dates.html">All payment dates</a></p>"""
-    app.page("child-benefit-payment-dates.html", f"Child Benefit Payment Dates Dec 2026 & 2027 – Next: {short(dec26)}",
-             f"When is Child Benefit paid in December 2026? Next payment {short(dec26)}, then {short(jan27)}. See every 2027 date, how bank holidays move it and whether there's a Christmas double payment.",
+    app.page("child-benefit-payment-dates.html", f"Child Benefit Payment Dates Dec 2026 & 2027 – Next: {short(nxt)}",
+             (f"When is Child Benefit paid in December 2026? Paid {short(dec26)}; next payment {short(nxt)}. See" if datetime.date.fromisoformat(dec26) < TODAY else f"When is Child Benefit paid in December 2026? Next payment {short(dec26)}, then {short(jan27)}. See")
+             + f" every 2027 date, how bank holidays move it and whether there's a Christmas double payment.",
              body, active="Payment dates", jsonld=[faq_ld(cb_faq)],
              crumbs=[("Welfare", "./"), ("Payment dates", "payment-dates.html"), ("Child Benefit dates", None)], h1="Child Benefit payment dates 2026 and 2027",
              sources=("ci_child-benefit", "dsp27"), cross=["salary", "mortgage", "rent"], priority="0.9")
