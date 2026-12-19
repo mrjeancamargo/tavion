@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-adsense-account" content="ca-pub-1899156597455780">
+<script src="/assets/tavion.js"></script>
+<title>Pip's Star Hunt – Free Kids Game with Pip the Lantern Fox (20 Levels)</title>
+<meta name="description" content="Free kids game for phones and tablets: help Pip the Lantern Fox find the fallen stars in the dark meadow. 20 gentle levels, no sign-up, no download.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://tavion.ie/pip-game/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tavion">
+<meta property="og:locale" content="en_IE">
+<meta property="og:url" content="https://tavion.ie/pip-game/">
+<meta property="og:title" content="Pip's Star Hunt – Free Kids Game with Pip the Lantern Fox (20 Levels)">
+<meta property="og:description" content="Free kids game for phones and tablets: help Pip the Lantern Fox find the fallen stars in the dark meadow. 20 gentle levels, no sign-up, no download.">
+<meta property="og:image" content="https://tavion.ie/pip-game/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2a1f5c">
+<link rel="icon" href="../images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../images/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Pip's Star Hunt", "url": "https://tavion.ie/pip-game/", "genre": ["Educational", "Casual"], "gamePlatform": ["Web browser", "Mobile"], "applicationCategory": "Game", "operatingSystem": "Any", "isAccessibleForFree": true, "audience": {"@type": "PeopleAudience", "suggestedMinAge": 3}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "description": "A free touch game: guide Pip the Lantern Fox with your finger, light the dark meadow with her lantern and find the fallen stars. 20 levels."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is Pip's Star Hunt free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It's free to play in your browser, with no sign-up, no download and no in-app purchases. There are ads on the page around the game, never inside it."}}, {"@type": "Question", "name": "What age is the game for?", "acceptedAnswer": {"@type": "Answer", "text": "It's made for little explorers of about 3 to 7 playing with a grown-up, but anyone can play. There's no way to lose: every level ends when Pip has found all her stars, and the 1–3 star rating only shows how quickly."}}, {"@type": "Question", "name": "How do you play on a phone or tablet?", "acceptedAnswer": {"@type": "Answer", "text": "Tap or drag your finger where Pip should go. She walks there and her lantern lights up the dark. Touch each glowing star to collect it. On a computer you can click, or use the arrow keys."}}, {"@type": "Question", "name": "Is my child's progress saved?", "acceptedAnswer": {"@type": "Answer", "text": "Only on this device, in the browser's own storage. Nothing is sent to us or stored on a server, so there's no account. Clearing your browser data, or using a different phone, starts again from level 1."}}, {"@type": "Question", "name": "What are the sleepy clouds?", "acceptedAnswer": {"@type": "Answer", "text": "From level 8, sleepy clouds drift across the meadow. If Pip bumps into one, her lantern dims for a moment. It's not a fail, it just makes the stars harder to see."}}, {"@type": "Question", "name": "Who is Pip the Lantern Fox?", "acceptedAnswer": {"@type": "Answer", "text": "Pip is a curious little fox with a teal scarf and a glowing paper lantern on the tip of her tail. She has her own short videos on YouTube: Pip the Lantern Fox."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Pip's Star Hunt – Free Kids Game with Pip the Lantern Fox (20 Levels)", "url": "https://tavion.ie/pip-game/", "description": "Free kids game for phones and tablets: help Pip the Lantern Fox find the fallen stars in the dark meadow. 20 gentle levels, no sign-up, no download.", "inLanguage": "en-IE", "dateModified": "2026-12-19", "isPartOf": {"@type": "WebSite", "name": "Tavion", "url": "https://tavion.ie/"}, "publisher": {"@type": "Organization", "name": "Tavion", "url": "https://tavion.ie/", "logo": "https://tavion.ie/images/logo.png"}, "citation": []}</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar"><a class="logo" href="./"><b>🦊</b> Pip's Star Hunt</a><a class="small" href="../" data-track="apps_click" data-label="pip_header">More Tavion apps</a></div>
+  <nav class="tabs" aria-label="Sections"><div class="wrap"><a href="./">Play</a></div></nav>
+</header>
+<main class="wrap">
+
+<h1>Pip's Star Hunt 🦊⭐</h1>
+<script>/* family game: non-personalised ads, no ad-personalisation signals */(window.adsbygoogle = window.adsbygoogle || []).requestNonPersonalizedAds = 1; if (window.gtag) gtag("set", "allow_ad_personalization_signals", false);</script>
+<p class="lead">A free, gentle game for little explorers: tap where Pip should go, light up the dark meadow with her lantern and find every fallen star. 20 levels, made for phones and tablets.</p>
+<div class="pip-stage" id="pipStage">
+  <canvas id="pipCanvas" aria-label="Pip's Star Hunt game area"></canvas>
+  <div class="pip-hud" id="pipHud" hidden>
+    <span class="pill" id="hudLevel">Level 1</span><span class="pill" id="hudStars">⭐ 0 / 3</span>
+    <span class="sp"></span>
+    <button type="button" data-act="mute" aria-label="Sound on or off">🔊</button>
+    <button type="button" data-act="pause" aria-label="Pause">⏸</button>
+  </div>
+  <div class="pip-ov" id="ovStart">
+    <div class="ov-card">
+      <div class="ov-fox" aria-hidden="true">🦊🏮</div>
+      <h2>Pip's Star Hunt</h2>
+      <p>The stars fell into the dark meadow! Help Pip light the way with her lantern and find them all.</p>
+      <button type="button" class="big" data-act="play" id="startContinue">▶ Play</button>
+      <div class="row"><button type="button" data-act="levels">Levels</button><button type="button" data-act="mute" aria-label="Sound on or off">🔊</button></div>
+      <a class="yt" href="https://www.youtube.com/@PipLanternFox" target="_blank" rel="noopener" data-track="youtube_click" data-label="start_screen">▶ Watch Pip on YouTube</a>
+    </div>
+  </div>
+  <div class="pip-ov" id="ovLevels" hidden>
+    <div class="ov-card wide">
+      <h2>Choose a level</h2><p class="tot" id="lvTotal"></p>
+      <div class="lv-grid" id="lvGrid"></div>
+      <div class="row"><button type="button" data-act="home">◀ Back</button><button type="button" data-act="reset" class="ghost">Start again</button></div>
+    </div>
+  </div>
+  <div class="pip-ov" id="ovDone" hidden>
+    <div class="ov-card">
+      <h2 id="doneTitle">Level complete!</h2>
+      <div class="rate" id="doneRate"></div><p class="muted-l" id="doneTime"></p>
+      <p>Ooh! Pip's lantern found every star!</p>
+      <button type="button" class="big" data-act="next">Next level ▶</button>
+      <div class="row"><button type="button" data-act="again">↻ Again</button><button type="button" data-act="levels">Levels</button></div>
+    </div>
+  </div>
+  <div class="pip-ov" id="ovPause" hidden>
+    <div class="ov-card">
+      <h2>Paused</h2>
+      <button type="button" class="big" data-act="resume">▶ Keep playing</button>
+      <div class="row"><button type="button" data-act="levels">Levels</button><button type="button" data-act="mute" aria-label="Sound on or off">🔊</button></div>
+    </div>
+  </div>
+  <div class="pip-ov" id="ovEnd" hidden>
+    <div class="ov-card">
+      <div class="ov-fox" aria-hidden="true">🌟🦊🌟</div>
+      <h2>You found every star!</h2>
+      <p>All 20 levels done. Total: <b id="endStars"></b> ★</p>
+      <p>Lantern off. Sweet dreams, explorers.</p>
+      <a class="big yt" href="https://www.youtube.com/@PipLanternFox" target="_blank" rel="noopener" data-track="youtube_click" data-label="end_screen">▶ Watch more Pip on YouTube</a>
+      <div class="row"><button type="button" data-act="levels">Levels</button><button type="button" data-act="home">Home</button></div>
+    </div>
+  </div>
+</div>
+<div class="ad" data-slot="game"></div>
+<div class="pip-yt">
+  <div><b>🦊 Meet Pip on YouTube</b><p>Short, calm videos with Pip the Lantern Fox: animal sounds, cozy night adventures and songs.</p></div>
+  <a class="btn" href="https://www.youtube.com/@PipLanternFox" target="_blank" rel="noopener" data-track="youtube_click" data-label="page_card">Watch on YouTube ↗</a>
+</div>
+<h2>How to play</h2>
+<ul>
+<li><b>Tap or drag</b> where Pip should walk. Her lantern lights the way.</li>
+<li><b>Find the stars.</b> They twinkle faintly in the dark, so look closely. Touch one to collect it.</li>
+<li><b>Bushes and rocks</b> block the path from level 4, so walk around them.</li>
+<li><b>Sleepy clouds</b> drift by from level 8. Bump one and the lantern dims for a moment.</li>
+<li><b>Wandering stars</b> start moving from level 12, and the lantern gets a little smaller each level.</li>
+<li>Find all the stars quickly for <b>3 ★</b>. You can always play a level again.</li>
+</ul>
+<h2>For parents</h2>
+<ul>
+<li>No sign-up, no download, no chat and no in-app purchases.</li>
+<li>Progress is saved only in this browser on this device. Nothing is sent to a server.</li>
+<li>There's no way to lose and no timer on screen, so it stays calm.</li>
+<li>Ads appear only on the page below and around the game, never inside it or over the buttons.</li>
+<li>Sound can be switched off with the 🔊 button.</li>
+</ul>
+<h2>Questions</h2><details class="faq"><summary>Is Pip's Star Hunt free?</summary><div><p>Yes. It's free to play in your browser, with no sign-up, no download and no in-app purchases. There are ads on the page around the game, never inside it.</p></div></details><details class="faq"><summary>What age is the game for?</summary><div><p>It's made for little explorers of about 3 to 7 playing with a grown-up, but anyone can play. There's no way to lose: every level ends when Pip has found all her stars, and the 1–3 star rating only shows how quickly.</p></div></details><details class="faq"><summary>How do you play on a phone or tablet?</summary><div><p>Tap or drag your finger where Pip should go. She walks there and her lantern lights up the dark. Touch each glowing star to collect it. On a computer you can click, or use the arrow keys.</p></div></details><details class="faq"><summary>Is my child's progress saved?</summary><div><p>Only on this device, in the browser's own storage. Nothing is sent to us or stored on a server, so there's no account. Clearing your browser data, or using a different phone, starts again from level 1.</p></div></details><details class="faq"><summary>What are the sleepy clouds?</summary><div><p>From level 8, sleepy clouds drift across the meadow. If Pip bumps into one, her lantern dims for a moment. It's not a fail, it just makes the stars harder to see.</p></div></details><details class="faq"><summary>Who is Pip the Lantern Fox?</summary><div><p>Pip is a curious little fox with a teal scarf and a glowing paper lantern on the tip of her tail. She has her own short videos on YouTube: <a href='https://www.youtube.com/@PipLanternFox' target='_blank' rel='noopener' data-track='youtube_click' data-label='faq'>Pip the Lantern Fox</a>.</p></div></details>
+
+
+<div class="ad" data-slot="content"></div>
+<h2>Share it</h2><p class="muted">Know a little explorer who'd love it? Send it to their parents.</p><div class="share"><a class="btn wa" data-track="share" data-method="whatsapp" data-label="index" target="_blank" rel="noopener" href="https://wa.me/?text=Free%20kids%20game%3A%20help%20Pip%20the%20Lantern%20Fox%20find%20the%20fallen%20stars%20%F0%9F%A6%8A%E2%AD%90%20https%3A%2F%2Ftavion.ie%2Fpip-game%2F"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a><a class="btn fb" data-track="share" data-method="facebook" data-label="index" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftavion.ie%2Fpip-game%2F"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>Facebook</a></div>
+</main>
+<footer>
+  <div class="wrap">
+    <nav aria-label="Pip's Star Hunt pages"><a href="./">Play Pip's Star Hunt</a><a href="https://www.youtube.com/@PipLanternFox" target="_blank" rel="noopener" data-track="youtube_click" data-label="footer">Pip on YouTube</a></nav>
+    <p>Also free from Tavion: <a href="../salary/" data-track="cross_app" data-label="salary">💶 Take-home pay calculator</a> · <a href="../welfare/" data-track="cross_app" data-label="welfare">🤝 Social welfare rates 2027</a> · <a href="../auto-enrolment/" data-track="cross_app" data-label="pension">🌱 Auto-enrolment pension calculator</a> · <a href="../mortgage/" data-track="cross_app" data-label="mortgage">🔑 How much could I borrow?</a> · <a href="../stamp-duty/" data-track="cross_app" data-label="stamp">🧾 Stamp duty & property tax</a> · <a href="../rent/" data-track="cross_app" data-label="rent">🏠 Rent increase checker</a> · <a href="../citizenship/" data-track="cross_app" data-label="citizenship">🛂 Citizenship calculator</a> · <a href="../cao/" data-track="cross_app" data-label="cao">🎓 CAO points calculator</a> · <a href="../tax-refund/" data-track="cross_app" data-label="taxrefund">💸 Am I owed a tax refund?</a> · <a href="../bank-holidays/" data-track="cross_app" data-label="holidays">📅 Bank holidays 2027 & leave planner</a> · <a href="../solar/" data-track="cross_app" data-label="solar">☀️ Solar panel calculator</a> · <a href="../work-permit/" data-track="cross_app" data-label="permit">💼 Work permit salary checker</a></p>
+    <p>A free game from <a href='../'>Tavion</a>. No sign-up, no in-app purchases. Game progress is saved only on this device. Pip the Lantern Fox videos are on <a href='https://www.youtube.com/@PipLanternFox' target='_blank' rel='noopener'>YouTube</a>.</p>
+    <p><a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../editorial-policy.html">Editorial policy</a> · <a href="../privacy.html">Privacy &amp; cookies</a> · <a href="../" data-track="apps_click" data-label="pip_footer">More free apps from Tavion</a></p>
+  </div>
+</footer>
+<script src="js/site.js"></script><script src="js/game.js"></script>
+</body>
+</html>

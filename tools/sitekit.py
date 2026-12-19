@@ -25,6 +25,7 @@ APPS = {
     "holidays": ("📅", "Bank holidays 2027 & leave planner", "Turn your annual leave into more days off", "bank-holidays/", "holidays"),
     "solar": ("☀️", "Solar panel calculator", "Payback, SEAI grant and savings for your home", "solar/", "solar"),
     "permit": ("💼", "Work permit salary checker", "Is your pay above the 2026 permit minimum?", "work-permit/", "permit"),
+    "pip": ("🦊", "Pip's Star Hunt (kids game)", "Free 20-level game with Pip the Lantern Fox", "pip-game/", "pip"),
 }
 
 def eur(n, dp=0):
@@ -240,7 +241,7 @@ class App:
     <nav aria-label="{self.name} pages">{self.footer_nav}</nav>
     <p>Also free from Tavion: {others}</p>
     <p>{self.disclaimer}</p>
-    <p><a href="{CAO_GROUP if self.folder == 'cao' else PERMITS_GROUP}" target="_blank" rel="noopener" data-track="community_click" data-label="{'fb_cao_group_footer' if self.folder == 'cao' else 'fb_group_footer'}">👥 Facebook community</a> · <a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../editorial-policy.html">Editorial policy</a> · <a href="../privacy.html">Privacy &amp; cookies</a> · <a href="../" data-track="apps_click" data-label="{self.label}_footer">More free apps from Tavion</a></p>
+    <p>{'' if self.folder == 'pip-game' else f'<a href="{CAO_GROUP if self.folder == "cao" else PERMITS_GROUP}" target="_blank" rel="noopener" data-track="community_click" data-label="{"fb_cao_group_footer" if self.folder == "cao" else "fb_group_footer"}">👥 Facebook community</a> · '}<a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../editorial-policy.html">Editorial policy</a> · <a href="../privacy.html">Privacy &amp; cookies</a> · <a href="../" data-track="apps_click" data-label="{self.label}_footer">More free apps from Tavion</a></p>
   </div>
 </footer>
 <script src="js/site.js"></script>{extra}
