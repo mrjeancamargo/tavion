@@ -101,6 +101,13 @@ def _cao_group(app):
             f'<a class="btn" href="{CAO_GROUP}" target="_blank" rel="noopener" data-track="community_click" data-label="fb_cao_group_{app}">Join the CAO group on Facebook ↗</a> '
             f'<a class="btn" href="what-can-i-get.html" data-track="finder_click" data-label="card_{app}">What can I get with my points?</a>'
             '<p class="muted small" style="margin:8px 0 0">Run by Tavion. Members share general information, not official advice: always check cao.ie.</p></div>')
+WELFARE_GROUP = "https://www.facebook.com/groups/3072922213041952"
+def _welfare_group(app):
+    return ('<div class="card partner"><div class="tl">👥 Ask in our free Facebook group: Social Welfare Ireland</div>'
+            '<p class="small" style="margin:4px 0 10px">Not sure how this applies to you? Ask in the group – you can post anonymously. '
+            'Members share what worked for them, and we post payment date reminders and rate changes.</p>'
+            f'<a class="btn" href="{WELFARE_GROUP}" target="_blank" rel="noopener" data-track="community_click" data-label="fb_welfare_group_{app}">Join the group on Facebook ↗</a>'
+            '<p class="muted small" style="margin:8px 0 0">Run by Tavion. Members share general information, not official advice: for your own claim, check MyWelfare.ie or your Intreo office.</p></div>')
 def _visa_route(app):
     """Course pages: the student-to-work visa route for non-EU students (facts from the citizenship and work-permit pages)."""
     t = lambda href, txt, lab: f'<a href="{href}" data-track="visa_route_click" data-label="{lab}_{app}">{txt}</a>'
@@ -115,6 +122,7 @@ def _visa_route(app):
             '<p class="muted small" style="margin:8px 0 0">General information from ISD and DETE guidance, not legal advice. Always check irishimmigration.ie.</p></div>')
 PARTNERS = {"work-permit": lambda fn: _group("work_permit") + _wise("work_permit"), "citizenship": lambda fn: _group("citizenship") + _wise("citizenship"),
             "rent": lambda fn: _wise("rent") if fn == "index.html" else "",
+            "welfare": lambda fn: _welfare_group("welfare_" + fn.replace(".html", "").replace("-", "_")[:40]),
             "cao": lambda fn: _cao_group("cao_" + fn.replace(".html", "").replace("-", "_")[:40])
                     + (_visa_route("cao_" + fn[:5]) if re.match(r"[a-z]{2}\d{3}-", fn) else "")}
 def add_partner(body, folder, filename):
@@ -241,7 +249,7 @@ class App:
     <nav aria-label="{self.name} pages">{self.footer_nav}</nav>
     <p>Also free from Tavion: {others}</p>
     <p>{self.disclaimer}</p>
-    <p>{'' if self.folder == 'pip-game' else f'<a href="{CAO_GROUP if self.folder == "cao" else PERMITS_GROUP}" target="_blank" rel="noopener" data-track="community_click" data-label="{"fb_cao_group_footer" if self.folder == "cao" else "fb_group_footer"}">👥 Facebook community</a> · '}<a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../editorial-policy.html">Editorial policy</a> · <a href="../privacy.html">Privacy &amp; cookies</a> · <a href="../" data-track="apps_click" data-label="{self.label}_footer">More free apps from Tavion</a></p>
+    <p>{'' if self.folder == 'pip-game' else f'<a href="{CAO_GROUP if self.folder == "cao" else WELFARE_GROUP if self.folder == "welfare" else PERMITS_GROUP}" target="_blank" rel="noopener" data-track="community_click" data-label="{"fb_cao_group_footer" if self.folder == "cao" else "fb_welfare_group_footer" if self.folder == "welfare" else "fb_group_footer"}">👥 Facebook community</a> · '}<a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../editorial-policy.html">Editorial policy</a> · <a href="../privacy.html">Privacy &amp; cookies</a> · <a href="../" data-track="apps_click" data-label="{self.label}_footer">More free apps from Tavion</a></p>
   </div>
 </footer>
 <script src="js/site.js"></script>{extra}
