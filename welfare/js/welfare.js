@@ -5,29 +5,29 @@
  * Sources (checked November 2026):
  *  - Department of Social Protection – Budget 2027 factsheet: maximum weekly rates from January 2027
  *  - Citizens Information – Social welfare rates 2026; Christmas Bonus (100%, week starting 7 December 2026); Child Benefit (€140, first Tuesday)
- *  - 2026 personal rates = 2027 rate minus the €10 Budget 2027 increase, where the Department confirms a €10 increase;
- *    otherwise the 2026 rate is left blank (null) rather than guessed.
+ *  - Citizens Information – Social welfare rates 2027 (lists 2026 and 2027 rates side by side), checked 22 December 2026.
+ *    A 2026 rate it doesn't list is left blank (null) rather than guessed.
  */
 (function (root) {
   "use strict";
-  // freq: "week" | "month" | "year" | "once"; xmas: gets the Christmas Bonus; iqa: increase for a qualified adult (2027)
+  // freq: "week" | "month" | "year" | "once"; xmas: gets the Christmas Bonus; iqa / iqa26: increase for a qualified adult (2027 / 2026)
   // r26/r27: personal rate; qc: gets Child Support Payment for each child
   var P = {
-    "state-pension-contributory": { name: "State Pension (Contributory)", cat: "Pensions", r26: 299.30, r26_80: 309.30, r27: 309.30, r27_80: 319.30, iqa: 206.10, iqa66: 277.40, qc: true, xmas: true, prsi: true },
-    "state-pension-non-contributory": { name: "State Pension (Non-Contributory)", cat: "Pensions", r26: 288, r26_80: 298, r27: 298, r27_80: 308, iqa: 196.80, qc: true, xmas: true, means: true },
-    "jobseekers-allowance": { name: "Jobseeker's Allowance", cat: "Jobseekers", r26: 254, r27: 264, u25: 173.70, iqa: 175.20, qc: true, xmas: "12m", means: true },
-    "jobseekers-benefit": { name: "Jobseeker's Benefit", cat: "Jobseekers", r26: 254, r27: 264, iqa: 175.20, qc: true, xmas: false, prsi: true },
+    "state-pension-contributory": { name: "State Pension (Contributory)", cat: "Pensions", r26: 299.30, r26_80: 309.30, r27: 309.30, r27_80: 319.30, iqa: 206.10, iqa66: 277.40, iqa26: 199.40, iqa26_66: 268.40, qc: true, xmas: true, prsi: true },
+    "state-pension-non-contributory": { name: "State Pension (Non-Contributory)", cat: "Pensions", r26: 288, r26_80: 298, r27: 298, r27_80: 308, iqa: 196.80, iqa26: 190.20, qc: true, xmas: true, means: true },
+    "jobseekers-allowance": { name: "Jobseeker's Allowance", cat: "Jobseekers", r26: 254, r27: 264, u25: 173.70, u25_26: 163.70, iqa: 175.20, iqa26: 168.60, iqaU25: 173.70, iqa26U25: 163.70, qc: true, xmas: "12m", means: true },
+    "jobseekers-benefit": { name: "Jobseeker's Benefit", cat: "Jobseekers", r26: 254, r27: 264, iqa: 175.20, iqa26: 168.60, qc: true, xmas: false, prsi: true },
     "jobseekers-pay-related-benefit": { name: "Jobseeker's Pay-Related Benefit", cat: "Jobseekers", r26: null, r27: null, xmas: false, prsi: true, special: "jprb" },
     "jobseekers-transitional-payment": { name: "Jobseeker's Transitional Payment", cat: "Families", r26: 254, r27: 264, qc: true, xmas: true, means: true, note: "Paid at the same rate as Jobseeker's Allowance." },
-    "illness-benefit": { name: "Illness Benefit", cat: "Illness & disability", r26: 254, r27: 264, iqa: 175.20, qc: true, xmas: "12m", prsi: true },
-    "invalidity-pension": { name: "Invalidity Pension", cat: "Illness & disability", r26: 259.50, r27: 269.50, iqa: 192.50, qc: true, xmas: true, prsi: true },
-    "disability-allowance": { name: "Disability Allowance", cat: "Illness & disability", r26: 254, r27: 264, iqa: 175.20, qc: true, xmas: true, means: true },
-    "blind-pension": { name: "Blind Pension", cat: "Illness & disability", r26: 254, r27: 264, iqa: 175.20, qc: true, xmas: true, means: true },
-    "disablement-benefit": { name: "Disablement Benefit", cat: "Illness & disability", r26: null, r27: 295, qc: true, xmas: true, prsi: true },
+    "illness-benefit": { name: "Illness Benefit", cat: "Illness & disability", r26: 254, r27: 264, iqa: 175.20, iqa26: 168.60, qc: true, xmas: "12m", prsi: true },
+    "invalidity-pension": { name: "Invalidity Pension", cat: "Illness & disability", r26: 259.50, r27: 269.50, iqa: 192.50, iqa26: 185.40, qc: true, xmas: true, prsi: true },
+    "disability-allowance": { name: "Disability Allowance", cat: "Illness & disability", r26: 254, r27: 264, iqa: 175.20, iqa26: 168.60, qc: true, xmas: true, means: true },
+    "blind-pension": { name: "Blind Pension", cat: "Illness & disability", r26: 254, r27: 264, iqa: 175.20, iqa26: 168.60, qc: true, xmas: true, means: true },
+    "disablement-benefit": { name: "Disablement Benefit", cat: "Illness & disability", r26: 285, r27: 295, qc: true, xmas: true, prsi: true },
     "carers-allowance": { name: "Carer's Allowance", cat: "Carers", r26: 270, r26_66: 308, r27: 280, r27_66: 318, qc: true, xmas: true, means: true },
     "carers-benefit": { name: "Carer's Benefit", cat: "Carers", r26: 271, r27: 281, qc: true, xmas: true, prsi: true },
     "carers-support-grant": { name: "Carer's Support Grant", cat: "Carers", r26: 2000, r27: 2000, freq: "year", xmas: false },
-    "domiciliary-care-allowance": { name: "Domiciliary Care Allowance", cat: "Carers", r26: null, r27: 380, freq: "month", xmas: true },
+    "domiciliary-care-allowance": { name: "Domiciliary Care Allowance", cat: "Carers", r26: 380, r27: 380, freq: "month", xmas: true },
     "one-parent-family-payment": { name: "One-Parent Family Payment", cat: "Families", r26: 254, r27: 264, qc: true, xmas: true, means: true },
     "working-family-payment": { name: "Working Family Payment", cat: "Families", r26: null, r27: null, xmas: false, special: "wfp" },
     "child-benefit": { name: "Child Benefit", cat: "Families", r26: 140, r27: 140, freq: "month", xmas: false, perChild: true },
@@ -36,10 +36,10 @@
     "paternity-benefit": { name: "Paternity Benefit", cat: "Families", r26: 299, r27: 309, xmas: false, prsi: true },
     "parents-benefit": { name: "Parent's Benefit", cat: "Families", r26: 299, r27: 309, xmas: false, prsi: true },
     "adoptive-benefit": { name: "Adoptive Benefit", cat: "Families", r26: 299, r27: 309, xmas: false, prsi: true },
-    "guardians-payment": { name: "Guardian's Payment", cat: "Families", r26: null, r27: 247, xmas: true },
-    "bereaved-partners-pension": { name: "Bereaved Partner's Pension (Contributory)", cat: "Pensions", r26: 259.50, r27: 269.50, r27_66: 309.30, r27_80: 319.30, qc: true, xmas: true, prsi: true },
-    "farm-assist": { name: "Farm Assist", cat: "Jobseekers", r26: 254, r27: 264, iqa: 175.20, qc: true, xmas: true, means: true },
-    "supplementary-welfare-allowance": { name: "Supplementary Welfare Allowance", cat: "Jobseekers", r26: null, r27: 262, u25: 173.70, iqa: 175.20, qc: true, xmas: "12m", means: true },
+    "guardians-payment": { name: "Guardian's Payment", cat: "Families", r26: 237, r27: 247, xmas: true },
+    "bereaved-partners-pension": { name: "Bereaved Partner's (Contributory) Pension", cat: "Pensions", r26: 259.50, r26_66: 299.30, r26_80: 309.30, r27: 269.50, r27_66: 309.30, r27_80: 319.30, qc: true, xmas: true, prsi: true },
+    "farm-assist": { name: "Farm Assist", cat: "Jobseekers", r26: 254, r27: 264, iqa: 175.20, iqa26: 168.60, qc: true, xmas: true, means: true },
+    "supplementary-welfare-allowance": { name: "Supplementary Welfare Allowance", cat: "Jobseekers", r26: 252, r27: 262, u25: 173.70, u25_26: 163.70, iqa: 175.20, qc: true, xmas: "12m", means: true },
     "fuel-allowance": { name: "Fuel Allowance", cat: "Extras", r26: 38, r27: 43, xmas: false, means: true, season: true },
     "living-alone-increase": { name: "Living Alone Increase", cat: "Extras", r26: 22, r27: 25, xmas: false },
     "cost-of-disability-payment": { name: "Cost of Disability Payment", cat: "Illness & disability", r26: null, r27: 500, freq: "once", xmas: false }
@@ -63,10 +63,15 @@
     else if (y === 2027 && o.age >= 66 && p.r27_66) base = p.r27_66;
     else if (y === 2026 && o.age >= 80 && p.r26_80) base = p.r26_80;
     else if (y === 2026 && o.age >= 66 && p.r26_66) base = p.r26_66;
-    if (y === 2027 && o.under25 && p.u25) base = p.u25;
+    if (o.under25 && p.u25) base = y === 2026 ? p.u25_26 : p.u25;
     if (base == null) { missing = true; base = 0; }
     rows.push({ name: p.name + " (personal rate)", amount: base });
-    if (o.adult && p.iqa && y === 2027) rows.push({ name: "Increase for a Qualified Adult", amount: (o.adultAge66 && p.iqa66) ? p.iqa66 : p.iqa });
+    if (o.adult && p.iqa) {
+      var old = y === 2026, qa = old ? p.iqa26 : p.iqa;
+      if (o.adultAge66 && p.iqa66) qa = old ? p.iqa26_66 : p.iqa66;
+      else if (o.under25 && p.iqaU25) qa = old ? p.iqa26U25 : p.iqaU25;
+      if (qa == null) missing = true; else rows.push({ name: "Increase for a Qualified Adult", amount: qa });
+    }
     if (p.qc) {
       var cu = y === 2026 ? 58 : 64, co = y === 2026 ? 78 : 84;
       if (o.kidsUnder12) rows.push({ name: "Child Support Payment – " + o.kidsUnder12 + " under 12", amount: cu * o.kidsUnder12 });

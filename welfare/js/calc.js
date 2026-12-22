@@ -21,18 +21,17 @@
       var r = W.weekly(key, { year: y, age: num($("age").value), under25: $("u25").checked, adult: $("adult").checked, adultAge66: $("adult66").checked,
         kidsUnder12: num($("k1").value), kids12: num($("k2").value), livingAlone: $("alone").checked, fuel: $("fuel").checked });
       var h = "";
-      if (r.missing) h += '<div class="callout warn">The ' + y + ' rate for ' + r.name + ' isn\'t confirmed in the Department\'s Budget 2027 tables – showing what we have. Try 2027.</div>';
+      if (r.missing) h += '<div class="callout warn">The ' + y + ' rate for ' + r.name + ' isn\'t fully listed in the official rate tables – showing what we have. Try 2027.</div>';
       h += '<div class="net-hero"><div class="tl">' + r.name + ' · ' + y + '</div><div class="amt">' + eur(r.weekly) + '</div><p>a week · ' + eur(r.monthly, 0) + ' a month · ' + eur(r.yearly, 0) + ' a year</p></div>';
       h += '<div class="table-wrap"><table class="sumtab"><tbody>' + r.rows.map(function (x) { return '<tr><th scope="row">' + x.name + '</th><td>' + eur(x.amount) + '</td></tr>'; }).join("") +
         '<tr class="total"><th scope="row">Total per week</th><td>' + eur(r.weekly) + '</td></tr></tbody></table></div>';
-      if (y === 2026 && ($("adult").checked)) h += '<p class="muted small">Qualified adult rates are shown for 2027 only.</p>';
       if (r.fuel) h += '<div class="card"><div class="tl">Fuel Allowance</div><p class="small" style="margin:6px 0 0">' + eur(r.fuel.weekly) + ' a week during the season – about ' + eur(r.fuel.season, 0) + ' over 28 weeks. <a href="fuel-allowance.html">More →</a></p></div>';
       var x = r.xmas;
-      if (x.eligible) h += '<div class="better"><div class="em">🎄</div><p>Christmas Bonus 2026: <strong class="n">' + eur(W.xmasBonus(key, W.weekly(key, { year: 2026, age: num($("age").value), under25: $("u25").checked, kidsUnder12: num($("k1").value), kids12: num($("k2").value), livingAlone: $("alone").checked }).weekly).amount) +
+      if (x.eligible) h += '<div class="better"><div class="em">🎄</div><p>Christmas Bonus 2026: <strong class="n">' + eur(W.xmasBonus(key, W.weekly(key, { year: 2026, age: num($("age").value), under25: $("u25").checked, adult: $("adult").checked, adultAge66: $("adult66").checked, kidsUnder12: num($("k1").value), kids12: num($("k2").value), livingAlone: $("alone").checked }).weekly).amount) +
         '</strong> in the week starting 7 December' + (x.condition ? ', ' + x.condition : '') + '. <a href="christmas-bonus.html">Details →</a></p></div>';
       else h += '<div class="better worse"><div class="em">ℹ️</div><p>' + r.name + ' doesn\'t get the Christmas Bonus. <a href="christmas-bonus.html">Who does →</a></p></div>';
-      if (y === 2027 && P[key].r26 != null) { var o = W.weekly(key, { year: 2026, kidsUnder12: num($("k1").value), kids12: num($("k2").value), livingAlone: $("alone").checked, age: num($("age").value) });
-        if (!o.missing && !$("adult").checked) h += '<p>That\'s <strong>' + eur(r.weekly - o.weekly) + ' a week more</strong> than in 2026 (' + eur((r.weekly - o.weekly) * 52, 0) + ' a year).</p>'; }
+      if (y === 2027 && P[key].r26 != null) { var o = W.weekly(key, { year: 2026, under25: $("u25").checked, adult: $("adult").checked, adultAge66: $("adult66").checked, kidsUnder12: num($("k1").value), kids12: num($("k2").value), livingAlone: $("alone").checked, age: num($("age").value) });
+        if (!o.missing) h += '<p>That\'s <strong>' + eur(r.weekly - o.weekly) + ' a week more</strong> than in 2026 (' + eur((r.weekly - o.weekly) * 52, 0) + ' a year).</p>'; }
       h += '<ul class="issues"><li><a href="' + key + '.html">Who qualifies for ' + r.name + ', how long it lasts and how to apply →</a></li>' +
         (num($("k1").value) + num($("k2").value) > 0 ? '<li class="ok">You may also get <a href="child-benefit.html">Child Benefit</a> (€140 a month per child) and the <a href="back-to-school-allowance.html">Back to School Allowance</a>.</li>' : '') +
         '<li>Thinking about work? <a href="jobseekers-vs-working.html">Compare welfare with take-home pay →</a></li></ul>';

@@ -8,14 +8,14 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sitekit import App, eur, lis, table, faq_ld, faq_html, key_facts, node, og_image, TODAY
 
 ENGINE = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "welfare", "js", "welfare.js"))
-CHECKED = "18 December 2026"
+CHECKED = "22 December 2026"
 CI = "https://www.citizensinformation.ie"
 SRC = {
     "dsp27": ("Department of Social Protection – Budget 2027 factsheet (rates from January 2027)", "https://www.inou.ie/assets/files/pdf/budget_factsheet_2027_-_department_of_social_protection.pdf"),
     "gov27": ("gov.ie – Department of Social Protection: Budget 2027", "https://www.gov.ie/en/department-of-social-protection/publications/budget-2027/"),
     "ci_rates27": ("Citizens Information – Social welfare rates 2027", CI + "/en/money-and-tax/budgets/social-welfare-rates-announced-in-budget-2027/"),
     "ci_rates26": ("Citizens Information – Social welfare rates 2026", CI + "/en/money-and-tax/budgets/social-welfare-rates-announced-in-budget-2026/"),
-    "dsp_xmas26": ("Department of Social Protection – Christmas Payment Dates and Bonus 2026 (updated 11 December 2026)", "https://www.gov.ie/en/department-of-social-protection/publications/christmas-payment-dates-and-bonus-2026/"),
+    "dsp_xmas26": ("Department of Social Protection – Christmas Payment Dates and Bonus 2026 (updated 15 December 2026)", "https://www.gov.ie/en/department-of-social-protection/publications/christmas-payment-dates-and-bonus-2026/"),
     "ci_xmas": ("Citizens Information – Christmas Bonus", CI + "/en/social-welfare/irish-social-welfare-system/christmas-bonus/"),
     "mywelfare": ("MyWelfare.ie – apply for payments online", "https://services.mywelfare.ie/"),
     "ci_bts": ("Citizens Information – Back to School Clothing and Footwear Allowance", CI + "/en/social-welfare/families-and-children/back-to-school-clothing-and-footwear-allowance/"),
@@ -45,12 +45,13 @@ PAGE_SRC = {
     "paternity-benefit": "/en/social-welfare/families-and-children/paternity-benefit/",
     "parents-benefit": "/en/social-welfare/families-and-children/parents-benefit/",
     "adoptive-benefit": "/en/social-welfare/families-and-children/adoptive-benefit/",
+    "bereaved-partners-pension": "/en/social-welfare/death-related-benefits/bereaved-partners-contributory-pension/",
     "supplementary-welfare-allowance": "/en/social-welfare/supplementary-welfare-schemes/supplementary-welfare-allowance-scheme/",
     "fuel-allowance": "/en/social-welfare/extra-social-welfare-benefits/fuel-allowance/",
     "living-alone-increase": "/en/social-welfare/extra-social-welfare-benefits/living-alone-allowance/",
 }
 for k, path in PAGE_SRC.items():
-    SRC["ci_" + k] = ("Citizens Information – " + k.replace("-", " ").title().replace("S ", "s ").replace("Jobseekers", "Jobseeker's").replace("Carers", "Carer's").replace("Parents", "Parent's"), CI + path)
+    SRC["ci_" + k] = ("Citizens Information – " + k.replace("-", " ").title().replace("S ", "s ").replace("Jobseekers", "Jobseeker's").replace("Carers", "Carer's").replace("Parents", "Parent's").replace("Bereaved Partners Pension", "Bereaved Partner's (Contributory) Pension"), CI + path)
 
 NODE = r"""
 const W = require(process.argv[1]);
@@ -107,9 +108,9 @@ INFO = {
  "parents-benefit": dict(what="A weekly payment while on parent's leave in your child's first 2 years.", who=["Parent of a child under 2 (or within 2 years of adoption)", "Enough PRSI contributions"], dur="9 weeks per parent.", tip="Each parent can take their own weeks – they can't be transferred.", rel=["maternity-benefit", "paternity-benefit", "child-benefit"]),
  "adoptive-benefit": dict(what="A weekly payment for adopting parents on adoptive leave.", who=["Adopting a child", "Enough PRSI contributions"], dur="24 weeks.", tip="Adopting parents can also get Paternity and Parent's Benefit.", rel=["maternity-benefit", "parents-benefit", "child-benefit"]),
  "guardians-payment": dict(what="A weekly payment to someone looking after an orphaned child.", who=["Caring for a child whose parents have died (or one parent has died and the other has abandoned the child)"], dur="Until the child is 18, or 22 in full-time education.", tip="Contributory and non-contributory versions are paid at the same rate.", rel=["child-benefit", "bereaved-partners-pension", "one-parent-family-payment"]),
- "bereaved-partners-pension": dict(what="A weekly pension for the spouse or civil partner of someone who died, based on PRSI.", who=["Your spouse or civil partner died", "Enough PRSI contributions (yours or theirs)"], dur="Paid for life (moves to a higher rate at 66 and 80).", tip="A once-off Bereaved Parent Grant (€8,000) may also apply where a child is left without a parent.", rel=["guardians-payment", "state-pension-contributory", "living-alone-increase"]),
+ "bereaved-partners-pension": dict(what="A weekly pension for the spouse, civil partner or qualified cohabitant of someone who died, based on PRSI.", who=["Your spouse, civil partner or cohabitant died", "If you were cohabiting: you lived together for at least 5 years, or 2 years if you have children together (cohabitants qualify since 21 July 2025)", "Enough PRSI contributions – yours or theirs, but the two records can't be combined", "You're not remarried or living with a new partner"], dur="For as long as you qualify – it stops if you remarry or start living with a new partner. The rate goes up at 66 and 80.", tip="A once-off Bereaved Parent Grant (€8,000) may also apply where a child is left without a parent.", rel=["guardians-payment", "state-pension-contributory", "living-alone-increase"]),
  "farm-assist": dict(what="A means-tested weekly payment for farmers on low incomes.", who=["Farming in Ireland", "Aged 18 to 66", "Pass a means test"], dur="Paid as long as you qualify.", tip="From July 2027 €7,500 of agri-environmental scheme income is disregarded (up from €5,000).", rel=["jobseekers-allowance", "state-pension-non-contributory", "working-family-payment"]),
- "supplementary-welfare-allowance": dict(what="A basic weekly payment if you have no income or not enough to live on, while you wait for another payment.", who=["Living in Ireland", "No or very low income", "Pass a means test"], dur="Usually short-term.", tip="Exceptional and urgent needs payments are also available through the Community Welfare Service.", rel=["jobseekers-allowance", "one-parent-family-payment", "fuel-allowance"]),
+ "supplementary-welfare-allowance": dict(what="A basic weekly payment if you have no income or not enough to live on, while you wait for another payment.", who=["Living in Ireland", "No or very low income", "Pass a means test"], dur="Usually short-term.", tip="An Additional Needs Payment for essential one-off costs is also available through the Community Welfare Service.", rel=["jobseekers-allowance", "one-parent-family-payment", "fuel-allowance"]),
  "fuel-allowance": dict(what="A weekly payment during the heating season for people on long-term welfare payments who can't afford heating.", who=["Getting a qualifying long-term payment (or Working Family Payment)", "Living alone or only with other qualifying people", "Pass a means test – improved for single pensioners from 2027"], dur="28 weeks. The 2026/2027 season started in the week of Monday 28 September 2026 and runs to April 2027.", tip="€38 a week until Christmas, then €43 a week from the week of 4 January 2027 – €1,134 for the 2026/2027 season. <a href='fuel-allowance-payment-dates.html'>Fuel Allowance dates and lump sums →</a>", rel=["living-alone-increase", "state-pension-contributory", "working-family-payment"]),
  "living-alone-increase": dict(what="An extra weekly amount for people on certain payments who live alone.", who=["Getting a State Pension, Disability Allowance, Invalidity Pension, Blind Pension or certain other payments", "Living alone"], dur="Paid with your main payment.", tip="Budget 2027 raises it to €25 a week – the first increase in five years.", rel=["state-pension-contributory", "fuel-allowance", "disability-allowance"]),
  "cost-of-disability-payment": dict(what="A new once-off €500 payment for people getting a long-term disability payment, paid in the week starting <strong>15 February 2027</strong> with your normal payment.", who=["Getting Disability Allowance, Blind Pension, Invalidity Pension or Partial Capacity Benefit", "Paid automatically – you don't need to apply"], dur="Once-off lump sum, paid in the week starting 15 February 2027.", tip="It's paid on your usual payment day that week – a Wednesday payee gets it on Wednesday 17 February 2027.", rel=["disability-allowance", "invalidity-pension", "blind-pension"]),
@@ -132,15 +133,15 @@ EXTRA_FAQ = {
                         ("Do you get the Christmas Bonus on Illness Benefit?", "Only if you've been getting Illness Benefit for 12 months or more.")],
     "disability-allowance": [("Do they check your bank account for Disability Allowance?", "Yes. Disability Allowance is means-tested, so the Department looks at your savings and income (and your partner's). You'll usually be asked for recent bank and credit union statements."),
                              ("How much savings can you have on Disability Allowance?", "The first €50,000 of savings, investments or property (not your own home) is ignored. Only capital above €50,000 is assessed as means."),
-                             ("Can I get help to buy a bed or a couch on Disability Allowance?", "Ask your Community Welfare Officer (through your Intreo office) about an Exceptional Needs Payment – a once-off payment that can help with essential costs you can't meet from your weekly income. Many credit unions also offer low-cost 'It Makes Sense' loans to people on social welfare, which are a cheaper alternative to buy-now-pay-later plans."),
+                             ("Can I get help to buy a bed or a couch on Disability Allowance?", "Ask your Community Welfare Officer (through your Intreo office) about an Additional Needs Payment – a once-off payment that can help with essential costs you can't meet from your weekly income. Many credit unions also offer low-cost 'It Makes Sense' loans to people on social welfare, which are a cheaper alternative to buy-now-pay-later plans."),
                              ("Will my partner's carer's payment stop when I reach 66?", "No. Carer's Allowance depends on the care you need, not on which payment you get. <a href='carers-allowance.html'>Carer's Allowance and the State Pension →</a>")],
     "carers-allowance": [("Can my spouse keep Carer's Allowance when I move to the State Pension?", "Yes. Carer's Allowance depends on the care the person needs, not on their payment, so it continues when the person cared for moves from Disability Allowance to the State Pension at 66. Because the means test counts the couple's combined income, a higher pension can reduce the Carer's Allowance rate – the first €2,000 a week of combined income is ignored (€2,300 from July 2027)."),
                          ("Can I get Carer's Allowance and my own State Pension?", "Yes. If you get another social welfare payment, such as your own State Pension, you can keep a half-rate Carer's Allowance on top, and you still get the €2,000 Carer's Support Grant."),
                          ("Do carers get the Christmas Bonus?", "Yes – Carer's Allowance, Carer's Benefit and half-rate Carer's Allowance all get the 100% Christmas Bonus in the week starting 7 December 2026.")],
-    "bereaved-partners-pension": [("Is the widow's pension the same as the Bereaved Partner's Pension?", "Yes. The Widow's, Widower's or Surviving Civil Partner's (Contributory) Pension is now called the Bereaved Partner's Pension. If you were already getting it, you didn't need to do anything."),
+    "bereaved-partners-pension": [("Is the widow's pension the same as the Bereaved Partner's Pension?", "Yes. The Widow's, Widower's or Surviving Civil Partner's (Contributory) Pension is now called the Bereaved Partner's (Contributory) Pension, and since 21 July 2025 it also covers qualified cohabitants. If you were already getting it, you didn't need to do anything."),
                                   ("How much is the widow's pension in 2027?", "€269.50 a week from January 2027 if you're under 66 (up €10 from €259.50), with higher rates at 66 and 80. It also gets the Christmas Bonus.")],
     "cost-of-disability-payment": [("When is the €500 disability payment paid?", "In the week starting 15 February 2027, on your usual payment day, with your qualifying payment."),
-                                   ("Do families on Domiciliary Care Allowance get the €500?", "No – as announced, it's for adults on long-term disability payments, and Domiciliary Care Allowance isn't on the list. DCA families do get the Christmas Bonus, and DCA rises to €380 a month from January 2027. <a href='domiciliary-care-allowance.html'>DCA rates →</a>"),
+                                   ("Do families on Domiciliary Care Allowance get the €500?", "No – as announced, it's for adults on long-term disability payments, and Domiciliary Care Allowance isn't on the list. DCA families do get the Christmas Bonus, and DCA stays at €380 a month in 2027. <a href='domiciliary-care-allowance.html'>DCA rates →</a>"),
         ("Do carers get the €500 Cost of Disability payment?", "Not on Carer's Allowance alone – it's paid with Disability Allowance, Blind Pension, Invalidity Pension or Partial Capacity Benefit. Carers get the €2,000 Carer's Support Grant in June instead. <a href='carers-support-grant.html'>Carer's Support Grant →</a>"),
         ("Is this the Disability Support Grant?", "Yes – it's the same idea. A once-off Disability Support Grant was paid in 2025; Budget 2027 brought it back as the €500 Cost of Disability Payment, paid in the week starting 15 February 2027."),
         ("Do I need to apply for the €500 Cost of Disability payment?", "No. It's paid automatically with your Disability Allowance, Blind Pension, Invalidity Pension or Partial Capacity Benefit.")],
@@ -197,7 +198,7 @@ def payment_pages():
 {key_facts(facts)}
 {('<div class="hero-num"><div><span class="tl">Amount</span><strong>€500</strong></div><div><span class="tl">Paid</span><strong>Week of 15 Feb 2027</strong></div></div>') if p["freq"] == "once" else ('<div class="hero-num"><div><span class="tl">2026</span><strong>' + r26 + '</strong></div><div><span class="tl">From January 2027</span><strong>' + r27 + '</strong></div></div>')}
 {extra}
-{('<h2>What you get, by family (weekly)</h2>' + table(["Situation", "2026", "2027 per week", "2027 per month", "2027 per year"], rows) + '<p class="muted small">Includes the Child Support Payment (€64 under 12, €84 aged 12+ in 2027). 2026 family figures shown only where the 2026 rate is confirmed.</p>') if rows else ''}
+{('<h2>What you get, by family (weekly)</h2>' + table(["Situation", "2026", "2027 per week", "2027 per month", "2027 per year"], rows) + '<p class="muted small">Includes the Child Support Payment (€64 under 12, €84 aged 12+ in 2027). A dash means the official tables don&rsquo;t list the 2026 figure.</p>') if rows else ''}
 <div class="ad" data-slot="content"></div>
 <h2>Who can get {p['name']}?</h2>{lis(info['who'])}
 <h2>How long is it paid?</h2><p>{info['dur']}</p>
@@ -231,7 +232,7 @@ def build_index():
     <label>Children aged 12+<input id="k2" type="number" min="0" max="12" inputmode="numeric" placeholder="0"></label>
   </div>
   <details id="adv" class="adv"><summary>Advanced options <span class="muted small">– partner, age, living alone, Fuel Allowance…</span></summary><div class="adv-body">
-    <label class="check"><input type="checkbox" id="adult"><span>I have a qualified adult (dependent partner) <small class="muted">– 2027 rates</small></span></label>
+    <label class="check"><input type="checkbox" id="adult"><span>I have a qualified adult (dependent partner)</span></label>
     <label class="check"><input type="checkbox" id="adult66"><span>My partner is 66 or over</span></label>
     <label>Your age<input id="age" type="number" min="16" max="110" inputmode="numeric" placeholder="e.g. 67"></label>
     <label class="check"><input type="checkbox" id="u25"><span>Under 25 (Jobseeker's Allowance / SWA reduced rate)</span></label>
@@ -279,7 +280,7 @@ def build_hubs():
             "Child Support Payment rises €6 to <strong>€64</strong> (under 12) and <strong>€84</strong> (12+).", "Child Benefit stays at <strong>€140</strong> a month.",
             "Fuel Allowance rises to <strong>€43</strong> a week; Living Alone Increase to <strong>€25</strong>."])}
 {table(["Payment", "2026", "2027"], rows)}
-<p class="muted small">"–" means the 2026 figure isn't confirmed in the Department's Budget 2027 tables. Maximum personal rates; you may get a reduced rate depending on your PRSI or means.</p>"""
+<p class="muted small">"–" means there is no single weekly rate, or the payment is new in 2027. Maximum personal rates; you may get a reduced rate depending on your PRSI or means.</p>"""
     app.page("rates-2027.html", "Social Welfare Rates 2027 Ireland – Full Table (2026 vs 2027)",
              "Every Irish social welfare rate for 2026 and 2027: State Pension €309.30, Jobseeker's €264, Carer's €280, Disability €264, One-Parent Family €264, Child Benefit €140 and more.",
              body, active="Rates 2027", crumbs=[("Welfare", "./"), ("Rates 2027", None)], h1="Social welfare rates 2027", sources=("dsp27", "ci_rates27", "ci_rates26"), cross=["salary", "pension"], priority="0.9")
@@ -300,7 +301,7 @@ def build_hubs():
 
 XMAS_Q = [("I moved from One-Parent Family Payment to Jobseeker's Transitional Payment – do I get the Christmas Bonus?", "Yes. Jobseeker's Transitional Payment is a qualifying payment in its own right, so there's no 12-month wait. You get 100% of your weekly payment in the week starting 7 December 2026."),
     ("I moved from Illness Benefit to Disability Allowance – will I get the Christmas Bonus?", "Yes. Disability Allowance qualifies straight away, as long as you're getting it in the week the bonus is paid. (Illness Benefit on its own only qualifies once you've been getting it for 12 months.)"),
-    ("Do you get the Christmas Bonus on Supplementary Welfare Allowance?", "Only if you've been getting it for 12 months (364 days) or more. If you don't qualify, ask your Community Welfare Officer about an Exceptional Needs Payment to help with Christmas costs."),
+    ("Do you get the Christmas Bonus on Supplementary Welfare Allowance?", "Only if you've been getting it for 12 months (364 days) or more. If you don't qualify, ask your Community Welfare Officer about an Additional Needs Payment to help with Christmas costs."),
     ("I moved from Supplementary Welfare Allowance to Jobseeker's Allowance – am I entitled to the Christmas Bonus?", "Jobseeker's Allowance qualifies once you've been getting it for 12 months (312 days). Whether earlier time on another payment can count depends on your claim history – check with your Intreo office."),
     ("Does Jobseeker's Benefit or Pay-Related Benefit get a double payment at Christmas?", "No. Jobseeker's Benefit and Jobseeker's Pay-Related Benefit don't get the Christmas Bonus. But they are paid early over Christmas: Jobseeker's Benefit gets two payments on Friday 18 December 2026 (signing weeks ending 16 and 23 December), and normal payments resume on Tuesday 5 January 2027. That's not a bonus – it's next week's money early."),
     ("I'm on half-rate Carer's Allowance – how much is my Christmas Bonus?", "100% of the half-rate Carer's Allowance you're paid each week, on top of the bonus on your main payment. If your rate is being reviewed, the bonus is based on the rate you're being paid in the week it's issued – if a review later raises your rate, ask the Department whether the difference is paid."),
@@ -466,7 +467,7 @@ def build_xmas_dates():
          ("Are social welfare offices open over Christmas?", "All Department offices, including Intreo Centres and Branch Offices, are closed on 25 and 28 December 2026 and 1 January 2027."),
          ("What if I need help with Christmas costs?", "If you're on a low income and not getting the Christmas Bonus, apply for an Additional Needs Payment on MyWelfare.ie or through your Intreo office.")]
     body = f"""<p class="lead">How social welfare is paid over Christmas and New Year 2026: the Christmas Bonus, the double week of 14 December, the early payments from 23 to 31 December and when normal payments resume.</p>
-<p class="updated">Checked {CHECKED} against the Department of Social Protection's official schedule (updated 11 December 2026)</p>
+<p class="updated">Checked {CHECKED} against the Department of Social Protection's official schedule (updated 15 December 2026)</p>
 {key_facts(["<strong>Week beginning 7 December 2026:</strong> the 100% <strong>Christmas Bonus</strong> with your normal payment (casual jobseekers: week of 14 December). <a href='christmas-bonus.html'>Do I qualify?</a>",
             "<strong>Week commencing 14 December 2026: Christmas double week.</strong> Most payments for that week and the week of 21 December are paid together.",
             "<strong>Week of 21 December:</strong> no payment for most people – it was paid in the double week.",
@@ -664,7 +665,7 @@ def build_prsi_extras():
 
     # 5. What does PRSI pay for
     rows = [["State Pension (Contributory)", "✅", "✅"], ["Maternity, Paternity, Parent's and Adoptive Benefit", "✅", "✅"], ["Treatment Benefit (eye, dental, hearing)", "✅", "✅"],
-            ["Invalidity Pension", "✅", "✅"], ["Partial Capacity Benefit", "✅", "✅"], ["Carer's Benefit", "✅", "✅ (from 2025)"], ["Widow's, Widower's or Surviving Civil Partner's Pension", "✅", "✅"],
+            ["Invalidity Pension", "✅", "✅"], ["Partial Capacity Benefit", "✅", "✅"], ["Carer's Benefit", "✅", "✅ (from 2025)"], ["Bereaved Partner's (Contributory) Pension", "✅", "✅"],
             ["Guardian's Payment (Contributory)", "✅", "✅"], ["Jobseeker's Benefit", "✅", "Jobseeker's Benefit (Self-Employed)"], ["Benefit for 65 year olds", "✅", "✅"],
             ["Illness Benefit", "✅", "❌"], ["Occupational Injuries (accidents at work)", "✅", "❌"]]
     q = [("What does PRSI pay for in Ireland?", "Class A PRSI (most employees) covers every social insurance benefit: State Pension (Contributory), Jobseeker's Benefit, Illness Benefit, Maternity and Paternity Benefit, Treatment Benefit and more."),
