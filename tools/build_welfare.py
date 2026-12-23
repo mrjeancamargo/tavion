@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sitekit import App, eur, lis, table, faq_ld, faq_html, key_facts, node, og_image, TODAY
 
 ENGINE = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "welfare", "js", "welfare.js"))
-CHECKED = "22 December 2026"
+CHECKED = "23 December 2026"
 CI = "https://www.citizensinformation.ie"
 SRC = {
     "dsp27": ("Department of Social Protection – Budget 2027 factsheet (rates from January 2027)", "https://www.inou.ie/assets/files/pdf/budget_factsheet_2027_-_department_of_social_protection.pdf"),
@@ -49,9 +49,10 @@ PAGE_SRC = {
     "supplementary-welfare-allowance": "/en/social-welfare/supplementary-welfare-schemes/supplementary-welfare-allowance-scheme/",
     "fuel-allowance": "/en/social-welfare/extra-social-welfare-benefits/fuel-allowance/",
     "living-alone-increase": "/en/social-welfare/extra-social-welfare-benefits/living-alone-allowance/",
+    "cost-of-disability-payment": "/en/social-welfare/disability-and-illness/cost-of-disability-payment/",
 }
 for k, path in PAGE_SRC.items():
-    SRC["ci_" + k] = ("Citizens Information – " + k.replace("-", " ").title().replace("S ", "s ").replace("Jobseekers", "Jobseeker's").replace("Carers", "Carer's").replace("Parents", "Parent's").replace("Bereaved Partners Pension", "Bereaved Partner's (Contributory) Pension"), CI + path)
+    SRC["ci_" + k] = ("Citizens Information – " + k.replace("-", " ").title().replace("S ", "s ").replace("Jobseekers", "Jobseeker's").replace("Carers", "Carer's").replace("Parents", "Parent's").replace("Cost Of Disability Payment", "Cost of Disability payment").replace("Bereaved Partners Pension", "Bereaved Partner's (Contributory) Pension"), CI + path)
 
 NODE = r"""
 const W = require(process.argv[1]);
@@ -76,7 +77,7 @@ app = App("welfare", "Social Welfare Ireland", "🤝", None, "#0369a1", TABS, FO
 def rate_txt(p, y):
     v = p["r26"] if y == 2026 else p["r27"]
     if v is None: return "–"
-    f = {"week": " a week", "month": " a month", "year": " a year", "once": " once-off"}[p["freq"]]
+    f = {"week": " a week", "month": " a month", "year": " a year", "once": " lump sum"}[p["freq"]]
     return eur(v, 2 if v % 1 else 0) + f
 
 def ci_src(k):
@@ -91,7 +92,7 @@ INFO = {
  "jobseekers-pay-related-benefit": dict(what="Since 31 March 2025, people who lose their job get a payment linked to what they earned: up to 60% of average weekly earnings.", who=["Your first day of unemployment was on or after 31 March 2025", "At least 2 years (104 weeks) of PRSI paid", "Unemployed and seeking work"], dur="39 weeks with 5+ years of PRSI (60% → 55% → 50%), or 26 weeks at 50% with 2–5 years.", tip="The minimum is €125 a week. Use the table below to see your rate by earnings.", rel=["jobseekers-benefit", "jobseekers-allowance", "illness-benefit"]),
  "jobseekers-transitional-payment": dict(what="A payment for lone parents whose youngest child is aged 7 to 13, who don't have to be available for full-time work.", who=["Lone parent with a youngest child aged 7 to 13", "Pass a means test"], dur="Until your youngest child turns 14.", tip="From July 2027 you can earn €175 a week before it affects the payment (up from €165).", rel=["one-parent-family-payment", "working-family-payment", "child-benefit"]),
  "illness-benefit": dict(what="A weekly payment if you can't work because of illness and have enough PRSI contributions.", who=["Under 66 and unable to work because of illness, certified by a doctor", "Enough PRSI contributions (at least 104 paid)"], dur="Up to 2 years with 260+ contributions, or 6 months with fewer. Not paid for the first days of illness – check with your employer about sick pay.", tip="After 12 months you may get the Christmas Bonus. Long-term illness may move to Invalidity Pension.", rel=["invalidity-pension", "disability-allowance", "jobseekers-benefit"]),
- "invalidity-pension": dict(what="A weekly pension if you can't work because of a long-term illness or disability and have enough PRSI.", who=["Permanently incapable of work, or incapable for at least 12 months and likely to continue for 12 more", "At least 260 paid PRSI contributions"], dur="Paid until 66, when you move to State Pension (Contributory).", tip="Budget 2027 adds a once-off €500 Cost of Disability payment for long-term disability payments.", rel=["illness-benefit", "disability-allowance", "cost-of-disability-payment"]),
+ "invalidity-pension": dict(what="A weekly pension if you can't work because of a long-term illness or disability and have enough PRSI.", who=["Permanently incapable of work, or incapable for at least 12 months and likely to continue for 12 more", "At least 260 paid PRSI contributions"], dur="Paid until 66, when you move to State Pension (Contributory).", tip="Budget 2027 adds a new Cost of Disability payment – a €500 lump sum in 2027 – for long-term disability payments.", rel=["illness-benefit", "disability-allowance", "cost-of-disability-payment"]),
  "disability-allowance": dict(what="A means-tested weekly payment for people aged 16 to 66 with a disability expected to last at least a year.", who=["Aged 16 to 66", "Disability expected to last 12 months or more that substantially restricts work", "Pass a means test"], dur="Paid as long as you qualify.", tip="From July 2027 you can earn €175 a week from work before it affects your payment. €500 Cost of Disability payment in 2027.", rel=["invalidity-pension", "blind-pension", "cost-of-disability-payment"]),
  "blind-pension": dict(what="A means-tested weekly payment for people who are blind or have low vision.", who=["Aged 18 or over", "Blind or with low vision (certified)", "Pass a means test"], dur="Paid as long as you qualify.", tip="Earnings disregard rises to €175 a week from July 2027.", rel=["disability-allowance", "cost-of-disability-payment", "living-alone-increase"]),
  "disablement-benefit": dict(what="A payment if you have an injury or disease caused by your job (Occupational Injuries Scheme).", who=["Injured at work or have an occupational disease", "Loss of faculty assessed by a medical assessor"], dur="Depends on your assessment.", tip="Paid on top of most other payments.", rel=["illness-benefit", "invalidity-pension", "disability-allowance"]),
@@ -113,13 +114,13 @@ INFO = {
  "supplementary-welfare-allowance": dict(what="A basic weekly payment if you have no income or not enough to live on, while you wait for another payment.", who=["Living in Ireland", "No or very low income", "Pass a means test"], dur="Usually short-term.", tip="An Additional Needs Payment for essential one-off costs is also available through the Community Welfare Service.", rel=["jobseekers-allowance", "one-parent-family-payment", "fuel-allowance"]),
  "fuel-allowance": dict(what="A weekly payment during the heating season for people on long-term welfare payments who can't afford heating.", who=["Getting a qualifying long-term payment (or Working Family Payment)", "Living alone or only with other qualifying people", "Pass a means test – improved for single pensioners from 2027"], dur="28 weeks. The 2026/2027 season started in the week of Monday 28 September 2026 and runs to April 2027.", tip="€38 a week until Christmas, then €43 a week from the week of 4 January 2027 – €1,134 for the 2026/2027 season. <a href='fuel-allowance-payment-dates.html'>Fuel Allowance dates and lump sums →</a>", rel=["living-alone-increase", "state-pension-contributory", "working-family-payment"]),
  "living-alone-increase": dict(what="An extra weekly amount for people on certain payments who live alone.", who=["Getting a State Pension, Disability Allowance, Invalidity Pension, Blind Pension or certain other payments", "Living alone"], dur="Paid with your main payment.", tip="Budget 2027 raises it to €25 a week – the first increase in five years.", rel=["state-pension-contributory", "fuel-allowance", "disability-allowance"]),
- "cost-of-disability-payment": dict(what="A new once-off €500 payment for people getting a long-term disability payment, paid in the week starting <strong>15 February 2027</strong> with your normal payment.", who=["Getting Disability Allowance, Blind Pension, Invalidity Pension or Partial Capacity Benefit", "Paid automatically – you don't need to apply"], dur="Once-off lump sum, paid in the week starting 15 February 2027.", tip="It's paid on your usual payment day that week – a Wednesday payee gets it on Wednesday 17 February 2027.", rel=["disability-allowance", "invalidity-pension", "blind-pension"]),
+ "cost-of-disability-payment": dict(what="A new permanent payment to help with the extra costs of a disability. The first one is a €500 lump sum, paid in the week starting <strong>15 February 2027</strong> with your qualifying payment.", who=["Getting Disability Allowance, Blind Pension, Invalidity Pension or Partial Capacity Benefit", "Paid automatically – you don't need to apply"], dur="One €500 lump sum in 2027. It's a new permanent payment that is expected to be developed in future years; amounts after 2027 haven't been announced.", tip="You need to be getting Disability Allowance or Blind Pension between 17 and 23 February 2027, or Invalidity Pension or Partial Capacity Benefit between 18 and 24 February 2027.", rel=["disability-allowance", "invalidity-pension", "blind-pension"]),
 }
 
 TITLES = {
     "bereaved-partners-pension": ("Widow's Pension 2027 Ireland (Bereaved Partner's Pension) – €269.50 a Week",
         "How much is the widow's pension in Ireland? It's now called the Bereaved Partner's Pension: €269.50 a week from January 2027 under 66. Rates at 66 and 80, who qualifies and the Christmas Bonus."),
-    "cost-of-disability-payment": ("€500 Disability Payment 2027 – Paid 15 Feb | Who Gets It (DCA & Carers?)",
+    "cost-of-disability-payment": ("€500 Disability Payment 2027 – Week of 15 Feb | Who Gets It (DCA & Carers?)",
         "When is the €500 Cost of Disability payment paid, and will you get it? Check which payments qualify, whether DCA and Carer's Allowance are included, and if you need to apply."),
     "fuel-allowance": ("Fuel Allowance 2026/2027 Ireland – €38, €43 from January | Who Qualifies & Lump Sums",
         "Fuel Allowance is €38 a week, rising to €43 from 4 January 2027. Season from 28 September 2026 to April 2027 (€1,134). Lump sums €532 and €602, who qualifies and the means test."),
@@ -137,13 +138,13 @@ EXTRA_FAQ = {
                              ("Will my partner's carer's payment stop when I reach 66?", "No. Carer's Allowance depends on the care you need, not on which payment you get. <a href='carers-allowance.html'>Carer's Allowance and the State Pension →</a>")],
     "carers-allowance": [("Can my spouse keep Carer's Allowance when I move to the State Pension?", "Yes. Carer's Allowance depends on the care the person needs, not on their payment, so it continues when the person cared for moves from Disability Allowance to the State Pension at 66. Because the means test counts the couple's combined income, a higher pension can reduce the Carer's Allowance rate – the first €2,000 a week of combined income is ignored (€2,300 from July 2027)."),
                          ("Can I get Carer's Allowance and my own State Pension?", "Yes. If you get another social welfare payment, such as your own State Pension, you can keep a half-rate Carer's Allowance on top, and you still get the €2,000 Carer's Support Grant."),
-                         ("Do carers get the Christmas Bonus?", "Yes – Carer's Allowance, Carer's Benefit and half-rate Carer's Allowance all get the 100% Christmas Bonus in the week starting 7 December 2026.")],
+                         ("Do carers get the Christmas Bonus?", "Yes – Carer's Allowance, Carer's Benefit and half-rate Carer's Allowance all got the 100% Christmas Bonus in the week starting 7 December 2026.")],
     "bereaved-partners-pension": [("Is the widow's pension the same as the Bereaved Partner's Pension?", "Yes. The Widow's, Widower's or Surviving Civil Partner's (Contributory) Pension is now called the Bereaved Partner's (Contributory) Pension, and since 21 July 2025 it also covers qualified cohabitants. If you were already getting it, you didn't need to do anything."),
                                   ("How much is the widow's pension in 2027?", "€269.50 a week from January 2027 if you're under 66 (up €10 from €259.50), with higher rates at 66 and 80. It also gets the Christmas Bonus.")],
-    "cost-of-disability-payment": [("When is the €500 disability payment paid?", "In the week starting 15 February 2027, on your usual payment day, with your qualifying payment."),
+    "cost-of-disability-payment": [("When is the €500 disability payment paid?", "In the week starting 15 February 2027, with your qualifying payment. You need to be getting Disability Allowance or Blind Pension between 17 and 23 February 2027, or Invalidity Pension or Partial Capacity Benefit between 18 and 24 February 2027."),
                                    ("Do families on Domiciliary Care Allowance get the €500?", "No – as announced, it's for adults on long-term disability payments, and Domiciliary Care Allowance isn't on the list. DCA families do get the Christmas Bonus, and DCA stays at €380 a month in 2027. <a href='domiciliary-care-allowance.html'>DCA rates →</a>"),
         ("Do carers get the €500 Cost of Disability payment?", "Not on Carer's Allowance alone – it's paid with Disability Allowance, Blind Pension, Invalidity Pension or Partial Capacity Benefit. Carers get the €2,000 Carer's Support Grant in June instead. <a href='carers-support-grant.html'>Carer's Support Grant →</a>"),
-        ("Is this the Disability Support Grant?", "Yes – it's the same idea. A once-off Disability Support Grant was paid in 2025; Budget 2027 brought it back as the €500 Cost of Disability Payment, paid in the week starting 15 February 2027."),
+        ("Is this the Disability Support Grant?", "No. The €400 paid to people on Disability Allowance, Invalidity Pension and Blind Pension in November 2024 was a once-off Budget 2025 measure. The Cost of Disability payment is a new permanent payment, starting with a €500 lump sum in the week starting 15 February 2027."),
         ("Do I need to apply for the €500 Cost of Disability payment?", "No. It's paid automatically with your Disability Allowance, Blind Pension, Invalidity Pension or Partial Capacity Benefit.")],
     "fuel-allowance": [("When is Fuel Allowance paid?", "Weekly from the week of 28 September 2026 to April 2027, or as two lump sums: €532 in the week of 28 September 2026 and €602 in January 2027."),
                        ("Is there a Fuel Allowance bonus or €300 lump sum this year?", "No. Budget 2027 increased the weekly rate by €5 (to €43 from January) instead.")],
@@ -167,7 +168,7 @@ def payment_pages():
                 rows.append([lab, eur(b["weekly"], 2) if not b["missing"] and (i == 0 or p.get("qc")) else "–", eur(a["weekly"], 2), eur(a["monthly"]), eur(a["yearly"])])
         facts = ([f"<strong>{p['name']}</strong>: <strong>€500</strong>, paid once in the week starting <strong>15 February 2027</strong>."] if p["freq"] == "once" else [f"<strong>{p['name']}</strong> is <strong>{r27}</strong> from January 2027" + (f", up from {r26} in 2026 (+{eur(diff, 2 if diff % 1 else 0)})." if diff else ".")] if p["r27"] is not None else []) +                 [info["what"], "How long: " + info["dur"]]
         if p.get("xmas"):
-            facts.append("You get the <strong>Christmas Bonus</strong> (100% of your weekly payment) in the week starting 7 December 2026" + (" if you've been getting it for 12 months or more." if p["xmas"] == "12m" else "."))
+            facts.append("This payment qualified for the <strong>Christmas Bonus</strong> (100% of your weekly payment), paid in the week starting 7 December 2026" + (" if you'd been getting it for 12 months or more." if p["xmas"] == "12m" else "."))
         elif p["freq"] == "week":
             facts.append("This payment does <strong>not</strong> get the Christmas Bonus.")
         extra = ""
@@ -209,7 +210,7 @@ def payment_pages():
 <h2>Related payments</h2><div class="chip-list">{rel}<a href="all-payments.html">All payments →</a></div>"""
         faqs = ([(f"How much is the {p['name']}?", "€500, paid once in the week starting 15 February 2027.")] if p["freq"] == "once" else [(f"How much is {p['name']} in 2027?", f"{r27} from January 2027" + (f", up {eur(diff, 2 if diff % 1 else 0)} from {r26} in 2026." if diff else "."))] if p["r27"] is not None else []) + [
                 (f"Who qualifies for {p['name']}?", "; ".join(info["who"]) + "."),
-                (f"Do you get the Christmas Bonus on {p['name']}?", ("Yes – 100% of your weekly payment, paid in the week starting 7 December 2026" + (", once you've been getting it for 12 months." if p['xmas'] == '12m' else ".")) if p.get("xmas") else "No, it isn't a qualifying payment for the Christmas Bonus.")]
+                (f"Do you get the Christmas Bonus on {p['name']}?", ("Yes – 100% of your weekly payment, paid in the week starting 7 December 2026" + (", if you'd been getting it for 12 months." if p['xmas'] == '12m' else ".")) if p.get("xmas") else "No, it isn't a qualifying payment for the Christmas Bonus.")]
         srcs = ci_src(key) + ["dsp27", "ci_rates27"] + (["ci_xmas"] if p.get("xmas") else []) + ["mywelfare"]
         faqs += EXTRA_FAQ.get(key, [])
         t, d = TITLES.get(key, (f"{p['name']} 2027 Rate Ireland – {r27} | Who Qualifies & Christmas Bonus",
@@ -247,7 +248,7 @@ def build_index():
 <div class="ad" data-slot="result"></div>
 <h2>Popular payments</h2>
 <div class="stamp-grid">{"".join(f'<a class="stamp-card" href="{k}.html"><strong>{P[k]["name"]}</strong><p>{rate_txt(P[k], 2027)} in 2027</p></a>' for k in ("state-pension-contributory", "jobseekers-allowance", "carers-allowance", "disability-allowance", "one-parent-family-payment", "child-benefit", "illness-benefit", "fuel-allowance"))}</div>
-<div class="cta"><h2>🎄 Christmas Bonus 2026</h2><p>A double payment in the week starting 7 December. See if you qualify and how much you'll get.</p><a class="btn" href="christmas-bonus.html">Check my Christmas Bonus</a></div>
+<div class="cta"><h2>🎄 Christmas Bonus 2026</h2><p>Paid in the week starting 7 December. See if you qualified and how much it was.</p><a class="btn" href="christmas-bonus.html">Check my Christmas Bonus</a></div>
 <div class="cta"><h2>🔍 What else am I entitled to?</h2><p>Free eye test, dental check-up, hearing aid grant, tax credits – see what you might be missing in 1 minute.</p><a class="btn" href="what-am-i-entitled-to.html" data-track="cross_app" data-label="welfare_index_checker">Check what I could get</a></div>"""
     ld = {"@context": "https://schema.org", "@type": "WebApplication", "name": "Irish Social Welfare Rates Calculator", "url": app.BASE, "applicationCategory": "UtilitiesApplication",
           "operatingSystem": "Any", "isAccessibleForFree": True, "inLanguage": "en-IE", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
@@ -299,14 +300,14 @@ def build_hubs():
              "Budget 2027 social welfare: €10 a week more from January 2027, €500 Cost of Disability payment, Child Support Payment €64/€84, Fuel Allowance €43, Living Alone €25, Christmas Bonus.",
              body, active="Budget 2027", crumbs=[("Welfare", "./"), ("Budget 2027", None)], h1="Budget 2027: social welfare changes", sources=("dsp27", "gov27", "ci_rates27"), cross=["salary", "pension", "mortgage"], priority="0.9")
 
-XMAS_Q = [("I moved from One-Parent Family Payment to Jobseeker's Transitional Payment – do I get the Christmas Bonus?", "Yes. Jobseeker's Transitional Payment is a qualifying payment in its own right, so there's no 12-month wait. You get 100% of your weekly payment in the week starting 7 December 2026."),
+XMAS_Q = [("I moved from One-Parent Family Payment to Jobseeker's Transitional Payment – do I get the Christmas Bonus?", "Yes. Jobseeker's Transitional Payment is a qualifying payment in its own right, so there's no 12-month wait. The 2026 bonus was 100% of your weekly payment, paid in the week starting 7 December 2026."),
     ("I moved from Illness Benefit to Disability Allowance – will I get the Christmas Bonus?", "Yes. Disability Allowance qualifies straight away, as long as you're getting it in the week the bonus is paid. (Illness Benefit on its own only qualifies once you've been getting it for 12 months.)"),
     ("Do you get the Christmas Bonus on Supplementary Welfare Allowance?", "Only if you've been getting it for 12 months (364 days) or more. If you don't qualify, ask your Community Welfare Officer about an Additional Needs Payment to help with Christmas costs."),
     ("I moved from Supplementary Welfare Allowance to Jobseeker's Allowance – am I entitled to the Christmas Bonus?", "Jobseeker's Allowance qualifies once you've been getting it for 12 months (312 days). Whether earlier time on another payment can count depends on your claim history – check with your Intreo office."),
-    ("Does Jobseeker's Benefit or Pay-Related Benefit get a double payment at Christmas?", "No. Jobseeker's Benefit and Jobseeker's Pay-Related Benefit don't get the Christmas Bonus. But they are paid early over Christmas: Jobseeker's Benefit gets two payments on Friday 18 December 2026 (signing weeks ending 16 and 23 December), and normal payments resume on Tuesday 5 January 2027. That's not a bonus – it's next week's money early."),
+    ("Does Jobseeker's Benefit or Pay-Related Benefit get a double payment at Christmas?", "No. Jobseeker's Benefit and Jobseeker's Pay-Related Benefit don't get the Christmas Bonus. But they are paid early over Christmas: Jobseeker's Benefit got two payments on Friday 18 December 2026 (signing weeks ending 16 and 23 December), and normal payments resume on Tuesday 5 January 2027. That wasn't a bonus – it was the following week's money early."),
     ("I'm on half-rate Carer's Allowance – how much is my Christmas Bonus?", "100% of the half-rate Carer's Allowance you're paid each week, on top of the bonus on your main payment. If your rate is being reviewed, the bonus is based on the rate you're being paid in the week it's issued – if a review later raises your rate, ask the Department whether the difference is paid."),
     ("I get two payments – do I get two bonuses?", "Yes. If you get two qualifying payments (for example One-Parent Family Payment and Domiciliary Care Allowance, or a half-rate Carer's Allowance with your main payment), you get a bonus for each."),
-    ("How are payments paid around Christmas and New Year?", "The Christmas Bonus is paid with your normal payment in the week starting 7 December 2026. Most payments are paid twice in the week of 14 December (that week's and the following week's), so there's no payment in the week of 21 December. Payments due between 28 December and 1 January are paid a little early, from 23 to 31 December. <a href='christmas-payment-dates.html'>Christmas payment dates 2026 →</a>")]
+    ("How are payments paid around Christmas and New Year?", "The Christmas Bonus was paid with your normal payment in the week starting 7 December 2026. Most payments were paid twice in the week of 14 December (that week's and the following week's), so there's no payment in the week of 21 December. Payments due between 28 December and 1 January are paid a little early, from 23 to 31 December. <a href='christmas-payment-dates.html'>Christmas payment dates 2026 →</a>")]
 
 def build_xmas():
     qual = [k for k, p in P.items() if p.get("xmas")]
@@ -316,9 +317,9 @@ def build_xmas():
         if r["missing"] or not r["xmas"].get("eligible"): continue
         rows.append([f'<a href="{k}.html">{P[k]["name"]}</a>', eur(r["xmas"]["amount"], 2), "After 12 months" if P[k]["xmas"] == "12m" else "Yes"])
     opts = "".join(f'<option value="{k}">{P[k]["name"]}</option>' for k in sorted(qual, key=lambda k: P[k]["name"]))
-    body = f"""<p class="lead">The Christmas Bonus 2026 is a double payment – 100% of your normal weekly payment – paid in the week starting <strong>Monday 7 December 2026</strong>. Check if you qualify and how much you'll get.</p>
+    body = f"""<p class="lead">The Christmas Bonus 2026 was a double payment – 100% of your normal weekly payment – paid in the week starting <strong>Monday 7 December 2026</strong>. Check if you qualified and how much it was.</p>
 <p class="updated">Citizens Information · Checked {CHECKED}</p>
-{key_facts(["Paid in the week starting <strong>7 December 2026</strong>, on the same day as your normal payment – a Thursday payee gets it on Thursday 10 December.",
+{key_facts(["Paid in the week starting <strong>7 December 2026</strong>, on the same day as your normal payment – a Thursday payee got it on Thursday 10 December.",
             "It's <strong>100%</strong> of your normal weekly payment, including increases for a partner and children. Minimum €20.", "You don't need to apply – it's paid automatically.",
             "Long-term payments only: pensions, Carer's, Disability, One-Parent Family, and Jobseeker's Allowance after 12 months (312 days).", "<strong>Fuel Allowance doesn't qualify</strong>. Two qualifying payments = two bonuses."])}
 <form id="xForm" class="card" novalidate><label for="xPay" class="big-label">Your payment</label><select id="xPay">{opts}</select>
@@ -331,7 +332,7 @@ def build_xmas():
 <h2>Christmas Bonus: your questions</h2>{faq_html(XMAS_Q)}
 <h2>Who doesn't get it</h2>{lis(["Fuel Allowance on its own", "Jobseeker's Benefit / Pay-Related Benefit", "Short-term Illness Benefit (under 12 months)", "Child Benefit (no Christmas double payment)", "Maternity, Paternity and Parent's Benefit"])}
 <div class="cta"><h2>Your 2027 rate</h2><p>See what you'll get from January after the €10 increase.</p><a class="btn" href="./">Open the calculator</a></div>"""
-    faqs = [("When is the Christmas Bonus 2026 paid?", "In the week starting Monday 7 December 2026, on the day you normally get your payment."),
+    faqs = [("When is the Christmas Bonus 2026 paid?", "It was paid in the week starting Monday 7 December 2026, on the day you normally get your payment."),
             ("How much is the Christmas Bonus 2026?", "100% of your normal weekly social welfare payment, with a minimum of €20."),
             ("Do I need to apply for the Christmas Bonus?", "No. It's paid automatically if you're getting a qualifying long-term payment."),
             ("Is Child Benefit doubled at Christmas?", "No. Child Benefit isn't a qualifying payment for the Christmas Bonus.")] + XMAS_Q
@@ -377,7 +378,7 @@ def build_dates():
     KEY = [["Week of 28 September 2026", "Fuel Allowance season starts (€38 a week). First lump sum (€532) for lump-sum payees"],
            [nice(dec26), "Child Benefit (€140 per child)"],
            ["Week starting Monday 7 December 2026", "<strong>Christmas Bonus</strong> (100% of your weekly payment) paid with your normal payment"],
-           ["Week starting Monday 14 December 2026", "<strong>Christmas double week</strong>: most payments for this week and the week of 21 December are paid together"],
+           ["Week starting Monday 14 December 2026", "<strong>Christmas double week</strong>: most payments for this week and the week of 21 December were paid together"],
            ["Week starting Monday 21 December 2026", "No payment for most people (already paid in the double week). Maternity, Paternity, CE, Jobs Initiative and Wage Subsidy are paid as usual"],
            ["Wednesday 23 &amp; Thursday 24 December 2026", "Payments due on Monday 28 December are paid on Wed 23; payments due on Tuesday 29 December on Thu 24"],
            ["Wednesday 30 &amp; Thursday 31 December 2026", "Payments due on Wed 30 are paid that day; most Thursday 31 payments on Wed 30; New Year's Day (Fri 1 January) payments on Thu 31"],
@@ -388,11 +389,11 @@ def build_dates():
            ["First Thursday of June 2027", "Carer's Support Grant (€2,000)"],
            ["July 2027", "Higher earnings disregards (€175 a week) and Carer's Allowance income limits"]]
     pd_faq = [("When are social welfare payments paid?", "Most weekly payments are paid on the same day every week – the day is on your payment notice and depends on the payment and how you're paid."),
-              ("When is the Christmas Bonus 2026 paid?", "In the week starting Monday 7 December 2026, on your normal payment day."),
+              ("When is the Christmas Bonus 2026 paid?", "It was paid in the week starting Monday 7 December 2026, on your normal payment day."),
               ("When do the Budget 2027 increases start?", "From your first payment in January 2027 – the week of 4 January 2027."),
               ("When is the €500 disability payment paid?", "In the week starting 15 February 2027, with your Disability Allowance, Blind Pension, Invalidity Pension or Partial Capacity Benefit."),
               ("When is Fuel Allowance paid?", "Weekly with your main payment from the week of 28 September 2026 to April 2027, or as two lump sums (€532 in September and €602 in January)."),
-              ("Are social welfare payments paid early at Christmas?", "Yes. In the week of 14 December 2026 most people get a double payment (that week's and the next), so nothing is paid in the week of 21 December. Payments due on 28, 29, 31 December and 1 January are paid early, on 23, 24, 30 and 31 December.")]
+              ("Are social welfare payments paid early at Christmas?", "Yes. In the week of 14 December 2026 most people got a double payment (that week's and the next), so nothing is paid in the week of 21 December. Payments due on 28, 29, 31 December and 1 January are paid early, on 23, 24, 30 and 31 December.")]
     body = f"""<p class="lead">When is social welfare paid in Ireland? Every key date from the Christmas Bonus to the January increases, Fuel Allowance and the €500 disability payment.</p>
 <p class="updated">Checked {CHECKED}</p>
 {key_facts(["Most weekly payments are paid on the <strong>same day every week</strong> – the day is shown on your payment notice.",
@@ -440,7 +441,7 @@ def build_dates():
               ("What extra social welfare payments are there this winter?", "The 100% Christmas Bonus (week of 7 December 2026) and the €500 Cost of Disability payment (week of 15 February 2027) for people on long-term disability payments."),
               ("Is there a cost-of-living lump sum in 2026?", "No general cost-of-living lump sum. Budget 2027 put the money into permanent increases instead: +€10 a week on most payments and +€5 on Fuel Allowance from January 2027.")]
     paid = [['<a href="christmas-bonus.html">Christmas Bonus</a>', "100% of your weekly payment (min €20)", "Week starting 7 December 2026", "Long-term payments"],
-            ['<a href="cost-of-disability-payment.html">Cost of Disability payment</a>', "€500 once-off", "Week starting 15 February 2027", "Disability Allowance, Blind Pension, Invalidity Pension, Partial Capacity Benefit"],
+            ['<a href="cost-of-disability-payment.html">Cost of Disability payment</a>', "€500 lump sum in 2027", "Week starting 15 February 2027", "Disability Allowance, Blind Pension, Invalidity Pension, Partial Capacity Benefit"],
             ['<a href="fuel-allowance-payment-dates.html">Fuel Allowance lump sum</a>', "€602", "January 2027", "Fuel Allowance lump-sum payees"],
             ['<a href="carers-support-grant.html">Carer&#39;s Support Grant</a>', "€2,000", "First Thursday of June 2027", "Carers"]]
     body = f"""<p class="lead">Is there an autumn bonus, a double Child Benefit or a Fuel Allowance lump sum this year? Here's what is – and isn't – being paid in 2026 and 2027.</p>
@@ -457,19 +458,19 @@ def build_dates():
              sources=("ci_xmas", "dsp27", "gov27", "ci_fuel-allowance"), cross=["salary", "rent", "pension"], priority="0.8")
 
 def build_xmas_dates():
-    q = [("When is the Christmas Bonus 2026 paid?", "In the week beginning 7 December 2026, with your normal payment. Casual jobseekers get it in the week beginning 14 December 2026. The minimum bonus is €20."),
-         ("When is the Christmas double payment 2026?", "In the week commencing Monday 14 December 2026. Most payments due that week and the week of 21 December are paid together that week. Maternity, Paternity and schemes like Community Employment, Jobs Initiative and Wage Subsidy are paid weekly as usual."),
-         ("Will I get paid in the week of 21 December?", "Most people won't, because that week's payment was already paid in the double week of 14 December. Plan for it."),
+    q = [("When is the Christmas Bonus 2026 paid?", "It was paid in the week beginning 7 December 2026, with your normal payment. Casual jobseekers got it in the week beginning 14 December 2026. The minimum bonus is €20."),
+         ("When is the Christmas double payment 2026?", "In the week commencing Monday 14 December 2026. Most payments due that week and the week of 21 December were paid together that week. Maternity, Paternity and schemes like Community Employment, Jobs Initiative and Wage Subsidy are paid weekly as usual."),
+         ("Will I get paid in the week of 21 December?", "Most people won't, because that week's payment was already paid in the double week of 14 December."),
          ("When are payments due on 28, 29, 30 and 31 December paid?", "Monday 28 December payments are paid on Wednesday 23 December. Tuesday 29 December payments on Thursday 24 December. Wednesday 30 December payments on Wednesday 30 December. Most Thursday 31 December payments are paid on Wednesday 30 December, but Illness Benefit, Occupational Injury Benefit, Partial Capacity Benefit, Carer's Benefit, Deserted Wife's Allowance/Benefit, Working Family Payment, Magdalen Commission Scheme, Rent Allowance and CE/Jobs Initiative/Wage Subsidy/Jobs Plus are paid on Thursday 31 December as normal."),
          ("When is the New Year's Day payment paid?", "Payments due on Friday 1 January 2027 are paid on New Year's Eve, Thursday 31 December 2026."),
-         ("When do jobseekers get paid over Christmas?", "If you've sent your dockets in advance: Jobseeker's Allowance gets two payments on Friday 18 December (signing weeks ending 15 and 22 December), and Jobseeker's Benefit gets two payments on Friday 18 December (signing weeks ending 16 and 23 December). Normal payments for the signing weeks ending 29 and 30 December resume on Tuesday 5 January 2027."),
+         ("When do jobseekers get paid over Christmas?", "If you've sent your dockets in advance: Jobseeker's Allowance got two payments on Friday 18 December (signing weeks ending 15 and 22 December), and Jobseeker's Benefit got two payments on Friday 18 December (signing weeks ending 16 and 23 December). Normal payments for the signing weeks ending 29 and 30 December resume on Tuesday 5 January 2027."),
          ("When is Child Benefit paid in December 2026?", "On Tuesday 1 December 2026, then Tuesday 5 January 2027. Child Benefit doesn't get a Christmas double payment or bonus."),
          ("Are social welfare offices open over Christmas?", "All Department offices, including Intreo Centres and Branch Offices, are closed on 25 and 28 December 2026 and 1 January 2027."),
          ("What if I need help with Christmas costs?", "If you're on a low income and not getting the Christmas Bonus, apply for an Additional Needs Payment on MyWelfare.ie or through your Intreo office.")]
     body = f"""<p class="lead">How social welfare is paid over Christmas and New Year 2026: the Christmas Bonus, the double week of 14 December, the early payments from 23 to 31 December and when normal payments resume.</p>
 <p class="updated">Checked {CHECKED} against the Department of Social Protection's official schedule (updated 15 December 2026)</p>
 {key_facts(["<strong>Week beginning 7 December 2026:</strong> the 100% <strong>Christmas Bonus</strong> with your normal payment (casual jobseekers: week of 14 December). <a href='christmas-bonus.html'>Do I qualify?</a>",
-            "<strong>Week commencing 14 December 2026: Christmas double week.</strong> Most payments for that week and the week of 21 December are paid together.",
+            "<strong>Week commencing 14 December 2026: Christmas double week.</strong> Most payments for that week and the week of 21 December were paid together.",
             "<strong>Week of 21 December:</strong> no payment for most people – it was paid in the double week.",
             "<strong>Paid early:</strong> Mon 28 Dec payments on Wed 23 Dec, Tue 29 Dec on Thu 24 Dec, most Thu 31 Dec on Wed 30 Dec, and Fri 1 Jan on Thu 31 Dec.",
             "<strong>Jobseekers:</strong> two payments on Friday 18 December; normal payments resume Tuesday 5 January 2027.",
@@ -482,7 +483,7 @@ def build_xmas_dates():
     ["Week of 21 December (Christmas)", "Nothing for most people (already paid). Maternity, Paternity, CE, Jobs Initiative and Wage Subsidy paid as usual. Payments due Mon 28 paid Wed 23; due Tue 29 paid Thu 24"],
     ["Week of 28 December (New Year)", "Payments due Wed 30 paid Wed 30. Most payments due Thu 31 paid Wed 30 (Illness Benefit, Carer's Benefit, Working Family Payment, Rent Allowance and some others stay on Thu 31). Payments due Fri 1 January paid Thu 31 December"],
     ["Week of 4 January 2027", "Normal payments, at the <strong>new 2027 rates</strong>. Jobseeker payments resume Tuesday 5 January. Child Benefit Tuesday 5 January. Fuel Allowance rises to €43"]])}
-<div class="callout warn">Planning tip: the double week of 14 December has to cover Christmas week too. Set some aside for the week of 21 December.</div>
+<div class="callout warn">Planning tip: if you were paid the double week of 14 December, it covers the week of 21 December too. Your next payment follows the early dates above.</div>
 <div class="ad" data-slot="content"></div>
 <h2>Questions</h2>{faq_html(q)}
 <p><a href="christmas-bonus.html">Christmas Bonus 2026: who qualifies and how much →</a> · <a href="payment-dates.html">All payment dates →</a> · <a href="lump-sum-payments.html">Other bonus and lump sum payments →</a></p>"""
@@ -527,10 +528,10 @@ def build_faq():
     FAQ = [("How much is the State Pension in 2027?", "€309.30 a week (Contributory) and €298 (Non-Contributory) from January 2027, with higher rates at 80."),
            ("How much is Jobseeker's Allowance in 2027?", "€264 a week for people aged 25 and over (€173.70 for most under-25s), plus €175.20 for a qualified adult and €64/€84 per child."),
            ("When do the Budget 2027 increases start?", "From your first payment in January 2027."),
-           ("When is the Christmas Bonus 2026 paid?", "In the week starting 7 December 2026, with your normal payment. It's 100% of your weekly payment."),
+           ("When is the Christmas Bonus 2026 paid?", "It was paid in the week starting 7 December 2026, with your normal payment. It was 100% of your weekly payment."),
            ("Is Child Benefit going up in 2027?", "No. Child Benefit stays at €140 a month per child."),
            ("How much is Carer's Allowance in 2027?", "€280 a week under 66 and €318 for carers aged 66 and over, plus the €2,000 Carer's Support Grant."),
-           ("What is the Cost of Disability payment?", "A new once-off €500 payment for people on Disability Allowance, Blind Pension, Invalidity Pension or Partial Capacity Benefit, paid in the week starting 15 February 2027."),
+           ("What is the Cost of Disability payment?", "A new permanent payment, starting with a €500 lump sum in 2027, for people on Disability Allowance, Blind Pension, Invalidity Pension or Partial Capacity Benefit, paid in the week starting 15 February 2027."),
            ("How much is Fuel Allowance in 2027?", "€43 a week from the week of 4 January 2027 (up from €38). For the 2026/2027 season that's €1,134 in total; lump-sum payees get €532 in September and €602 in January."),
            ("Is there an autumn bonus or double payment in 2026?", "No. Budget 2027 has no autumn double payment, double Child Benefit or Fuel Allowance lump sum. The extras are the 100% Christmas Bonus (week of 7 December 2026) and the €500 Cost of Disability payment (week of 15 February 2027)."),
            ("What is Jobseeker's Pay-Related Benefit?", "Since 31 March 2025, people who lose their job get up to 60% of their previous earnings (max €450 a week) for the first 13 weeks, falling to 55% and 50%."),
@@ -749,7 +750,7 @@ import re
 from sitekit import quick_check
 def _welfare_next(fn):
     if fn == "index.html": return None
-    X = ("Your Christmas Bonus 2026", "Paid in the week of 7 December – check if you qualify", "christmas-bonus.html", "welfare_xmas")
+    X = ("Your Christmas Bonus 2026", "Paid in the week of 7 December – check if you qualified", "christmas-bonus.html", "welfare_xmas")
     D = ("Christmas and New Year payment dates", "Double week of 14 December and New Year dates", "christmas-payment-dates.html", "welfare_xmasdates")
     key = fn[:-5]
     C = ("What will you get from January 2027?", "Your rate with a partner, children, Living Alone and Fuel", "./" + ("?p=" + key if key in P else ""), "welfare_calc")
@@ -758,12 +759,12 @@ def _welfare_next(fn):
     return [i for i in order if i[2] != fn][:2]
 app.next_for = _welfare_next
 _XQ = quick_check("xmas_qualify", "Which payment do you get?", [
-    ("State Pension", "✅ Yes – you get the 100% Christmas Bonus in the week of 7 December 2026, with your normal payment."),
-    ("Disability / Carer's", "✅ Yes – Disability Allowance, Invalidity Pension, Carer's Allowance (including half-rate) and Carer's Benefit all get the Christmas Bonus."),
-    ("One-Parent / JST", "✅ Yes – One-Parent Family Payment and Jobseeker's Transitional Payment both qualify straight away."),
-    ("Jobseeker's Allowance", "⏳ Only if you've been getting it for 12 months (312 days) or more by the bonus week."),
-    ("Jobseeker's Benefit", "❌ No – Jobseeker's Benefit and Pay-Related Benefit don't get the Christmas Bonus (but you may still get two weeks paid together before Christmas)."),
-    ("Child Benefit only", "❌ No – Child Benefit doesn't get a Christmas double payment. December's payment is on Tuesday 1 December.")])
+    ("State Pension", "✅ Yes – you qualified for the 100% Christmas Bonus, paid in the week of 7 December 2026, with your normal payment."),
+    ("Disability / Carer's", "✅ Yes – Disability Allowance, Invalidity Pension, Carer's Allowance (including half-rate) and Carer's Benefit all qualified for the Christmas Bonus."),
+    ("One-Parent / JST", "✅ Yes – One-Parent Family Payment and Jobseeker's Transitional Payment both qualified straight away."),
+    ("Jobseeker's Allowance", "⏳ Only if you'd been getting it for 12 months (312 days) or more by the bonus week."),
+    ("Jobseeker's Benefit", "❌ No – Jobseeker's Benefit and Pay-Related Benefit don't get the Christmas Bonus (but you may have got two weeks paid together before Christmas)."),
+    ("Child Benefit only", "❌ No – Child Benefit doesn't get a Christmas double payment. December's payment was on Tuesday 1 December.")])
 app.checks = {"christmas-payment-dates.html": _XQ, "payment-dates.html": _XQ, "lump-sum-payments.html": _XQ,
     "fuel-allowance-payment-dates.html": quick_check("fuel_qualify", "Are you 66 or over?", [
         ("Yes", "You can get Fuel Allowance without another payment if you pass the means test – €653 a week for a single person from January 2027 (€534 now). <a href='fuel-allowance.html'>Who qualifies →</a>"),
@@ -777,7 +778,7 @@ if __name__ == "__main__":
     app.update_llms("- [Irish Social Welfare Rates 2027](https://tavion.ie/welfare/): Budget 2027 weekly rates for every payment (State Pension €309.30, Jobseeker's €264, Carer's €280, Disability €264), Christmas Bonus 2026, Child Benefit dates and a calculator.",
                     "Social welfare: key facts",
                     """- Budget 2027: +€10 a week on most payments from January 2027. State Pension (Contributory) €309.30 (€319.30 at 80+); Non-Contributory €298; Jobseeker's Allowance/Benefit, Illness Benefit, Disability Allowance, One-Parent Family Payment €264; Carer's Allowance €280 (€318 at 66+); Invalidity Pension €269.50; Maternity/Paternity/Parent's Benefit €309.
-- Child Support Payment €64 (under 12) / €84 (12+); Child Benefit €140 a month (unchanged), first Tuesday of each month; Fuel Allowance €43; Living Alone Increase €25; €500 Cost of Disability payment in 2027.
+- Child Support Payment €64 (under 12) / €84 (12+); Child Benefit €140 a month (unchanged), first Tuesday of each month; Fuel Allowance €43; Living Alone Increase €25; €500 Cost of Disability payment in the week starting 15 February 2027 (first of a new permanent payment).
 - Christmas Bonus 2026: 100% of the weekly payment, minimum €20, week starting 7 December 2026, long-term payments only (not Fuel Allowance).
 - Jobseeker's Pay-Related Benefit (unemployed from 31 March 2025): 60% of earnings up to €450 (weeks 1-13), 55% up to €375 (14-26), 50% up to €300 (27-39); minimum €125.
 - Pages: [Calculator](https://tavion.ie/welfare/), [Rates 2027](https://tavion.ie/welfare/rates-2027.html), [Christmas Bonus](https://tavion.ie/welfare/christmas-bonus.html), [Child Benefit dates](https://tavion.ie/welfare/child-benefit-payment-dates.html), [All payments](https://tavion.ie/welfare/all-payments.html). Source: Department of Social Protection Budget 2027 factsheet, Citizens Information.""")
