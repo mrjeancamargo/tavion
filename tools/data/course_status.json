@@ -68,6 +68,10 @@
   "TU867": {
    "checked": "2026-12-23",
    "why": "HTTP 404 from the CAO link"
+  },
+  "TR080": {
+   "checked": "2026-12-23",
+   "why": "page has almost no readable text"
   }
  },
  "colleges_blocked": {
