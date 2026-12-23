@@ -12,6 +12,10 @@
   "DK823": {
    "checked": "2026-12-23",
    "why": "DkIT link redirects to 'course updates for 2026' and refuses access; check whether the course is changing"
+  },
+  "DB500": {
+   "checked": "2026-12-23",
+   "why": "page has almost no readable text"
   }
  },
  "colleges_blocked": {
