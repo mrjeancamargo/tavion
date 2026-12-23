@@ -679,8 +679,8 @@
   <url><loc>https://tavion.ie/cao/au351-electronic-engineering-atu.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/au360-applied-computing-atu.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/au361-computer-science-atu.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/au362-cyberpsychology-and-computing-atu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/au363-computing-and-artificial-intelligence-atu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/au362-cyberpsychology-and-computing-atu.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/au363-computing-and-artificial-intelligence-atu.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/au370-food-science-and-nutrition-atu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/au371-agriculture-common-entry-atu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/au372-bioanalytical-science-atu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -1090,7 +1090,7 @@
   <url><loc>https://tavion.ie/cao/gy128-arts-global-languages-university-of-galway.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/gy129-arts-global-experience-university-of-galway.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/gy130-arts-music-university-of-galway.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/gy132-government-politics-economics-and-law-university-of-galway.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/gy132-government-politics-economics-and-law-university-of-galway.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/gy134-geography-and-geosystems-university-of-galway.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/gy135-arts-global-media-university-of-galway.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/gy136-na-d-na-gaeilge-agus-l-ann-an-aistri-ch-in-university-of-galway.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -1447,7 +1447,7 @@
   <url><loc>https://tavion.ie/cao/tr031-mathematics-trinity.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tr032-engineering-trinity.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tr033-computer-science-trinity.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/tr034-management-science-and-information-systems-studies-trinity.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/tr034-management-science-and-information-systems-studies-trinity.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tr035-theoretical-physics-trinity.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tr038-engineering-with-management-trinity.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tr039-computer-science-linguistics-and-a-language-trinity.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -1491,7 +1491,7 @@
   <url><loc>https://tavion.ie/cao/tu828-mechanical-engineering-tu-dublin.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tu829-electronic-engineering-and-engineering-software-general-entr-tu-dublin.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tu831-architectural-technology-tu-dublin.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/tu832-architecture-interview-tu-dublin.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/tu832-architecture-interview-tu-dublin.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tu833-construction-management-tu-dublin.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tu835-spatial-planning-and-environmental-management-tu-dublin.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tu836-property-economics-valuation-surveying-tu-dublin.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
