@@ -174,6 +174,7 @@ for c in DATA["courses"]:
     if not c["offered2027"]: continue
     c = dict(c)
     c["title"] = c["title"].replace("`", "'"); c["campus"] = c["campus"].replace("`", "'")
+    c["url"] = course_facts.STATUS.get("url_fixes", {}).get(c["code"]) or c["url"]
     c["area"] = area_of(c); c["county"] = county_of(c)
     c["slug"] = f'{c["code"].lower()}-{slugify(c["title"])[:60].strip("-")}-{COL[c["college"]][1]}.html'
     c["note"] = " | ".join(x for x in c["note"].split(" | ") if x and x.strip() != c["title"] and not x.endswith(" Campus") and x != c["campus"])

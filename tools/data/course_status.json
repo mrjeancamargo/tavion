@@ -1,9 +1,25 @@
 {
  "_about": "Problems and check dates for the course-page expansion. A course in course_facts.json is done; one listed under problems needs a new official source; everything else is pending. Rebuilt pages: python tools/build_cao.py. Progress: python tools/course_facts.py",
  "problems": {
-  "LM077": {"checked": "2026-12-23", "why": "CAO link returns 404 on ul.ie; new course page not found yet"},
-  "DK821": {"checked": "2026-12-23", "why": "DkIT link redirects to 'course updates for 2026' and refuses access; check whether the course is changing"},
-  "DK823": {"checked": "2026-12-23", "why": "DkIT link redirects to 'course updates for 2026' and refuses access; check whether the course is changing"}
+  "LM077": {
+   "checked": "2026-12-23",
+   "why": "CAO link returns 404 on ul.ie; new course page not found yet"
+  },
+  "DK821": {
+   "checked": "2026-12-23",
+   "why": "DkIT link redirects to 'course updates for 2026' and refuses access; check whether the course is changing"
+  },
+  "DK823": {
+   "checked": "2026-12-23",
+   "why": "DkIT link redirects to 'course updates for 2026' and refuses access; check whether the course is changing"
+  }
  },
- "colleges_blocked": {"DN": "UCD refused automated reading (403)", "MH": "Maynooth refused (403)", "SE": "SETU refused (403)", "SC": "Setanta refused (403)", "NC": "NCI link returns 404"}
+ "colleges_blocked": {
+  "DN": "UCD refused automated reading (403)",
+  "MH": "Maynooth refused (403)",
+  "SE": "SETU refused (403)",
+  "SC": "Setanta refused (403)",
+  "NC": "NCI link returns 404"
+ },
+ "url_fixes": {}
 }
