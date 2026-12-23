@@ -675,7 +675,7 @@
   <url><loc>https://tavion.ie/cao/au341-quantity-surveying-atu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/au342-construction-management-atu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/au343-architectural-technology-atu.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/au350-mechanical-engineering-atu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/au350-mechanical-engineering-atu.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/au351-electronic-engineering-atu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/au360-applied-computing-atu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/au361-computer-science-atu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -990,7 +990,7 @@
   <url><loc>https://tavion.ie/cao/dk888-nutrition-and-health-dkit.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dk892-music-and-performance-technologies-dkit.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dl822-arts-management-iadt.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/dl823-business-management-iadt.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/dl823-business-management-iadt.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dl825-applied-psychology-iadt.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dl826-graphic-design-iadt.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dl827-art-iadt.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -1054,7 +1054,7 @@
   <url><loc>https://tavion.ie/cao/dn760-education-ucd.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/gb002-enterprise-management-galway-business-school.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/gc200-business-griffith-college.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/gc201-accounting-and-finance-griffith-college.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/gc201-accounting-and-finance-griffith-college.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/gc212-accounting-griffith-college.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/gc213-finance-griffith-college.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/gc222-procurement-and-supply-chain-management-griffith-college.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -1488,7 +1488,7 @@
   <url><loc>https://tavion.ie/cao/tu807-computer-engineering-in-mobile-systems-tu-dublin.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tu810-mechatronic-engineering-tu-dublin.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tu811-product-design-tu-dublin.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/tu828-mechanical-engineering-tu-dublin.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/tu828-mechanical-engineering-tu-dublin.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tu829-electronic-engineering-and-engineering-software-general-entr-tu-dublin.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tu831-architectural-technology-tu-dublin.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tu832-architecture-interview-tu-dublin.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -1591,7 +1591,7 @@
   <url><loc>https://tavion.ie/cao/us819-software-development-with-cyber-security-tus.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us820-software-development-tus.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us821-software-design-with-virtual-reality-and-gaming-tus.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/us822-software-design-with-artificial-intelligence-for-cloud-compu-tus.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/us822-software-design-with-artificial-intelligence-for-cloud-compu-tus.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us823-software-design-with-digitalisation-tus.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us824-computer-engineering-with-cybersecurity-and-networks-tus.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us825-creative-digital-computing-tus.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
