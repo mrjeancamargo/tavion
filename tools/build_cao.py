@@ -7,6 +7,7 @@ Points rules come from cao/js/cao.js (same engine as the calculator).
 """
 import collections, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import course_facts
 from sitekit import App, lis, table, faq_ld, faq_html, key_facts, node, og_image, TODAY
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -349,8 +350,9 @@ def similar(c, k=8):
     if v is None: return sorted(same, key=lambda x: -x["lp"]["value"])[:k]
     return sorted(same, key=lambda x: abs(x["lp"]["value"] - v))[:k]
 
-def build_course_pages():
+def build_course_pages(only=None):
     for c in COURSES:
+        if only is not None and c["code"] not in only: continue
         col = COL[c["college"]]
         y, lp = c["ly"], c["lp"]
         p26 = c["points"].get("2026", {}); p25 = c["points"].get("2025", {})
@@ -394,7 +396,7 @@ def build_course_pages():
 <div class="hero-num"><div><span class="tl">2026 Round 1</span><strong>{show(p26.get('r1'))}</strong><span class="muted">points</span></div><div><span class="tl">2025 Round 1</span><strong>{show(p25.get('r1'))}</strong><span class="muted">points</span></div></div>
 {mini}
 <div class="btn-row">{official}<a class="btn" href="college-{col[1]}.html">All {col[0]} courses</a></div>
-{('<h2>Entry requirements to know about</h2>' + lis(notes)) if notes else ''}
+{('<h2>Entry requirements to know about</h2>' + lis(notes)) if notes else ''}{course_facts.html(c, col[0])}
 <div class="ad" data-slot="content"></div>
 <h2>{c['code']} points history</h2>
 {bars(c)}
@@ -420,12 +422,15 @@ def build_course_pages():
                  (f"{show(p26.get('r1'))} points in 2026 Round 1" + (f" ({show(p25.get('r1'))} in 2025)" if p25.get("r1") else "") + ". Points for 2027 will depend on demand and are set when offers are made in August 2027.") if p26.get("r1") else "There were no 2026 Round 1 points for this course. Check the official course page for entry requirements."),
                 (f"Where is {c['title']} ({c['code']}) taught?", f"{DATA['colleges'][c['college']]}, {where}.")]
         if notes: faqs.append((f"Does {c['code']} need a portfolio, test or interview?", strip_html(" ".join(notes))))
+        faqs += course_facts.faqs(c, col[0])
         srcs = ["pts_l8" if c["level"] == 8 else "pts_l76", "courses"]
         if c["url"]:
             app.SRC["off_" + c["code"]] = (f"{col[0]} – official {c['title']} course page", c["url"]); srcs.append("off_" + c["code"])
+        for k, t, u in course_facts.sources(c):
+            app.SRC[k] = (t, u); srcs.append(k)
         app.page(c["slug"], title, desc, body, active=None, jsonld=[course_ld, faq_ld(faqs)],
                  crumbs=[("CAO points", "./"), (col[0], f"college-{col[1]}.html"), (c["code"], None)], h1=f"{c['code']} {c['title']} – CAO points",
-                 sources=srcs, cross=CROSS, priority="0.6", noindex=(not hist or c["level"] != 8 or not p26.get("r1")) and c["slug"] not in EARNING,  # long tail noindexed until expanded (Dec 2026)
+                 sources=srcs, cross=CROSS, priority="0.6", noindex=(not hist or c["level"] != 8 or not p26.get("r1")) and c["slug"] not in EARNING and c["code"] not in course_facts.FACTS,  # long tail noindexed until expanded (Dec 2026)
                  share_text=f"{c['code']} {c['title']} ({col[0]}) needed {show(p26.get('r1'))} CAO points in 2026 – check your points here:")
 
 def strip_html(s): return re.sub(r"<[^>]+>", "", s).replace("&amp;", "&")
@@ -1078,7 +1083,22 @@ app.next_for = _cao_next
 # sends visitors to (from Search Console). Add a slug here when one starts earning clicks.
 EARNING = {"mh102-arts-with-education-studies-maynooth-university.html"}
 
-if __name__ == "__main__":
+def build_facts_only():
+    """python tools/build_cao.py --facts : rewrite only the researched course pages (course_facts.json).
+    Leaves every other page and its update date alone; adds newly indexed pages to the sitemap."""
+    build_course_pages(course_facts.FACTS)
+    path = os.path.join(os.path.dirname(app.root), "sitemap.xml")
+    xml = open(path, encoding="utf-8").read()
+    new = "".join(f'\n  <url><loc>{app.BASE}{fn}</loc><lastmod>{TODAY.isoformat()}</lastmod><priority>{pr}</priority></url>'
+                  for fn, pr in app.files if f"<loc>{app.BASE}{fn}</loc>" not in xml)
+    if new:
+        with open(path, "w", encoding="utf-8", newline="\n") as f: f.write(xml.replace("\n</urlset>", new + "\n</urlset>"))
+    import sitemap_dates; sitemap_dates.run()
+    print("Built", len(app.files), "researched course pages;", course_facts.report())
+
+if __name__ == "__main__" and "--facts" in sys.argv:
+    build_facts_only()
+elif __name__ == "__main__":
     write_json()
     build_index(); build_points_table(); build_course_pages(); build_colleges(); build_counties(); build_subjects(); build_bands(); build_careers(); build_all_and_changes(); build_guides(); build_finder()
     og_image(os.path.join(app.root, "og.png"), "LEAVING CERT 2027", "CAO points", "calculator", "Your points · the courses they get you", f"{len(COURSES):,} courses with 2026 points",

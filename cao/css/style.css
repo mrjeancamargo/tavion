@@ -322,3 +322,7 @@ ol.picks li { display: flex; justify-content: space-between; gap: 8px; align-ite
 button.mini { border: 1px solid rgba(127,127,127,.4); background: transparent; color: inherit; border-radius: 8px; padding: 2px 9px; margin-left: 4px; cursor: pointer; }
 #cardImg { width: 100%; max-width: 540px; border-radius: 12px; display: block; margin: 12px 0; }
 .cao-cd { font-weight: 700; }
+
+/* Course facts table (course pages) */
+.facts th { text-align: left; vertical-align: top; width: 9.5em; white-space: normal; }
+.facts td { text-align: left; white-space: normal; }
