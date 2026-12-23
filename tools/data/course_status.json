@@ -64,6 +64,10 @@
   "DK825": {
    "checked": "2026-12-23",
    "why": "HTTP 403 from the CAO link"
+  },
+  "TU867": {
+   "checked": "2026-12-23",
+   "why": "HTTP 404 from the CAO link"
   }
  },
  "colleges_blocked": {
