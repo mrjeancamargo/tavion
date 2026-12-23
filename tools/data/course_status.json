@@ -16,6 +16,10 @@
   "DB500": {
    "checked": "2026-12-23",
    "why": "page has almost no readable text"
+  },
+  "DB512": {
+   "checked": "2026-12-23",
+   "why": "page has almost no readable text"
   }
  },
  "colleges_blocked": {
