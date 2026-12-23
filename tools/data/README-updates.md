@@ -12,3 +12,8 @@ Entry fields:
 - faq: [[q, a], ...] (2–4), sources: [[label, url], ...]: official Irish Government sites only (gov.ie, irishimmigration.ie, oireachtas.ie, irishstatutebook.ie, enterprise.gov.ie, citizensinformation.ie)
 
 Ledger of everything checked (published or skipped): D:\Repos\plugin\immigration-updates\seen.md
+
+## "What's changing" pages and Portuguese pages
+- The same build also writes citizenship/pt/*.html (Brazilian Portuguese, text in tools/citizenship_pt.py) and citizenship/whats-changing.html. Changes under citizenship/pt/ after a build are expected; commit them with the rest.
+- When the 2026 citizenship Bill (122 of 2026) moves to a new stage, is amended or is signed, edit tools/data/bill_status.json: stage_en/next_en, stage_pt/next_pt and last_checked. The stage tracker on the oireachtas.ie Bill page can lag behind the debates, so check both.
+- If an amendment changes the residence periods or adds transitional rules, the tables in build_changes(), tools/citizenship_pt.py (CHANGES) and evaluateProposed() in citizenship/js/calc.js must change too. Report it to the user instead of guessing. Test: node tools/tests/test_citizenship_calc.js

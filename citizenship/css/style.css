@@ -168,3 +168,13 @@ footer nav { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-bottom: 10px;
   header.top, nav.tabs, .ad, .share, footer, .no-print, #calc { display: none !important; }
   body { background: #fff; color: #000; }
 }
+
+/* Two rule sets: today's law and the Bill (proposed, not law) */
+.rule { display: inline-block; font-size: 13px; font-weight: 700; padding: 3px 12px; border-radius: 99px; margin-bottom: 8px; }
+.rule.now { background: var(--ok-soft); color: var(--ok); }
+.rule.prop { background: var(--warn-soft); color: var(--warn); }
+.earliest.proposed { border: 2px dashed var(--warn); }
+.earliest.proposed .ed { color: var(--warn); font-size: clamp(22px, 6vw, 28px); }
+.lang { font-size: 14px; font-weight: 600; white-space: nowrap; }
+@media (max-width: 480px) { header.top .hide-s { display: none; } }
+@media (max-width: 480px) { .compare table { font-size: 14px; } .compare th, .compare td { padding: 8px 6px; overflow-wrap: anywhere; } .compare td:first-child { width: 28%; } }

@@ -158,7 +158,7 @@ window.TAVION = {
     var anchor = el.querySelector(".verdict-box, .net-hero, .hero-num, .periods, .earliest");
     if (anchor && anchor.parentNode === el) {
       var after = anchor.nextElementSibling;
-      while (after && /net-hero|periods|hero-num/.test(after.className)) { anchor = after; after = after.nextElementSibling; }
+      while (after && /net-hero|periods|hero-num|earliest/.test(after.className)) { anchor = after; after = after.nextElementSibling; }
       el.insertBefore(card, anchor.nextSibling);
     } else el.appendChild(card);
   };
@@ -195,10 +195,11 @@ window.TAVION = {
     // "Copy link" in every share box
     document.querySelectorAll(".share").forEach(function (box) {
       if (box.querySelector(".tv-copy") || !navigator.clipboard) return;
-      var btn = document.createElement("button"); btn.type = "button"; btn.className = "btn tv-copy"; btn.textContent = "🔗 Copy link";
+      var pt = /^pt/i.test(document.documentElement.lang || ""), copyT = pt ? "🔗 Copiar link" : "🔗 Copy link";
+      var btn = document.createElement("button"); btn.type = "button"; btn.className = "btn tv-copy"; btn.textContent = copyT;
       btn.addEventListener("click", function () {
         var u = location.origin + location.pathname + "?utm_source=share&utm_medium=copy_link";
-        navigator.clipboard.writeText(u).then(function () { btn.textContent = "✓ Link copied"; setTimeout(function () { btn.textContent = "🔗 Copy link"; }, 2500); });
+        navigator.clipboard.writeText(u).then(function () { btn.textContent = pt ? "✓ Link copiado" : "✓ Link copied"; setTimeout(function () { btn.textContent = copyT; }, 2500); });
         track("copy_link", { label: path });
       });
       box.appendChild(btn);

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-adsense-account" content="ca-pub-1899156597455780">
+<script src="/assets/tavion.js"></script>
+<title>Calculadora de Cidadania Irlandesa 2026 – Quando Você Pode Solicitar</title>
+<meta name="description" content="Calculadora gratuita em português: informe seus stamps do IRP e viagens e descubra quantos dias contam e a primeira data para pedir a cidadania irlandesa.">
+<link rel="canonical" href="https://tavion.ie/citizenship/pt/">
+<link rel="alternate" hreflang="en-IE" href="https://tavion.ie/citizenship/">
+<link rel="alternate" hreflang="pt-BR" href="https://tavion.ie/citizenship/pt/">
+<link rel="alternate" hreflang="x-default" href="https://tavion.ie/citizenship/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_IE">
+<meta property="og:url" content="https://tavion.ie/citizenship/pt/">
+<meta property="og:title" content="Calculadora de Cidadania Irlandesa 2026 – Quando Você Pode Solicitar">
+<meta property="og:description" content="Calculadora gratuita em português: informe seus stamps do IRP e viagens e descubra quantos dias contam e a primeira data para pedir a cidadania irlandesa.">
+<meta property="og:image" content="https://tavion.ie/citizenship/pt/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#12609e">
+<link rel="icon" href="../../images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../../images/apple-touch-icon.png">
+<link rel="stylesheet" href="../css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de Cidadania Irlandesa", "url": "https://tavion.ie/citizenship/pt/", "inLanguage": "pt-BR", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "description": "Calculadora gratuita em português: informe seus stamps do IRP e viagens e descubra quantos dias contam e a primeira data para pedir a cidadania irlandesa."}</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar"><a class="logo" href="./"><b>🛂</b> Cidadania Irlandesa</a><span><a class="lang" href="../" hreflang="en-IE" lang="en" data-track="language_switch" data-label="en">🇮🇪 English</a><a class="small hide-s" style="margin-left:14px" href="../../" data-track="apps_click" data-label="citizenship_header_pt">Mais apps (em inglês)</a></span></div>
+  <nav class="tabs" aria-label="Seções"><div class="wrap"><a href="./" class="on">Calculadora</a><a href="whats-changing.html">O que pode mudar</a><a href="tracker.html">Acompanhar</a><a href="stamps.html">Stamps</a><a href="requirements.html">Requisitos</a><a href="faq.html">Dúvidas</a></div></nav>
+</header>
+<main class="wrap">
+
+<h1>Calculadora de Cidadania Irlandesa</h1>
+<p class="lead">Descubra quantos dias de residência contam e a primeira data em que você pode pedir a cidadania irlandesa por naturalização. Grátis, sem cadastro, e suas datas não saem do seu celular.</p>
+<ul class="facts"><li>1.826 dias em 9 anos</li><li>1 ano sem interrupção antes de solicitar</li><li>Máx. 70 dias fora nesse ano</li></ul>
+<p class="updated">Regras conferidas com as orientações oficiais do ISD (o serviço de imigração da Irlanda): novembro de 2026</p>
+<div class="callout warn"><strong>Projeto de lei: 8 anos em vez de 5. Ainda não é lei.</strong> As regras de hoje continuam valendo. O projeto também passaria a rota de cônjuge de 3 para 5 anos. <a href="whats-changing.html" data-track="whats_changing_click" data-label="banner_pt">Veja o que pode mudar</a></div>
+
+<form id="calc" class="card" novalidate>
+  <fieldset>
+    <legend>1. Qual é a sua rota?</legend>
+    <label class="radio"><input type="radio" name="route" value="standard" checked><span>Residência – 5 anos<small>A maioria das pessoas: 1.826 dias que contam nos últimos 9 anos</small></span></label>
+    <label class="radio"><input type="radio" name="route" value="spouse"><span>Casado(a) / em parceria civil com cidadão irlandês – 3 anos<small>1.096 dias nos últimos 5 anos, 3+ anos de casamento e morando juntos</small></span></label>
+    <p class="muted small">É refugiado, tem passaporte europeu ou britânico, ou vai solicitar para uma criança? Veja os <a href="requirements.html">requisitos de cada rota</a>.</p>
+  </fieldset>
+  <fieldset>
+    <legend>2. Quando você quer solicitar?</legend>
+    <label for="appDate">Data da solicitação</label>
+    <input type="date" id="appDate">
+  </fieldset>
+  <fieldset>
+    <legend>3. Suas permissões de imigração (stamps do IRP)</legend>
+    <p class="muted small">Adicione cada permissão, da mais antiga à mais nova, com as datas do cartão IRP (Irish Residence Permit) ou das cartas de permissão. Inclua também os stamps de estudante – mostramos quais contam.</p>
+    <div id="stamps"></div>
+    <button type="button" class="btn block" id="addStamp" style="margin-top:10px">+ Adicionar outra permissão</button>
+    <label class="check" style="margin-top:14px"><input type="checkbox" id="assume" checked><span>Minha permissão atual será renovada sem intervalos (usado para prever datas futuras)</span></label>
+  </fieldset>
+  <fieldset>
+    <legend>4. Tempo fora da Irlanda</legend>
+    <p class="muted small">Adicione férias e viagens ao Brasil ou a outros países, principalmente nos últimos 12 meses. Os dias de viagem contam como dias na Irlanda.</p>
+    <div id="trips"></div>
+    <button type="button" class="btn block" id="addTrip" style="margin-top:10px">+ Adicionar uma viagem</button>
+  </fieldset>
+  <div class="btn-row">
+    <button type="submit" class="btn primary">Calcular minha data</button>
+    <button type="button" class="btn" id="clearAll">Limpar tudo</button>
+  </div>
+  <p class="muted small">🔒 Suas datas ficam salvas só neste aparelho, para você voltar e atualizar. Nada é enviado para nós.</p>
+</form>
+
+<div id="result" aria-live="polite"></div>
+
+<h2>Como a calculadora funciona</h2>
+<div class="card"><ol class="steps">
+  <li><strong>Dias que contam (reckonable days).</strong> Contamos cada dia coberto por uma permissão que conta, nos 9 anos (ou 5, para cônjuges) até a data da solicitação. Permissões sobrepostas são contadas uma só vez, como na calculadora do ISD.</li>
+  <li><strong>Ano contínuo.</strong> Suas permissões precisam cobrir o ano inteiro antes da solicitação, sem intervalos.</li>
+  <li><strong>Ausências.</strong> Você pode ficar fora até 70 dias completos nesse último ano (até 100 se o ISD aceitar circunstâncias excepcionais).</li>
+  <li><strong>Primeira data.</strong> Verificamos dia a dia até achar a primeira data em que as três condições são cumpridas.</li>
+  <li><strong>Segunda data, só como proposta.</strong> Fazemos a mesma conta com os prazos do projeto de lei de 2026, que ainda não é lei. <a href="whats-changing.html">Veja o que pode mudar</a>.</li>
+</ol></div>
+
+<h2>Quais stamps contam?</h2>
+<div class="table-wrap"><table><thead><tr><th>Stamp</th><th>Para quem é</th><th>Cidadania</th></tr></thead><tbody><tr><td><a href="stamp-0.html">Stamp 0</a></td><td>Estadia temporária para quem tem renda própria</td><td><span class="yes-no no">❌ Não conta</span></td></tr><tr><td><a href="stamp-1.html">Stamp 1</a></td><td>Permissão para trabalhar ou ter um negócio</td><td><span class="yes-no yes">✅ Conta para a cidadania</span></td></tr><tr><td><a href="stamp-1a.html">Stamp 1A</a></td><td>Contadores em formação (trainee accountants)</td><td><span class="yes-no yes">✅ Conta para a cidadania</span></td></tr><tr><td><a href="stamp-1g.html">Stamp 1G</a></td><td>Recém-formados e cônjuges de quem tem Critical Skills permit</td><td><span class="yes-no yes">✅ Conta para a cidadania</span></td></tr><tr><td><a href="stamp-1h.html">Stamp 1H</a></td><td>Médicos hospitalares (NCHD) com permit multi-site</td><td><span class="yes-no yes">✅ Conta para a cidadania</span></td></tr><tr><td><a href="stamp-2.html">Stamp 2</a></td><td>Estudantes em tempo integral em curso da ILEP</td><td><span class="yes-no no">❌ Não conta</span></td></tr><tr><td><a href="stamp-2a.html">Stamp 2A</a></td><td>Estudo em tempo integral em curso fora da ILEP</td><td><span class="yes-no no">❌ Não conta</span></td></tr><tr><td><a href="stamp-3.html">Stamp 3</a></td><td>Voluntários, religiosos e família de quem tem work permit</td><td><span class="yes-no yes">✅ Conta para a cidadania</span></td></tr><tr><td><a href="stamp-4.html">Stamp 4</a></td><td>Longo prazo, cônjuges de irlandeses, refugiados e outros</td><td><span class="yes-no yes">✅ Conta para a cidadania</span></td></tr><tr><td><a href="stamp-4d.html">Stamp 4D</a></td><td>Familiares de cidadãos britânicos, de fora da UE</td><td><span class="yes-no yes">✅ Geralmente conta – confirme com o ISD</span></td></tr><tr><td><a href="stamp-4-eu-fam.html">Stamp 4 EU FAM</a></td><td>Familiares de cidadãos da UE/EEE/Suíça</td><td><span class="yes-no yes">✅ Geralmente conta – confirme com o ISD</span></td></tr><tr><td><a href="stamp-5.html">Stamp 5</a></td><td>Permissão sem limite de tempo</td><td><span class="yes-no yes">✅ Conta para a cidadania</span></td></tr><tr><td><a href="stamp-6.html">Stamp 6</a></td><td>Cidadãos irlandeses com dupla cidadania</td><td><span class="yes-no ">➖ Não se aplica</span></td></tr></tbody></table></div>
+<p class="muted small">Não conta o tempo como solicitante de proteção internacional ou sem permissão válida e registrada. <a href="stamps.html">Leia sobre cada stamp →</a></p>
+
+<div class="card partner"><div class="tl">👥 Grupo gratuito no Facebook (em inglês)</div><p class="small" style="margin:4px 0 10px">Ireland Work Permits, Stamps &amp; Citizenship: pessoas compartilham prazos reais e tiram dúvidas sobre permits, stamps e cidadania.</p><a class="btn" href="https://www.facebook.com/groups/1654910890013938" target="_blank" rel="noopener" data-track="community_click" data-label="fb_group_citizenship_pt">Entrar no grupo ↗</a><p class="muted small" style="margin:8px 0 0">Administrado pela Tavion. As publicações são dos membros e são informação geral, não aconselhamento jurídico.</p></div><div class="card partner"><div class="tl">💸 Vai mandar dinheiro para o Brasil?</div><p class="small" style="margin:4px 0 10px">A Wise usa a cotação comercial real, com uma taxa baixa mostrada antes – normalmente mais barato que uma transferência bancária.</p><a class="btn" href="https://wise.com/invite/ilpc/jeanm201" target="_blank" rel="sponsored nofollow noopener" data-track="affiliate_click" data-label="wise_citizenship_pt">Abrir conta grátis na Wise ↗</a><p class="muted small" style="margin:8px 0 0">Link de indicação – a Tavion pode receber uma recompensa se você se cadastrar. O preço que você paga não muda. <a href="../../editorial-policy.html#partners">Como escolhemos parceiros (em inglês)</a></p></div><div class="cta"><h2>Já solicitou?</h2><p>Acompanhe há quanto tempo seu pedido está com o ISD e o que vem depois.</p><a class="btn" href="tracker.html">Abrir o acompanhamento</a></div>
+
+<div class="ad" data-slot="calculator"></div>
+<h2>Compartilhe</h2><p class="muted">Conhece alguém calculando a data da cidadania? Envie esta página.</p><div class="share"><a class="btn wa" data-track="share" data-method="whatsapp" data-label="pt_index" target="_blank" rel="noopener" href="https://wa.me/?text=Calculadora%20gratuita%20de%20cidadania%20irlandesa%20em%20portugu%C3%AAs%20%F0%9F%87%AE%F0%9F%87%AA%20Informe%20seus%20stamps%20e%20veja%20a%20data%20em%20que%20voc%C3%AA%20pode%20solicitar%3A%20https%3A%2F%2Ftavion.ie%2Fcitizenship%2Fpt%2F"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a><a class="btn fb" data-track="share" data-method="facebook" data-label="pt_index" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftavion.ie%2Fcitizenship%2Fpt%2F"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>Facebook</a></div>
+</main>
+<footer>
+  <div class="wrap">
+    <nav aria-label="Páginas de cidadania"><a href="./">Calculadora</a><a href="whats-changing.html">O que pode mudar</a><a href="tracker.html">Acompanhar pedido</a><a href="stamps.html">Todos os stamps</a><a href="requirements.html">Requisitos e taxas</a><a href="faq.html">Dúvidas</a><a href="../updates.html" hreflang="en">Atualizações (em inglês)</a></nav>
+    <p>Stamps explicados: <a href="stamp-0.html">Stamp 0</a> · <a href="stamp-1.html">Stamp 1</a> · <a href="stamp-1a.html">Stamp 1A</a> · <a href="stamp-1g.html">Stamp 1G</a> · <a href="stamp-1h.html">Stamp 1H</a> · <a href="stamp-2.html">Stamp 2</a> · <a href="stamp-2a.html">Stamp 2A</a> · <a href="stamp-3.html">Stamp 3</a> · <a href="stamp-4.html">Stamp 4</a> · <a href="stamp-4d.html">Stamp 4D</a> · <a href="stamp-4-eu-fam.html">Stamp 4 EU FAM</a> · <a href="stamp-5.html">Stamp 5</a> · <a href="stamp-6.html">Stamp 6</a></p>
+    <p>Informações conferidas com as orientações do Immigration Service Delivery (ISD) em novembro de 2026. Esta é uma ferramenta gratuita e independente da <a href="../../">Tavion</a>, sem ligação com o ISD ou o Department of Justice. É informação geral, não aconselhamento jurídico – a sua reckonable residence oficial é avaliada pelo ISD quando você solicita. Fonte oficial: <a href="https://www.irishimmigration.ie/how-to-become-a-citizen/become-an-irish-citizen-by%20-naturalisation/" rel="noopener">irishimmigration.ie</a>.</p>
+    <p>Em inglês: <a href="../../about.html">Sobre</a> · <a href="../../contact.html">Contato</a> · <a href="../../editorial-policy.html">Política editorial</a> · <a href="../../privacy.html">Privacidade e cookies</a> · <a href="../../" data-track="apps_click" data-label="citizenship_footer_pt">Mais apps gratuitos da Tavion</a></p>
+  </div>
+</footer>
+<script src="../js/site.js"></script><script src="../js/calc.js"></script>
+</body>
+</html>

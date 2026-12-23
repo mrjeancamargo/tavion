@@ -2,6 +2,8 @@
 Builds the static pages of the Irish Citizenship app (tavion.ie/citizenship/).
 
 Run from the repo root:   python tools/build_citizenship.py
+Portuguese pages (citizenship/pt/) are built at the same time from tools/citizenship_pt.py.
+The Bill's stage on the "What's changing" pages comes from tools/data/bill_status.json.
 Edit the content below (stamps, FAQ, requirements) and re-run to regenerate every page,
 so headers, SEO tags, share buttons and ad slots stay consistent.
 """
@@ -24,6 +26,21 @@ UPDATES_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", 
 UPDATES = json.load(open(UPDATES_FILE, encoding="utf-8")) if os.path.exists(UPDATES_FILE) else []
 if UPDATES:
     TABS.append(("updates.html", "Updates"))
+TABS.insert(1, ("whats-changing.html", "What's changing"))
+
+import sys as _s0
+_s0.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import citizenship_pt as PT
+BILL = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "bill_status.json"), encoding="utf-8"))
+PT_TABS = [("./", "Calculadora"), ("whats-changing.html", "O que pode mudar"), ("tracker.html", "Acompanhar"), ("stamps.html", "Stamps"),
+           ("requirements.html", "Requisitos"), ("faq.html", "Dúvidas")]
+BILL_SOURCES = [("https://www.oireachtas.ie/en/bills/bill/2026/122/", "oireachtas.ie: Bill 122 of 2026, stages and documents"),
+                ("https://data.oireachtas.ie/ie/oireachtas/bill/2026/122/eng/initiated/b12226d.pdf", "Bill text as published (PDF)"),
+                ("https://data.oireachtas.ie/ie/oireachtas/bill/2026/122/eng/memo/b12226d-memo.pdf", "Explanatory memorandum (PDF)"),
+                ("https://www.oireachtas.ie/en/debates/debate/dail/2026-12-16/17/", "Dáil debate and vote, 16 December 2026"),
+                ("https://revisedacts.lawreform.ie/eli/1956/act/26/revised/en/html", "Current law: Irish Nationality and Citizenship Act 1956, revised")]
+BANNER = ('<div class="callout warn"><strong>Proposed: 8 years instead of 5. Not law yet.</strong> Today\'s rules still apply. The Bill would also raise the spouse route from 3 to 5 years. '
+          '<a href="whats-changing.html" data-track="whats_changing_click" data-label="banner">See what\'s changing</a></div>')
 
 WA_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>'
 FB_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>'
@@ -180,7 +197,7 @@ FAQ = [
     ("How long does the application take?",
      "<p>ISD says most applications are processed within <strong>12 months</strong>. Some take longer. Use our <a href=\"tracker.html\">application tracker</a> to see where you are.</p>"),
     ("Is there a citizenship test or English test?",
-     "<p>No. Ireland does not currently have a citizenship knowledge test or an English language test for naturalisation. You must be of good character, intend to keep living in Ireland, and attend a citizenship ceremony.</p>"),
+     "<p>Not today. A Bill proposes both – see <a href=\"whats-changing.html\">what's changing</a>. Ireland does not currently have a citizenship knowledge test or an English language test for naturalisation. You must be of good character, intend to keep living in Ireland, and attend a citizenship ceremony.</p>"),
     ("Do I have to attend a citizenship ceremony?",
      "<p>Yes. It's mandatory for successful applicants aged 18 and over. You make a declaration of fidelity to the nation and loyalty to the State, and your certificate of naturalisation arrives by post in the weeks after. Children don't attend.</p>"),
     ("When can I get an Irish passport?",
@@ -221,7 +238,7 @@ def _cty(slug):
 def _eur(n): return "€" + f"{n:,.0f}"
 
 def NEXT_STEP(fn):
-    if fn == "index.html": return None
+    if fn in ("index.html", "whats-changing.html"): return None
     if fn.startswith("stamp"):
         return [("When can you apply for citizenship?", "Add your stamps – see your earliest date", "./", "citizenship_calc"),
                 ("On a work permit? Check your salary", "New minimums for renewals from March 2026", "../work-permit/", "citizenship_to_permit")]
@@ -235,7 +252,10 @@ _SQ = quick_check("stamp2", "Were you ever on Stamp 2 (student)?", [
 CHECKS = {"stamps.html": _SQ, "stamp-2.html": _SQ, "stamp-1g.html": _SQ, "requirements.html": _SQ}
 
 def page(filename, title, desc, body, active=None, jsonld=(), crumbs=None, slot="content", scripts=(), share_text=None, h1=None):
+    if filename != "whats-changing.html" and filename != "index.html" and "bill-2026" not in filename:
+        body = BANNER + body if not body.startswith('<p class="lead">') else body.replace("</p>", "</p>" + BANNER, 1)
     body = engage(body, filename, NEXT_STEP, CHECKS, folder="citizenship")
+    paired = not filename.startswith("update")
     url = BASE if filename == "index.html" else BASE + filename
     on = ' class="on"'
     tabs = "".join(f'<a href="{href}"{on if label == active else ""}>{label}</a>' for href, label in TABS)
@@ -260,7 +280,7 @@ def page(filename, title, desc, body, active=None, jsonld=(), crumbs=None, slot=
 <title>{title}</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{url}">
-<meta property="og:type" content="website">
+{hreflang(filename) if paired else ""}<meta property="og:type" content="website">
 <meta property="og:url" content="{url}">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
@@ -275,7 +295,7 @@ def page(filename, title, desc, body, active=None, jsonld=(), crumbs=None, slot=
 {ld}</head>
 <body>
 <header class="top">
-  <div class="wrap bar"><a class="logo" href="./"><b>🛂</b> Citizenship Calculator</a><a class="small" href="../" data-track="apps_click" data-label="citizenship_header">More Tavion apps</a></div>
+  <div class="wrap bar"><a class="logo" href="./"><b>🛂</b> Citizenship Calculator</a><span><a class="lang" href="pt/{(filename if filename != "index.html" else "") if paired else ""}" hreflang="pt-BR" lang="pt-BR" data-track="language_switch" data-label="pt">🇧🇷 Português</a><a class="small hide-s" style="margin-left:14px" href="../" data-track="apps_click" data-label="citizenship_header">More Tavion apps</a></span></div>
   <nav class="tabs" aria-label="Sections"><div class="wrap">{tabs}</div></nav>
 </header>
 <main class="wrap">
@@ -287,7 +307,7 @@ def page(filename, title, desc, body, active=None, jsonld=(), crumbs=None, slot=
 </main>
 <footer>
   <div class="wrap">
-    <nav aria-label="Citizenship pages"><a href="./">Calculator</a><a href="tracker.html">Application tracker</a><a href="stamps.html">All stamps</a><a href="requirements.html">Requirements &amp; fees</a><a href="faq.html">FAQ</a></nav>
+    <nav aria-label="Citizenship pages"><a href="./">Calculator</a><a href="whats-changing.html">What's changing</a><a href="tracker.html">Application tracker</a><a href="stamps.html">All stamps</a><a href="requirements.html">Requirements &amp; fees</a><a href="faq.html">FAQ</a></nav>
     <p>Stamps explained: {footer_stamps}</p>
     <p>Information checked against Immigration Service Delivery (ISD) guidance in {CHECKED}. This is an independent, free tool from <a href="../">Tavion</a> and is not affiliated with ISD or the Department of Justice. It is general information, not legal advice – your official reckonable residence is assessed by ISD when you apply. Official source: <a href="{ISD}" rel="noopener">irishimmigration.ie</a>.</p>
     <p><a href="https://www.facebook.com/groups/1654910890013938" target="_blank" rel="noopener" data-track="community_click" data-label="fb_group_footer">👥 Facebook community</a> · <a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../editorial-policy.html">Editorial policy</a> · <a href="../privacy.html">Privacy &amp; cookies</a> · <a href="../" data-track="apps_click" data-label="citizenship_footer">More free apps from Tavion</a></p>
@@ -297,6 +317,11 @@ def page(filename, title, desc, body, active=None, jsonld=(), crumbs=None, slot=
 </body>
 </html>
 """
+
+def hreflang(fn):
+    f = "" if fn == "index.html" else fn
+    return (f'<link rel="alternate" hreflang="en-IE" href="{BASE}{f}">\n<link rel="alternate" hreflang="pt-BR" href="{BASE}pt/{f}">\n'
+            f'<link rel="alternate" hreflang="x-default" href="{BASE}{f}">\n')
 
 def write(name, html):
     with open(os.path.join(ROOT, name), "w", encoding="utf-8", newline="\n") as f:
@@ -315,7 +340,7 @@ def build_index():
     body = f"""<p class="lead">Work out your reckonable residence and the earliest date you can apply for Irish citizenship by naturalisation. Free, no sign-up, and your dates never leave your phone.</p>
 <ul class="facts"><li>1,826 days in 9 years</li><li>1 unbroken year before applying</li><li>Max 70 days abroad that year</li></ul>
 <p class="updated">Rules checked against official ISD guidance: {CHECKED}</p>
-<div class="callout warn"><strong>Proposed change: 8 years instead of 5.</strong> On 9 December 2026 the Government approved the Irish Nationality and Citizenship Bill 2026. It would raise the residence requirement from 5 to 8 years (3 to 5 for spouses and civil partners of Irish citizens). It is <strong>not law yet</strong>, so this calculator uses the rules that apply today. <a href="update-citizenship-bill-2026-eight-year-residence.html">What the Bill would change</a></div>
+{BANNER}
 
 <form id="calc" class="card" novalidate>
   <fieldset>
@@ -362,6 +387,7 @@ def build_index():
     <li><strong>Continuous year.</strong> Your permissions must cover the full year immediately before you apply with no gaps.</li>
     <li><strong>Absences.</strong> You can be abroad for up to 70 full days in that final year (up to 100 if ISD accepts exceptional circumstances).</li>
     <li><strong>Earliest date.</strong> We check every day ahead to find the first date all three conditions are met.</li>
+    <li><strong>A second date, as a proposal only.</strong> We repeat the count with the residence periods in the 2026 Bill, which is not law. <a href="whats-changing.html">See what's changing</a>.</li>
   </ol>
 </div>
 
@@ -382,8 +408,7 @@ def build_index():
                              share_text="Free Irish citizenship calculator 🇮🇪 Enter your IRP stamps and it tells you the exact date you can apply for naturalisation:"))
 
 # ---------------------------------------------------------------- tracker
-def build_tracker():
-    body = """<p class="lead">Already applied for citizenship? Enter your dates to see how long you've been waiting, where you are in the process and what comes next.</p>
+TRACKER_BODY = """<p class="lead">Already applied for citizenship? Enter your dates to see how long you've been waiting, where you are in the process and what comes next.</p>
 <p class="updated">ISD says most applications are processed within 12 months. Some take longer.</p>
 <form id="trk" class="card" novalidate>
   <label for="t_applied">Date you submitted your application *</label><input type="date" id="t_applied" data-k="applied">
@@ -451,6 +476,8 @@ def build_tracker():
 })();
 </script>
 """
+def build_tracker():
+    body = TRACKER_BODY
     write("tracker.html", page("tracker.html", "Irish Citizenship Application Tracker – Processing Time & Next Steps",
                                "Applied for Irish citizenship? Track how long your naturalisation application has been with ISD, compare it with the 12-month guide and see what happens next.",
                                body, active="Tracker", crumbs=[("Citizenship", "./"), ("Application tracker", None)], h1="Citizenship application tracker",
@@ -667,7 +694,212 @@ def build_updates():
     import sitemap_dates; sitemap_dates.run(quiet=True)
     return files
 
+# ---------------------------------------------------------------- what's changing (current law and the 2026 Bill)
+def sources_html(): return "<ul>" + "".join(f'<li><a href="{u}" rel="noopener" target="_blank">{t}</a></li>' for u, t in BILL_SOURCES) + "</ul>"
+
+def build_changes():
+    rows = [("Standard route", "5 years: 1 continuous year + 4 years in the 8 before it", "8 years: 2 continuous years + 6 years in the 10 before them"),
+            ("Spouse or civil partner of an Irish citizen", "3 years married and 3 years' residence: 1 continuous year + 2 years in the 4 before it, on the island of Ireland",
+             "5 years married and 5 years' residence: 2 continuous years + 3 years in the 5 before them, on the island of Ireland"),
+            ("Days abroad", "70 days in the continuous year, +30 in exceptional circumstances", "The Bill leaves these numbers alone but applies them to the 2-year period"),
+            ("Language", "No requirement", "Adequate proficiency in Irish or English. Regulations can set different rules for sign language users"),
+            ("Civic knowledge", "No requirement", "Know the State, its institutions, its democratic values and the rights and duties of citizens"),
+            ("Self-sufficiency (standard route)", "Not a listed condition in the Act", "Enough resources not to be an unreasonable burden on the social assistance system"),
+            ("Debts and fines (standard route)", "Not a listed condition in the Act", "No debt to a Government Minister and no court fines outstanding"),
+            ("Immigration history", "Not a listed condition in the Act", "Must be satisfactory")]
+    table = "".join(f"<tr><td><strong>{a}</strong></td><td>{b}</td><td>{c}</td></tr>" for a, b, c in rows)
+    body = f"""<p class="lead">The Government wants to raise the residence needed for Irish citizenship from 5 years to 8. This is a Bill: <strong>it is not law yet, and today's rules still apply.</strong></p>
+<p class="updated">Stage last checked: {_date_long(BILL["last_checked"])}</p>
+<div class="card"><h2 style="margin-top:0">Where the Bill is</h2><p>{BILL["stage_en"]}</p><p style="margin-bottom:0"><strong>Still to come:</strong> {BILL["next_en"]}</p></div>
+
+<h2>Current and proposed rules</h2>
+<div class="table-wrap compare"><table><thead><tr><th></th><th>Today (law)</th><th>Proposed (not law)</th></tr></thead><tbody>{table}</tbody></table></div>
+<div class="cta"><h2>See your two dates</h2><p>The calculator shows your earliest date under today's rules and, separately, the date if the Bill passes as published.</p><a class="btn" href="./">Open the calculator</a></div>
+
+<h2>When the new rules would start</h2>
+<p>As published (section 11), the longer residence periods would apply <strong>as soon as the Bill becomes law</strong>. The language, civic knowledge, self-sufficiency and debt conditions would start later, on dates set by the Minister. No dates have been published.</p>
+
+<h2>I've already applied. What happens?</h2>
+<p>Minister Jim O'Callaghan told the Dáil on 16 December 2026 that anyone who has applied by the time the law commences will be considered under the old system, with the five-year rule. <strong>That was a statement: the published Bill does not contain that protection.</strong></p>
+
+<h2>Social welfare and housing supports</h2>
+<p>On the standard route, the Minister could consider whether you get, or got in the 2 years before applying, certain social welfare payments or housing supports, and whether you meet a minimum income. For support that has already ended, the Minister would look at whether it lasted 6 months or less. <strong>The list of payments and the income level have not been published.</strong> The Minister could waive this condition in particular cases.</p>
+
+<h2>Permissions that wouldn't count</h2>
+<p>The Bill says temporary protection doesn't count, nor do certain periods linked to refused or fraudulent EU Treaty Rights claims, or other temporary permissions the Minister may list. Stamp 2 already doesn't count today.</p>
+
+<h2>What isn't known yet</h2>
+{lis(["Whether there will be a transition for people already living here who haven't applied. The Ministers said they will reflect on it", "How refugees would be treated: the Bill has no separate residence period for them",
+      "What the language and civic knowledge checks will look like, and who will be exempt", "Which social welfare payments and housing supports would be considered", "How ISD would apply the 70-day limit across two years in practice",
+      "When, or whether, the Bill will pass, and with what changes"])}
+
+<h2>What to do now</h2>
+{lis(['Use today’s rules to check whether you meet the <a href="requirements.html">requirements</a>.', "Keep your permission renewed with no gaps. It matters under both sets of rules.", "Keep proof of residence for every year and a note of your trips.",
+      "For a decision about your own case, ask ISD or an immigration solicitor."])}
+
+<h2>Official sources</h2>{sources_html()}
+<p class="muted small">Tavion is independent and not affiliated with the Department of Justice or ISD. This is general information, not legal advice. For the debate in detail, read <a href="update-citizenship-bill-2026-eight-year-residence.html">our update on the Bill</a>.</p>"""
+    write("whats-changing.html", page("whats-changing.html", "Irish Citizenship Rules: What's Changing (5 to 8 Years)",
+        "Current and proposed Irish citizenship rules side by side: 8 years instead of 5, 2 continuous years, language and self-sufficiency. A Bill, not law yet.",
+        body, active="What's changing", crumbs=[("Citizenship", "./"), ("What's changing", None)], h1="Irish citizenship: what's changing",
+        share_text="Irish citizenship going from 5 to 8 years: what the law says today and what is only proposed:"))
+
+# ---------------------------------------------------------------- Brazilian Portuguese pages (citizenship/pt/)
+def pt_date(iso):
+    y, m, d = iso.split("-")
+    return f"{int(d)} de {['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'][int(m) - 1]} de {y}"
+
+def pt_badge(s):
+    text, cls = PT.RECK[s["reck"]]
+    return f'<span class="yes-no {cls}">{"✅" if s["reck"] in ("yes", "check") else ("❌" if s["reck"] == "no" else "➖")} {text}</span>'
+
+PT_COMMUNITY = (f'<div class="card partner"><div class="tl">👥 Grupo gratuito no Facebook (em inglês)</div><p class="small" style="margin:4px 0 10px">Ireland Work Permits, Stamps &amp; Citizenship: '
+                'pessoas compartilham prazos reais e tiram dúvidas sobre permits, stamps e cidadania.</p><a class="btn" href="https://www.facebook.com/groups/1654910890013938" target="_blank" rel="noopener" '
+                'data-track="community_click" data-label="fb_group_citizenship_pt">Entrar no grupo ↗</a><p class="muted small" style="margin:8px 0 0">Administrado pela Tavion. As publicações são dos membros e são informação geral, não aconselhamento jurídico.</p></div>')
+
+def pt_page(fn, title, desc, body, active=None, jsonld=(), crumb=None, slot="content", scripts=(), share_text=None, h1=None):
+    from sitekit import next_card, insert_next, WISE
+    if fn not in ("index.html", "whats-changing.html"):
+        body = body.replace("</p>", "</p>" + PT.BANNER, 1)
+        nx = [("Quando você pode pedir a cidadania?", "Adicione seus stamps e veja a data", "./", "citizenship_calc_pt")]
+        nx.append(("Quais stamps contam?", "Cada stamp explicado", "stamps.html", "citizenship_stamps_pt") if not fn.startswith("stamp") else ("Requisitos e documentos", "Regras, taxas e provas", "requirements.html", "citizenship_requirements_pt"))
+        body = insert_next(body, next_card(nx, "Próximo passo"))
+    wise = ('<div class="card partner"><div class="tl">💸 Vai mandar dinheiro para o Brasil?</div><p class="small" style="margin:4px 0 10px">A Wise usa a cotação comercial real, com uma taxa baixa mostrada antes – '
+            f'normalmente mais barato que uma transferência bancária.</p><a class="btn" href="{WISE}" target="_blank" rel="sponsored nofollow noopener" data-track="affiliate_click" data-label="wise_citizenship_pt">Abrir conta grátis na Wise ↗</a>'
+            '<p class="muted small" style="margin:8px 0 0">Link de indicação – a Tavion pode receber uma recompensa se você se cadastrar. O preço que você paga não muda. <a href="../../editorial-policy.html#partners">Como escolhemos parceiros (em inglês)</a></p></div>')
+    k = body.find('<div class="cta"'); body = body[:k] + PT_COMMUNITY + wise + body[k:] if k >= 0 else body + PT_COMMUNITY + wise
+    f = "" if fn == "index.html" else fn
+    url = BASE + "pt/" + f
+    on = ' class="on"'
+    tabs = "".join(f'<a href="{h}"{on if t == active else ""}>{t}</a>' for h, t in PT_TABS)
+    crumb_html = ""
+    if crumb:
+        trail = [("Cidadania", "./")] + crumb
+        crumb_html = '<nav class="crumbs" aria-label="Navegação">' + " › ".join(f'<a href="{h}">{t}</a>' if h else t for t, h in trail) + "</nav>"
+        jsonld = list(jsonld) + [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "name": t, "item": (BASE + "pt/" + (h if h != "./" else "")) if h else url} for i, (t, h) in enumerate(trail)]}]
+    ld = "".join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False)}</script>\n' for j in jsonld)
+    extra = "".join(f'<script src="{x}"></script>' for x in scripts)
+    text = share_text or PT.INDEX["share"]
+    share = (f'<h2>Compartilhe</h2><p class="muted">Conhece alguém calculando a data da cidadania? Envie esta página.</p><div class="share">'
+             f'<a class="btn wa" data-track="share" data-method="whatsapp" data-label="pt_{fn[:-5]}" target="_blank" rel="noopener" href="https://wa.me/?text={quote(text + " " + url, safe="")}">{WA_SVG}WhatsApp</a>'
+             f'<a class="btn fb" data-track="share" data-method="facebook" data-label="pt_{fn[:-5]}" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u={quote(url, safe="")}">{FB_SVG}Facebook</a></div>')
+    stamps = " · ".join(f'<a href="{x["slug"]}.html">{x["name"]}</a>' for x in STAMPS)
+    return f"""<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-adsense-account" content="ca-pub-1899156597455780">
+<script src="/assets/tavion.js"></script>
+<title>{title}</title>
+<meta name="description" content="{desc}">
+<link rel="canonical" href="{url}">
+{hreflang(fn)}<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_IE">
+<meta property="og:url" content="{url}">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:image" content="{BASE}pt/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#12609e">
+<link rel="icon" href="../../images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../../images/apple-touch-icon.png">
+<link rel="stylesheet" href="../css/style.css">
+{ld}</head>
+<body>
+<header class="top">
+  <div class="wrap bar"><a class="logo" href="./"><b>🛂</b> Cidadania Irlandesa</a><span><a class="lang" href="../{f}" hreflang="en-IE" lang="en" data-track="language_switch" data-label="en">🇮🇪 English</a><a class="small hide-s" style="margin-left:14px" href="../../" data-track="apps_click" data-label="citizenship_header_pt">Mais apps (em inglês)</a></span></div>
+  <nav class="tabs" aria-label="Seções"><div class="wrap">{tabs}</div></nav>
+</header>
+<main class="wrap">
+{crumb_html}
+<h1>{h1}</h1>
+{body}
+<div class="ad" data-slot="{slot}"></div>
+{share}
+</main>
+<footer>
+  <div class="wrap">
+    <nav aria-label="Páginas de cidadania"><a href="./">Calculadora</a><a href="whats-changing.html">O que pode mudar</a><a href="tracker.html">Acompanhar pedido</a><a href="stamps.html">Todos os stamps</a><a href="requirements.html">Requisitos e taxas</a><a href="faq.html">Dúvidas</a><a href="../updates.html" hreflang="en">Atualizações (em inglês)</a></nav>
+    <p>Stamps explicados: {stamps}</p>
+    <p>Informações conferidas com as orientações do Immigration Service Delivery (ISD) em {PT.CHECKED}. Esta é uma ferramenta gratuita e independente da <a href="../../">Tavion</a>, sem ligação com o ISD ou o Department of Justice. É informação geral, não aconselhamento jurídico – a sua reckonable residence oficial é avaliada pelo ISD quando você solicita. Fonte oficial: <a href="{ISD}" rel="noopener">irishimmigration.ie</a>.</p>
+    <p>Em inglês: <a href="../../about.html">Sobre</a> · <a href="../../contact.html">Contato</a> · <a href="../../editorial-policy.html">Política editorial</a> · <a href="../../privacy.html">Privacidade e cookies</a> · <a href="../../" data-track="apps_click" data-label="citizenship_footer_pt">Mais apps gratuitos da Tavion</a></p>
+  </div>
+</footer>
+<script src="../js/site.js"></script>{extra}
+</body>
+</html>
+"""
+
+def build_pt():
+    import re
+    from sitekit import og_image
+    os.makedirs(os.path.join(ROOT, "pt"), exist_ok=True)
+    og = os.path.join(ROOT, "pt", "og.png")
+    if not os.path.exists(og):
+        og_image(og, "GRÁTIS · EM PORTUGUÊS", "Cidadania irlandesa", "Quando você pode?", "Informe seus stamps e viagens e veja a data.", "Regras de hoje e o que é só proposta.", "tavion.ie/citizenship/pt", (90, 169, 240), (18, 96, 158), (10, 40, 75))
+    W = lambda fn, **k: write("pt/" + fn, pt_page(fn, **k))
+    fill = lambda t, **k: re.sub(r"\{([A-Z_]+)\}", lambda m: k[m.group(1)], t)
+    T = PT.STAMPS
+    rows = "".join(f'<tr><td><a href="{s["slug"]}.html">{s["name"]}</a></td><td>{T[s["slug"]]["short"]}</td><td>{pt_badge(s)}</td></tr>' for s in STAMPS)
+    I = PT.INDEX
+    W("index.html", title=I["title"], desc=I["desc"], h1=I["h1"], share_text=I["share"], active="Calculadora", slot="calculator", scripts=["../js/calc.js"],
+      body=fill(I["body"], CHECKED=PT.CHECKED, BANNER=PT.BANNER, ROWS=rows),
+      jsonld=[{"@context": "https://schema.org", "@type": "WebApplication", "name": I["h1"], "url": BASE + "pt/", "inLanguage": "pt-BR", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any",
+               "isAccessibleForFree": True, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "description": I["desc"]}])
+    t = TRACKER_BODY
+    for a, b in PT.TRACKER["text"]:
+        assert a in t, "tracker text not found for Portuguese page: " + a[:60]
+        t = t.replace(a, b)
+    W("tracker.html", title=PT.TRACKER["title"], desc=PT.TRACKER["desc"], h1=PT.TRACKER["h1"], share_text=PT.TRACKER["share"], active="Acompanhar", crumb=[("Acompanhar pedido", None)], body=t)
+    cards = "".join(f'<a class="stamp-card" href="{s["slug"]}.html"><strong>{s["name"]}</strong><p>{T[s["slug"]]["short"]}</p><p>{pt_badge(s)}</p></a>' for s in STAMPS)
+    P = PT.STAMPS_PAGE
+    W("stamps.html", title=P["title"], desc=P["desc"], h1=P["h1"], active="Stamps", crumb=[("Stamps de imigração", None)], body=fill(P["body"], CHECKED=PT.CHECKED, CARDS=cards))
+    for s in STAMPS:
+        x, n = T[s["slug"]], s["name"]
+        rel = "".join(f'<a class="stamp-card" href="{q}.html"><strong>{BY_SLUG[q]["name"]}</strong><p>{T[q]["short"]}</p></a>' for q in s["related"])
+        body = f"""<p class="lead">{x["short"]}.</p>
+<p>{pt_badge(s)}</p>
+<p class="updated">Conferido com as orientações do ISD: {PT.CHECKED}</p>
+<h2>O que é o {n}?</h2><p>{x["what"]}</p>
+<h2>Quem recebe o {n}?</h2>{lis(x["who"])}
+<h2>Condições principais</h2>{lis(x["conditions"])}
+<p><strong>Posso trabalhar com o {n}?</strong> {x["work"]}</p>
+<h2>O {n} conta para a cidadania irlandesa?</h2><div class="callout{"" if s["reck"] in ("yes", "na") else " warn"}"><p style="margin:0">{x["counts"]}</p></div>
+<h2>Dicas para quem planeja pedir a cidadania</h2>{lis(x["tips"])}
+<div class="cta"><h2>Quando você pode solicitar?</h2><p>Adicione as datas do {n} e de outras permissões para ver os dias que contam e a primeira data para solicitar.</p><a class="btn" href="./">Usar a calculadora grátis</a></div>
+<h2>Stamps relacionados</h2><div class="stamp-grid">{rel}</div>
+<p class="muted small">Condições oficiais: <a href="{ISD_STAMPS}" rel="noopener">ISD – immigration permission stamps (em inglês)</a>.</p>"""
+        ld = {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "pt-BR", "mainEntity": [
+            {"@type": "Question", "name": f"O {n} conta para a cidadania irlandesa?", "acceptedAnswer": {"@type": "Answer", "text": x["counts"]}},
+            {"@type": "Question", "name": f"Posso trabalhar com o {n}?", "acceptedAnswer": {"@type": "Answer", "text": x["work"]}}]}
+        W(s["slug"] + ".html", title=f"{n} na Irlanda: O Que É, Quem Recebe e Se Conta para a Cidadania", desc=f"{n} na Irlanda em português: {x['short'][0].lower() + x['short'][1:]}. Quem recebe, o que pode fazer e se conta para a cidadania irlandesa.",
+          h1=f"{n} na Irlanda explicado", share_text=f"{n} explicado em português – e se conta para a cidadania irlandesa:", active="Stamps", crumb=[("Stamps", "stamps.html"), (n, None)], jsonld=[ld], body=body)
+    R = PT.REQ
+    W("requirements.html", title=R["title"], desc=R["desc"], h1=R["h1"], share_text=R["share"], active="Requisitos", crumb=[("Requisitos", None)], body=fill(R["body"], CHECKED=PT.CHECKED, ISD=ISD, ISD_PROOFS=ISD_PROOFS))
+    F = PT.FAQ_PAGE
+    W("faq.html", title=F["title"], desc=F["desc"], h1=F["h1"], share_text=F["share"], active="Dúvidas", crumb=[("Dúvidas", None)],
+      jsonld=[{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "pt-BR", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a).strip()}} for q, a in PT.FAQ]}],
+      body=f'<p class="lead">Respostas para as dúvidas mais comuns sobre a cidadania irlandesa por naturalização.</p>\n<p class="updated">Conferido com as orientações do ISD: {PT.CHECKED}</p>\n'
+           + "".join(f'<details class="faq"><summary>{q}</summary><div>{a}</div></details>' for q, a in PT.FAQ)
+           + '\n<div class="cta"><h2>Calcule sua data</h2><p>Informe seus stamps e viagens para ver quando você pode solicitar.</p><a class="btn" href="./">Abrir a calculadora</a></div>')
+    C = PT.CHANGES
+    W("whats-changing.html", title=C["title"], desc=C["desc"], h1=C["h1"], share_text=C["share"], active="O que pode mudar", crumb=[("O que pode mudar", None)],
+      body=fill(C["body"], LAST=pt_date(BILL["last_checked"]), STAGE=BILL["stage_pt"], NEXT=BILL["next_pt"], SOURCES=sources_html()))
+
+def add_to_sitemap():
+    """What's changing and the Portuguese pages. The older English pages are kept by hand; updates are added in build_updates()."""
+    import datetime as _d
+    sm = os.path.join(ROOT, "..", "sitemap.xml"); xml = open(sm, encoding="utf-8").read()
+    want = [("whats-changing.html", "0.8"), ("pt/", "0.8")] + [("pt/" + f, "0.7") for f in sorted(os.listdir(os.path.join(ROOT, "pt"))) if f.endswith(".html") and f != "index.html"]
+    add = "".join(f"\n  <url><loc>{BASE}{f}</loc><lastmod>{_d.date.today().isoformat()}</lastmod><priority>{p}</priority></url>" for f, p in want if f"<loc>{BASE}{f}</loc>" not in xml)
+    if add: open(sm, "w", encoding="utf-8", newline="\n").write(xml.replace("\n</urlset>", add + "\n</urlset>"))
+
 if __name__ == "__main__":
     os.makedirs(ROOT, exist_ok=True)
-    build_index(); build_tracker(); build_stamps(); build_requirements(); build_faq(); build_updates()
+    build_index(); build_tracker(); build_stamps(); build_requirements(); build_faq(); build_changes(); build_pt(); add_to_sitemap(); build_updates()
     print("Built", len(os.listdir(ROOT)), "entries in", os.path.normpath(ROOT))

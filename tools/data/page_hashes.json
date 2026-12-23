@@ -6952,92 +6952,172 @@
 "h": "a1f17728feaeb3dd5359717e0dd58d06cb700518"
 },
 "https://tavion.ie/citizenship/": {
-"d": "2026-12-12",
-"h": "4d00f4dd0f3530cf8306b98e1c18df8d795d1cbd"
+"d": "2026-12-23",
+"h": "e55bd937ea48757fc950c880681fc7ef9b1c30f2"
 },
 "https://tavion.ie/citizenship/faq.html": {
-"d": "2026-12-12",
-"h": "d713a1e37d5778d91832c27242e971aba5dae894"
+"d": "2026-12-23",
+"h": "bc55a08d8518cc625793e262cf913deb3e64e4b4"
+},
+"https://tavion.ie/citizenship/pt/": {
+"d": "2026-12-23",
+"h": "01a83449c8fd85b651492e1af7fc059d66ce00bb"
+},
+"https://tavion.ie/citizenship/pt/faq.html": {
+"d": "2026-12-23",
+"h": "9dff325515e3a518d795ea1705f486220aa1186a"
+},
+"https://tavion.ie/citizenship/pt/requirements.html": {
+"d": "2026-12-23",
+"h": "5ac2a100a8ae6224e68f94f4f4ca3f104547ca36"
+},
+"https://tavion.ie/citizenship/pt/stamp-0.html": {
+"d": "2026-12-23",
+"h": "d1a0715b6678d393560d4241dbe46b6beb39fc29"
+},
+"https://tavion.ie/citizenship/pt/stamp-1.html": {
+"d": "2026-12-23",
+"h": "3d034ba5af0d674b88c436ce97e6fb4dc2f5bf96"
+},
+"https://tavion.ie/citizenship/pt/stamp-1a.html": {
+"d": "2026-12-23",
+"h": "de9ef2160acb20dbf13b0ab878888d73a72d9c08"
+},
+"https://tavion.ie/citizenship/pt/stamp-1g.html": {
+"d": "2026-12-23",
+"h": "5de85fab43074b8aca4170ca583c8f437c7da409"
+},
+"https://tavion.ie/citizenship/pt/stamp-1h.html": {
+"d": "2026-12-23",
+"h": "f8e0898e2444ec042324f01307e2f60969ea550c"
+},
+"https://tavion.ie/citizenship/pt/stamp-2.html": {
+"d": "2026-12-23",
+"h": "f97896c71e2344c7cf7445062409c2e3bbd46cf2"
+},
+"https://tavion.ie/citizenship/pt/stamp-2a.html": {
+"d": "2026-12-23",
+"h": "841e9fba02dc932736d3437a077b57b8f0b5b661"
+},
+"https://tavion.ie/citizenship/pt/stamp-3.html": {
+"d": "2026-12-23",
+"h": "6b84732d60b23378476f82dd1f392512291bd8b2"
+},
+"https://tavion.ie/citizenship/pt/stamp-4-eu-fam.html": {
+"d": "2026-12-23",
+"h": "4ed66c558b5d2586f4b941c82c496c643971da52"
+},
+"https://tavion.ie/citizenship/pt/stamp-4.html": {
+"d": "2026-12-23",
+"h": "96ebe316d5cf4fdeaf69ff3c2130a3e3ad0a173e"
+},
+"https://tavion.ie/citizenship/pt/stamp-4d.html": {
+"d": "2026-12-23",
+"h": "707927245530d31ac2f5575fa0e3a084a84e4c4e"
+},
+"https://tavion.ie/citizenship/pt/stamp-5.html": {
+"d": "2026-12-23",
+"h": "2d1590cf091f8bdf3b5fa864e12994206bb880fc"
+},
+"https://tavion.ie/citizenship/pt/stamp-6.html": {
+"d": "2026-12-23",
+"h": "c43d8ca120719513d9e64758234ecc5d306d9e86"
+},
+"https://tavion.ie/citizenship/pt/stamps.html": {
+"d": "2026-12-23",
+"h": "15fe5346620f1a6de4fdcf36957a2e57df0ac526"
+},
+"https://tavion.ie/citizenship/pt/tracker.html": {
+"d": "2026-12-23",
+"h": "f19c2d9e9c62e0d05abb25f50b8dbbd3b624386e"
+},
+"https://tavion.ie/citizenship/pt/whats-changing.html": {
+"d": "2026-12-23",
+"h": "adf4bd64f7e1ec2872354b354886fdc504a5a511"
 },
 "https://tavion.ie/citizenship/requirements.html": {
-"d": "2026-12-12",
-"h": "3ac8c5696c520121a5d6703ff13b60c710f67bca"
+"d": "2026-12-23",
+"h": "2050f4f6883dbf05ab4b6e57989175ce206b7a20"
 },
 "https://tavion.ie/citizenship/stamp-0.html": {
-"d": "2026-12-12",
-"h": "962fb6ab656a0751967e33df5b4d765bbbdf404c"
+"d": "2026-12-23",
+"h": "3dc68abbca883f923d9182a07c766d69a4719ba9"
 },
 "https://tavion.ie/citizenship/stamp-1.html": {
-"d": "2026-12-12",
-"h": "7a0c6f3b86fb5f0b17f350767f75c6ad18da2fd4"
+"d": "2026-12-23",
+"h": "fcb090615aaf24d499b78286452476c34c81eece"
 },
 "https://tavion.ie/citizenship/stamp-1a.html": {
-"d": "2026-12-12",
-"h": "33e18bc34ce3a733047c5e161c48cfa43fe0ec4f"
+"d": "2026-12-23",
+"h": "441c9882700112230772b85154470f1327a20b83"
 },
 "https://tavion.ie/citizenship/stamp-1g.html": {
-"d": "2026-12-12",
-"h": "1fa0f37f7739d556298fc8f6ca2a49735395d87e"
+"d": "2026-12-23",
+"h": "f1c1a4fcd9870e4580bed056abbf7638655e7e27"
 },
 "https://tavion.ie/citizenship/stamp-1h.html": {
-"d": "2026-12-12",
-"h": "f07d8167c1cce0bff6a2a21b55745c8f9e529382"
+"d": "2026-12-23",
+"h": "86483734416058a1477e3d916c388247ca42d707"
 },
 "https://tavion.ie/citizenship/stamp-2.html": {
-"d": "2026-12-12",
-"h": "09a753617a6a49ade166da219b9fab7f1365431d"
+"d": "2026-12-23",
+"h": "8f784e0d7973a9e6d28fb50acc7813df36fe2bab"
 },
 "https://tavion.ie/citizenship/stamp-2a.html": {
-"d": "2026-12-12",
-"h": "fc84730e04368bad4b6a79a82f0acd9270545d10"
+"d": "2026-12-23",
+"h": "6ea682fb3849097f3100388f1d7d99fffe07f0c9"
 },
 "https://tavion.ie/citizenship/stamp-3.html": {
-"d": "2026-12-12",
-"h": "31f1b849d8f42973aa6a079a1452239197197f74"
+"d": "2026-12-23",
+"h": "4d3dbb38578ce168c164c2cf6b62f70dabe25e09"
 },
 "https://tavion.ie/citizenship/stamp-4-eu-fam.html": {
-"d": "2026-12-12",
-"h": "8515f0c1006000215f700cc38a1d59827544a7a1"
+"d": "2026-12-23",
+"h": "a1403b12cd2803e643dfc3273c71153a75958197"
 },
 "https://tavion.ie/citizenship/stamp-4.html": {
-"d": "2026-12-12",
-"h": "dc1bad51f729614e5d0e168c886c6f58c9ebe2cf"
+"d": "2026-12-23",
+"h": "83645489cc08c71d4cc3e54d56311980f0442116"
 },
 "https://tavion.ie/citizenship/stamp-4d.html": {
-"d": "2026-12-12",
-"h": "7508f9deff439c3dbbb8efb20693175f3fe54118"
+"d": "2026-12-23",
+"h": "9f4a3fa8138dd46beefc6f800430a245b00ae464"
 },
 "https://tavion.ie/citizenship/stamp-5.html": {
-"d": "2026-12-12",
-"h": "22b2732eeedb88f1fc85aa6e05baa4a6c6b680c2"
+"d": "2026-12-23",
+"h": "c3a641634c8bb9e60b6217b49860d0068816e39f"
 },
 "https://tavion.ie/citizenship/stamp-6.html": {
-"d": "2026-12-12",
-"h": "a847df40ee1d2746487d09303421dd6a705befcf"
+"d": "2026-12-23",
+"h": "eb1e03e4df19d6fd863765257e6d16063fbf56ba"
 },
 "https://tavion.ie/citizenship/stamps.html": {
-"d": "2026-12-12",
-"h": "62e9c2f41b1da16cc41562fe66fd1b2cfd50d45c"
+"d": "2026-12-23",
+"h": "cb59f42d68cfb5bc621b12b47ada38f0ecac4a06"
 },
 "https://tavion.ie/citizenship/tracker.html": {
-"d": "2026-12-12",
-"h": "d384e17e9fc1daa46512bf3e3762a4208a6fd87a"
+"d": "2026-12-23",
+"h": "a99d0560542c98bf5d49f662ba95fdd90b96be52"
 },
 "https://tavion.ie/citizenship/update-christmas-travel-expired-irp-card-2026.html": {
-"d": "2026-12-12",
-"h": "3b6862468e019458b44b385078fcfc7af1b2dc1d"
+"d": "2026-12-23",
+"h": "59c5d2e2268961657390c0fc88e3e40be42d4d70"
 },
 "https://tavion.ie/citizenship/update-citizenship-bill-2026-eight-year-residence.html": {
-"d": "2026-12-17",
-"h": "4413483fb89c88d6fc18e103eb6a86fd7a11f038"
+"d": "2026-12-23",
+"h": "17f22c3e91d92c7c34192d20f1454a285d2ce399"
 },
 "https://tavion.ie/citizenship/update-short-stay-visa-waiver-ends-31-december-2026.html": {
-"d": "2026-12-13",
-"h": "46ed34302a0b463e56ef0cc0aad4c71b5eae6dfd"
+"d": "2026-12-23",
+"h": "698a5c286db5e404385fc1631c6545033e9c65a3"
 },
 "https://tavion.ie/citizenship/updates.html": {
-"d": "2026-12-17",
-"h": "1f84b8258fe3524b155dd64568d86a108efd817d"
+"d": "2026-12-23",
+"h": "c8a88a0315db3acf904246b5a176d212ea3b56a6"
+},
+"https://tavion.ie/citizenship/whats-changing.html": {
+"d": "2026-12-23",
+"h": "a31d5a58f03574ea7d5e84bc44d36c5c68f65733"
 },
 "https://tavion.ie/contact.html": {
 "d": "2026-12-03",
