@@ -883,7 +883,7 @@
   <url><loc>https://tavion.ie/cao/dc003-education-primary-teaching-gaeltacht-applicants-dcu.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc004-education-primary-teaching-cic-church-of-ireland-centre-form-dcu.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc009-arts-joint-honours-humanities-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/dc010-post-primary-teacher-education-religious-education-and-engli-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/dc010-post-primary-teacher-education-religious-education-and-engli-dcu.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc011-post-primary-teacher-education-religious-education-and-histo-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc012-post-primary-teacher-education-religious-education-and-music-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc013-post-primary-teacher-education-gaeilge-and-french-german-or-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -954,7 +954,7 @@
   <url><loc>https://tavion.ie/cao/dk810-accounting-and-finance-dkit.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dk816-business-studies-dkit.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dk818-digital-marketing-and-strategic-communication-dkit.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/dk820-computing-in-games-development-dkit.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/dk820-computing-in-games-development-dkit.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dk821-computing-in-software-development-dkit.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dk823-computing-in-data-science-and-ai-dkit.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dk824-computing-in-development-and-operations-engineering-dkit.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -1269,7 +1269,7 @@
   <url><loc>https://tavion.ie/cao/mt823-visual-communications-mtu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/mt824-creative-digital-media-mtu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/mt830-engineering-common-entry-mtu.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/mt831-structural-engineering-mtu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/mt831-structural-engineering-mtu.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/mt832-civil-engineering-mtu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/mt833-instrument-engineering-mtu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/mt834-mechanical-and-manufacturing-engineering-mtu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -1446,7 +1446,7 @@
   <url><loc>https://tavion.ie/cao/tr028-ancient-and-medieval-history-and-culture-trinity.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tr031-mathematics-trinity.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tr032-engineering-trinity.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/tr033-computer-science-trinity.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/tr033-computer-science-trinity.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tr034-management-science-and-information-systems-studies-trinity.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tr035-theoretical-physics-trinity.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tr038-engineering-with-management-trinity.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -1594,7 +1594,7 @@
   <url><loc>https://tavion.ie/cao/us822-software-design-with-artificial-intelligence-for-cloud-compu-tus.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us823-software-design-with-digitalisation-tus.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us824-computer-engineering-with-cybersecurity-and-networks-tus.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/us825-creative-digital-computing-tus.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/us825-creative-digital-computing-tus.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us826-computing-with-ai-tus.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us827-computer-networks-and-cyber-security-tus.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us828-software-development-with-games-programming-tus.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
