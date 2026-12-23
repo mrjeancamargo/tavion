@@ -15,7 +15,7 @@ const R = require(process.argv[1]);
 let raw = ""; process.stdin.on("data", d => raw += d).on("end", () => {
   const q = JSON.parse(raw);
   const res = q.map(x => x.k === "check" ? R.check(Object.assign({today: "2026-11-12"}, x.o)) : x.k === "rent" ? R.rentCredit(x.y, x.r, x.c) :
-    x.k === "wfh" ? R.remoteWorking(x.y, x.b, x.d, 0, x.rate) : x.k === "tuition" ? R.tuition(x.f, x.pt, 1) : x.k === "carer" ? R.homeCarer(x.y, x.i) : null);
+    x.k === "wfh" ? R.remoteWorking(x.y, x.b, x.d, 0, x.rate) : x.k === "tuition" ? R.tuition(x.y, x.f, x.pt, x.n || 1) : x.k === "carer" ? R.homeCarer(x.y, x.i) : null);
   process.stdout.write(JSON.stringify({ C: R.CREDITS, RULES: R.RULES, YEARS: R.YEARS, BAND: R.BAND, res }));
 });
 """
@@ -49,6 +49,9 @@ SRC = {
     "fre_csv": ("Revenue – Flat rate expense allowance list 2021–2026 (CSV)", P + "documents/flat-rate-expenses.csv"),
     "fre_claim": ("Revenue – How to claim a flat rate expense allowance", P + "income-and-employment/flat-rate-expenses/how-to-claim-an-fre-allowance.aspx"),
     "tuition": ("Revenue – Tuition fees paid for third-level education", P + "education/tuition-fees-paid-for-third-level-education/index.aspx"),
+    "tuition_calc": ("Revenue – How do you calculate the relief on tuition fees?", P + "education/tuition-fees-paid-for-third-level-education/how-do-you-calculate-the-relief.aspx"),
+    "tuition_inst": ("Revenue – Paying tuition fees in instalments", P + "education/tuition-fees-paid-for-third-level-education/paying-tuition-fees-in-instalments.aspx"),
+    "tuition_act": ("Oireachtas – Finance (No. 2) Bill 2026 as passed, section 6 (PDF)", "https://data.oireachtas.ie/ie/oireachtas/bill/2026/98/eng/ver_c/b98c26d.pdf"),
     "language": ("Revenue – Foreign language and IT courses", P + "education/foreign-language-and-it-courses/index.aspx"),
     "homecarer": ("Revenue – Home Carer Tax Credit", P + "health-and-age/home-carer-credit/index.aspx"),
     "homecarer_rates": ("Revenue – Home Carer Tax Credit rates", P + "health-and-age/home-carer-credit/home-carer-tax-credit-rates.aspx"),
@@ -184,7 +187,9 @@ def credits_row(key, mult=1):
 def build_guides():
     rent_ex = q({"k": "rent", "y": 2025, "r": 1200 * 12, "c": False}, {"k": "rent", "y": 2022, "r": 1200 * 12, "c": False})
     wfh_ex = q({"k": "wfh", "y": 2025, "b": 2400, "d": 150, "rate": 0.2}, {"k": "wfh", "y": 2025, "b": 2400, "d": 150, "rate": 0.4})
-    tu = q({"k": "tuition", "f": 3000, "pt": False}, {"k": "tuition", "f": 6000, "pt": False}, {"k": "tuition", "f": 4000, "pt": True})
+    TU = [("One full-time student, €2,350", 2350, False, 1), ("One full-time student, €3,000", 3000, False, 1), ("Two full-time students, €2,350 each", 4700, False, 2),
+          ("One full-time student, €6,000", 6000, False, 1), ("One full-time student, €7,000 or more", 7000, False, 1), ("One part-time student, €4,000", 4000, True, 1)]
+    tu = q(*[{"k": "tuition", "y": y, "f": f, "pt": pt, "n": n} for _, f, pt, n in TU for y in (2025, 2026)])
     hc = q({"k": "carer", "y": 2026, "i": 0}, {"k": "carer", "y": 2026, "i": 9000})
     G = []  # (file, title, desc, h1, lead, facts, extra_html, sources, faqs, howto_extra, active)
     G.append(("rent-tax-credit.html", "Rent Tax Credit Ireland – Claim Up to €1,000 a Year Back to 2022 (€1,150 in 2027)",
@@ -284,17 +289,28 @@ def build_guides():
               '<h2>By days a week</h2><div class="chip-list">' + "".join(f'<a href="remote-working-{d}-days.html">{d} day{"s" if d > 1 else ""} a week</a>' for d in range(1, 6)) + "</div>",
               ("wfh", "wfh_calc", "wfh_costs"), [("How much can I claim for working from home in Ireland?", "30% of electricity, heating and broadband costs, apportioned by the days you worked from home, at your highest tax rate."),
               ("Do I need receipts for remote working relief?", "Yes – upload your bills to the Receipts Tracker in myAccount.")], "Upload your bills to the Receipts Tracker in myAccount, then claim on your Income Tax Return.", "Work from home"))
-    G.append(("tuition-fees.html", "Tuition Fees Tax Relief Ireland – 20% Back on College Fees",
-              "Tax relief on third-level tuition fees: 20% of fees (including the student contribution) above €3,000 full-time or €1,500 part-time, up to €7,000 per course.",
-              "Tuition fees tax relief", "Paying college fees for yourself or your children? You can get 20% back on the part above the first €3,000.",
-              ["20% relief on tuition fees <strong>including the student contribution</strong>, up to <strong>€7,000 per course</strong> per year.",
-               "The first <strong>€3,000</strong> (full-time) or <strong>€1,500</strong> (part-time) of each claim isn't relieved – but it's only taken off once, however many students you pay for.",
-               "So with two children in college, the second child's contribution gets full relief.", "Levies, registration and sports centre charges don't count. Fees covered by a grant (SUSI) don't count.",
-               f"Examples: one full-time student, €3,000 = {eur(tu[0])}; €6,000 of fees = <strong>{eur(tu[1])}</strong>; part-time €4,000 = {eur(tu[2])}.",
-               "<strong>Budget 2027:</strong> the disregard is being cut to match the Student Contribution – check the final rules for 2027."],
-              '<p>Also: <a href="foreign-language-it-courses.html">foreign language and IT courses</a> · <a href="rent-tax-credit-students.html">rent for a student</a> · <a href="../cao/" data-track="cross_app" data-label="cao_from_refund">CAO points calculator</a></p>',
-              ("tuition", "budget"), [("Can I claim tax back on college fees?", "Yes – 20% on fees above €3,000 (full-time) or €1,500 (part-time), up to €7,000 per course."),
-              ("Can I claim for two children in college?", "Yes, and the €3,000 disregard applies only once, so the second child's fees get full 20% relief.")], None, None))
+    G.append(("tuition-fees.html", "Tuition Fees Tax Relief Ireland 2026 – 20% Back on College Fees",
+              "Tax relief on college fees: 20% back above €2,350 full-time or €1,175 part-time for 2026. Examples, 2022–2025 amounts and how to claim.",
+              "Tuition fees tax relief", "Paying college fees for yourself or your children? You can get 20% back on part of them. For 2026, relief starts at €2,350 instead of €3,000.",
+              ["You get 20% back on tuition fees, <strong>including the student contribution</strong>, up to <strong>€7,000 per course</strong> for each academic year.",
+               "The first part of your fees gets no relief. For <strong>2026</strong> that's <strong>€2,350</strong> full-time or <strong>€1,175</strong> part-time. For 2022–2025 it's €3,000 or €1,500.",
+               "That amount is taken off <strong>once per tax year</strong>, however many students you pay for. With two in college, the second student's fees get full relief.",
+               "You can only claim fees you paid yourself. Anything covered by a grant (SUSI), a scholarship or an employer doesn't count.",
+               "Student levies, administration fees and sports centre charges don't count either."],
+              f"""<h2>What changed for 2026</h2>
+<p>Budget 2027 cut the amount that gets no relief, and the cut is backdated to cover all of 2026. It's now law, in section 6 of the Finance (No. 2) Act 2026, and applies to 2026 and later years.</p>
+<h2>How much you'd get back</h2>
+{table(["Fees you paid in the year", "2022–2025", "2026"], [[n, eur(tu[2 * i]), eur(tu[2 * i + 1])] for i, (n, *_r) in enumerate(TU)])}
+<p class="muted small">Our own calculation from the rules above. You can't get back more Income Tax than you paid that year.</p>
+<h2>Which courses qualify</h2>
+<ul><li>The college and course must be <strong>approved</strong>. Courses at publicly funded colleges in Ireland generally are; for private colleges, check <a href="https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/education/tuition-fees-paid-for-third-level-education/approved-colleges-and-courses.aspx" rel="noopener" target="_blank">Revenue's lists</a>.</li><li>An undergraduate course must last at least <strong>two academic years</strong>.</li><li>A postgraduate course must last between <strong>one and four academic years</strong>, and you must already have a degree or equivalent.</li></ul>
+<h2>Paying in instalments</h2>
+<p>If you pay for one academic year across two tax years, you can claim it all in the year the course year started, or claim each payment in the year you made it. Revenue says the first option is generally better, because the amount with no relief only comes off once.</p>
+<p>Also: <a href="../cao/parents-guide.html">parents' guide to the CAO and college costs</a> · <a href="foreign-language-it-courses.html">foreign language and IT courses</a> · <a href="rent-tax-credit-students.html">rent for a student</a> · <a href="../cao/" data-track="cross_app" data-label="cao_from_refund">CAO points calculator</a></p>""",
+              ("tuition", "tuition_calc", "tuition_inst", "tuition_act"), [("Can I claim tax back on college fees?", "Yes. For 2026 you get 20% back on fees above €2,350 (full-time) or €1,175 (part-time), up to €7,000 per course. For 2022–2025 the amounts are €3,000 and €1,500."),
+              ("Can I claim for two children in college?", f"Yes. The amount with no relief only comes off once. If you paid €2,350 for each of two full-time students in 2026, you'd get {eur(tu[5])} back."),
+              ("I already claimed for 2026. Do I get the extra?", "Revenue says you can make or amend your claim by filing your 2026 Income Tax Return, which will be available in early 2027.")],
+              "For 2026 fees, file your 2026 Income Tax Return in early 2027 to get the lower €2,350 or €1,175 amount, even if you already claimed during 2026. Keep your receipts for six years.", None))
     G.append(("foreign-language-it-courses.html", "Tax Relief on Foreign Language and IT Courses Ireland",
               "20% tax relief on approved foreign language and IT courses costing €315–€1,270 that end with a certificate of competence.",
               "Foreign language and IT courses", "Short approved courses in a foreign language or IT can get 20% back.",
@@ -418,7 +434,7 @@ def build_guides():
     app._guides = G
     for (fn, title, desc, h1, lead, facts, extra, srcs, faqs, howx, active) in G:
         body = f"""<p class="lead">{lead}</p>
-<p class="updated">Revenue · Checked {CHECKED}</p>
+<p class="updated">Revenue · Checked {'December 2026' if fn == 'tuition-fees.html' else CHECKED}</p>
 {key_facts(facts)}
 {DEADLINE_BOX if fn not in ('solar-microgeneration-tax.html', 'cycle-to-work.html', 'small-benefit-exemption.html', 'rent-a-room-relief.html', 'health-insurance-tax-relief.html') else ''}
 {extra}
@@ -713,6 +729,6 @@ if __name__ == "__main__":
 - Health expenses: 20% relief (nursing homes at marginal rate). Includes GP, consultant, prescriptions, physio (referred), IVF, non-routine dental (crowns, braces, root canal, implants; Med 2), gluten-free food for coeliacs and diabetic products (doctor's letter). Not routine dental, eye tests, glasses, cosmetic.
 - Remote working relief: 30% of electricity, heating and broadband x days worked at home / days in year, minus employer €3.20/day allowance, at marginal rate.
 - Flat-rate expenses: fixed yearly allowances for ~68 job categories (Revenue list); must be claimed each year.
-- Other: Home Carer credit €1,950 (2026), €2,050 (2027); SPCCC €1,900; Incapacitated Child €3,800; Dependent Relative €305; Mortgage Interest credit up to €1,250 (2023-25) / €625 (2026); landlords RPRIR €1,000 (2026); Rent-a-Room €14,000 (€16,000 from 2027); microgeneration €400 (€600 per Budget 2027); tuition 20% above €3,000 disregard.
+- Other: Home Carer credit €1,950 (2026), €2,050 (2027); SPCCC €1,900; Incapacitated Child €3,800; Dependent Relative €305; Tuition fees 20% above €2,350 full-time / €1,175 part-time for 2026 onwards (€3,000 / €1,500 for 2022-2025), max €7,000 per course; Mortgage Interest credit up to €1,250 (2023-25) / €625 (2026); landlords RPRIR €1,000 (2026); Rent-a-Room €14,000 (€16,000 from 2027); microgeneration €400 (€600 per Budget 2027).
 - Pages: [Checker](https://tavion.ie/tax-refund/), [All reliefs](https://tavion.ie/tax-refund/all-reliefs.html), [2022 deadline](https://tavion.ie/tax-refund/deadline-2022.html), [Flat-rate expenses by job](https://tavion.ie/tax-refund/flat-rate-expenses.html), [Can I claim…?](https://tavion.ie/tax-refund/can-i-claim.html). Source: revenue.ie.""")
     print("Built", len(app.files), "pages in", app.root)

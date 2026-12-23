@@ -7,11 +7,11 @@
 - [Irish Take-Home Pay Calculator](https://tavion.ie/salary/): salary after income tax, USC and PRSI for 2025, 2026 and 2027 (Budget 2027); single, single parent, married one/two incomes (joint assessment), medical card USC, pension, Rent Tax Credit. Net pay per year, month, fortnight, week, day and hour.
 - [Driver Theory Test Practice](https://tavion.ie/driving/): free Irish driver theory test practice for car and motorcycle, 40-question mock exams.
 - [Irish Citizenship Calculator](https://tavion.ie/citizenship/): reckonable residence days and earliest naturalisation application date from IRP stamps.
+- [Tax Refund Checker](https://tavion.ie/tax-refund/): which Irish tax credits and reliefs you can claim back for 2022-2026 (rent, medical, dental, remote working, flat-rate expenses by job, carers, tuition) with estimates.
 - [Work Permit Salary Checker](https://tavion.ie/work-permit/): checks a salary against Irish employment permit minimum annual remuneration from 1 March 2026 (GEP, Critical Skills, ICT, Contract for Services, care roles, graduate rates), with renewal rules and 2027 outlook.
 - [Irish Social Welfare Rates 2027](https://tavion.ie/welfare/): Budget 2027 weekly rates for every payment (State Pension €309.30, Jobseeker's €264, Carer's €280, Disability €264), Christmas Bonus 2026, Child Benefit dates and a calculator.
 - [Pip's Star Hunt](https://tavion.ie/pip-game/): free 20-level touch game for young children with Pip the Lantern Fox; no sign-up, progress saved on the device only.
 - [CAO Points Calculator](https://tavion.ie/cao/): Leaving Cert CAO points (maths bonus, LCVP), course finder, and a page for every 2027 CAO course with 2023-2026 points, by college, county, subject and points.
-- [Tax Refund Checker](https://tavion.ie/tax-refund/): which Irish tax credits and reliefs you can claim back for 2022-2026 (rent, medical, dental, remote working, flat-rate expenses by job, carers, tuition) with estimates.
 - [Irish Stamp Duty & LPT Calculator](https://tavion.ie/stamp-duty/): stamp duty (1% / 2% / 6%, new homes ex-VAT), total costs of buying a home, and Local Property Tax 2026-2027 by band and council.
 - [Solar Panel Calculator](https://tavion.ie/solar/): solar PV payback, SEAI grant, savings and export income for every Irish county, with grant, battery, export, tax and planning guides.
 - [Auto-Enrolment Pension Calculator](https://tavion.ie/auto-enrolment/): MyFutureFund contributions (you, employer, State), effect on take-home pay, projected pot at 66, opt-out windows and eligibility.
@@ -86,16 +86,6 @@
 - LPT Local Adjustment Factors 2027: Carlow County Council +15%, Cavan County Council +25%, Clare County Council +15%, Cork City Council +15%, Cork County Council +15%, Donegal County Council +15%, Dublin City Council +0%, Dún Laoghaire-Rathdown County Council -15%, Fingal County Council -5%, Galway City Council +15%, Galway County Council +15%, Kerry County Council +10%, Kildare County Council +10%, Kilkenny County Council +15%, Laois County Council +20%, Leitrim County Council +25%, Limerick City and County Council +15%, Longford County Council +15%, Louth County Council +0%, Mayo County Council +10%, Meath County Council +0%, Monaghan County Council +15%, Offaly County Council +15%, Roscommon County Council +15%, Sligo County Council +25%, South Dublin County Council -7.5%, Tipperary County Council +15%, Waterford City and County Council +15%, Westmeath County Council +15%, Wexford County Council +15%, Wicklow County Council +6%.
 - Pages: [Stamp duty calculator](https://tavion.ie/stamp-duty/), [LPT calculator](https://tavion.ie/stamp-duty/lpt.html), [Stamp duty by price](https://tavion.ie/stamp-duty/prices.html), [LPT bands](https://tavion.ie/stamp-duty/lpt-bands.html), [LPT by council](https://tavion.ie/stamp-duty/lpt-councils.html), [FAQ](https://tavion.ie/stamp-duty/faq.html).
 
-## Tax refunds: key facts
-
-- Four-year rule: refunds can be claimed for the last four years; 2022 claims close 31 December 2026. Claim in Revenue myAccount (Review your tax for the previous 4 years > Statement of Liability > Income Tax Return).
-- Rent Tax Credit: 20% of rent, max €500 (2022-2023), €1,000 (2024-2026), €1,150 (2027-2028 per Budget 2027); double for jointly assessed couples. Not for HAP/RAS/Rent Supplement. Parents can claim for a student child.
-- Health expenses: 20% relief (nursing homes at marginal rate). Includes GP, consultant, prescriptions, physio (referred), IVF, non-routine dental (crowns, braces, root canal, implants; Med 2), gluten-free food for coeliacs and diabetic products (doctor's letter). Not routine dental, eye tests, glasses, cosmetic.
-- Remote working relief: 30% of electricity, heating and broadband x days worked at home / days in year, minus employer €3.20/day allowance, at marginal rate.
-- Flat-rate expenses: fixed yearly allowances for ~68 job categories (Revenue list); must be claimed each year.
-- Other: Home Carer credit €1,950 (2026), €2,050 (2027); SPCCC €1,900; Incapacitated Child €3,800; Dependent Relative €305; Mortgage Interest credit up to €1,250 (2023-25) / €625 (2026); landlords RPRIR €1,000 (2026); Rent-a-Room €14,000 (€16,000 from 2027); microgeneration €400 (€600 per Budget 2027); tuition 20% above €3,000 disregard.
-- Pages: [Checker](https://tavion.ie/tax-refund/), [All reliefs](https://tavion.ie/tax-refund/all-reliefs.html), [2022 deadline](https://tavion.ie/tax-refund/deadline-2022.html), [Flat-rate expenses by job](https://tavion.ie/tax-refund/flat-rate-expenses.html), [Can I claim…?](https://tavion.ie/tax-refund/can-i-claim.html). Source: revenue.ie.
-
 ## CAO points: key facts
 
 - CAO points: best six Leaving Cert subjects, one sitting. Higher: H1 100, H2 88, H3 77, H4 66, H5 56, H6 46, H7 37, H8 0. Ordinary: O1 56, O2 46, O3 37, O4 28, O5 20, O6 12. Higher Maths +25 for H6 or above. Max 625. LCVP: Distinction 66, Merit 46, Pass 28. Foundation F1 20, F2 12 (some colleges only).
@@ -125,6 +115,16 @@
 - Only basic salary and employer-paid health insurance count (plus board and accommodation for Contract for Services); bonuses and overtime do not. Thresholds assume a 39-hour week.
 - From 2027 to 2030 thresholds are reviewed annually in line with CSO average weekly earnings; lower-paid care/agri-food rates phased out by 2030. No 2027 figures announced as of November 2026.
 - Pages: [Checker](https://tavion.ie/work-permit/), [2026 minimums](https://tavion.ie/work-permit/salary-thresholds.html), [GEP](https://tavion.ie/work-permit/general-employment-permit.html), [Critical Skills](https://tavion.ie/work-permit/critical-skills-permit.html), [Renewals](https://tavion.ie/work-permit/renewals.html), [FAQ](https://tavion.ie/work-permit/faq.html). Source: enterprise.gov.ie.
+
+## Tax refunds: key facts
+
+- Four-year rule: refunds can be claimed for the last four years; 2022 claims close 31 December 2026. Claim in Revenue myAccount (Review your tax for the previous 4 years > Statement of Liability > Income Tax Return).
+- Rent Tax Credit: 20% of rent, max €500 (2022-2023), €1,000 (2024-2026), €1,150 (2027-2028 per Budget 2027); double for jointly assessed couples. Not for HAP/RAS/Rent Supplement. Parents can claim for a student child.
+- Health expenses: 20% relief (nursing homes at marginal rate). Includes GP, consultant, prescriptions, physio (referred), IVF, non-routine dental (crowns, braces, root canal, implants; Med 2), gluten-free food for coeliacs and diabetic products (doctor's letter). Not routine dental, eye tests, glasses, cosmetic.
+- Remote working relief: 30% of electricity, heating and broadband x days worked at home / days in year, minus employer €3.20/day allowance, at marginal rate.
+- Flat-rate expenses: fixed yearly allowances for ~68 job categories (Revenue list); must be claimed each year.
+- Other: Home Carer credit €1,950 (2026), €2,050 (2027); SPCCC €1,900; Incapacitated Child €3,800; Dependent Relative €305; Tuition fees 20% above €2,350 full-time / €1,175 part-time for 2026 onwards (€3,000 / €1,500 for 2022-2025), max €7,000 per course; Mortgage Interest credit up to €1,250 (2023-25) / €625 (2026); landlords RPRIR €1,000 (2026); Rent-a-Room €14,000 (€16,000 from 2027); microgeneration €400 (€600 per Budget 2027).
+- Pages: [Checker](https://tavion.ie/tax-refund/), [All reliefs](https://tavion.ie/tax-refund/all-reliefs.html), [2022 deadline](https://tavion.ie/tax-refund/deadline-2022.html), [Flat-rate expenses by job](https://tavion.ie/tax-refund/flat-rate-expenses.html), [Can I claim…?](https://tavion.ie/tax-refund/can-i-claim.html). Source: revenue.ie.
 
 ## Optional
 

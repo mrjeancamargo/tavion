@@ -27,7 +27,8 @@
     standardRate: 0.20, higherRate: 0.40,
     homeCarerIncomeLimit: 7200,          // full credit below this; reduced by half the excess
     remoteWorkingShare: 0.30, remoteAllowancePerDay: 3.20,
-    tuitionDisregardFT: 3000, tuitionDisregardPT: 1500, tuitionMaxPerCourse: 7000,
+    // Finance (No. 2) Act 2026, s.6: lower disregards for 2026 and later years; 2015-2025 unchanged.
+    tuitionDisregard: { to2025: { ft: 3000, pt: 1500 }, from2026: { ft: 2350, pt: 1175 } }, tuitionMaxPerCourse: 7000,
     rentARoom: { 2022: 14000, 2023: 14000, 2024: 14000, 2025: 14000, 2026: 14000, 2027: 16000 },
     microGen: { 2022: 200, 2023: 200, 2024: 400, 2025: 400, 2026: 400, 2027: 600 },
     guideDog: 825, smallBenefit: 1500, smallBenefitCount: 5,
@@ -51,9 +52,10 @@
     var allowable = Math.max(0, (bills * days / diy - (allowance || 0)) * RULES.remoteWorkingShare);
     return { allowable: r0(allowable), refund: r0(allowable * (rate || RULES.standardRate)) };
   }
-  function tuition(fees, partTime, courses) {
+  function tuition(year, fees, partTime, courses) {
+    var d = year >= 2026 ? RULES.tuitionDisregard.from2026 : RULES.tuitionDisregard.to2025;
     var capped = Math.min(fees, RULES.tuitionMaxPerCourse * Math.max(1, courses || 1));
-    return r0(Math.max(0, capped - (partTime ? RULES.tuitionDisregardPT : RULES.tuitionDisregardFT)) * RULES.standardRate);
+    return r0(Math.max(0, capped - (partTime ? d.pt : d.ft)) * RULES.standardRate);
   }
   function homeCarer(year, carerIncome) {
     var full = CREDITS.homeCarer[year] || 0, over = Math.max(0, (carerIncome || 0) - RULES.homeCarerIncomeLimit);
@@ -87,7 +89,7 @@
     if (o.wfhDays > 0 && o.wfhBills > 0) add("wfh", "Remote Working Relief", function (y) { return remoteWorking(y, o.wfhBills, o.wfhDays, (o.wfhAllowance || 0) * o.wfhDays, rate).refund; },
       "30% of electricity, heating and broadband for the days you worked from home.", "remote-working-relief.html");
     if (o.flatRate > 0) add("fre", "Flat-rate expenses for your job", function () { return r0(o.flatRate * rate); }, "A fixed allowance for your job's tools, uniform or fees.", "flat-rate-expenses.html");
-    if (o.tuitionFees > 0) add("tuition", "Third-level tuition fees", function () { return tuition(o.tuitionFees, o.tuitionPT, o.tuitionCourses); }, "20% of fees above €3,000 (€1,500 part-time).", "tuition-fees.html");
+    if (o.tuitionFees > 0) add("tuition", "Third-level tuition fees", function (y) { return tuition(y, o.tuitionFees, o.tuitionPT, o.tuitionCourses); }, o.tuitionPT ? "20% of fees above €1,500 (2022–2025) or €1,175 (2026)." : "20% of fees above €3,000 (2022–2025) or €2,350 (2026).", "tuition-fees.html");
     if (o.homeCarer && o.couple) add("homecarer", "Home Carer Tax Credit", function (y) { return homeCarer(y, o.carerIncome); }, "For a jointly assessed couple where one cares for a child, someone 65+ or someone incapacitated.", "home-carer-tax-credit.html");
     if (o.singleParent && !o.couple) add("spccc", "Single Person Child Carer Credit", function (y) { return CREDITS.spccc[y] || 0; }, "Only if you weren't already getting it.", "single-person-child-carer-credit.html");
     if (o.incapChild) add("incap", "Incapacitated Child Tax Credit", function (y) { return CREDITS.incapChild[y] || 0; }, "Per child with a permanent disability.", "incapacitated-child-tax-credit.html");
