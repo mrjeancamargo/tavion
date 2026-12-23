@@ -326,3 +326,5 @@ button.mini { border: 1px solid rgba(127,127,127,.4); background: transparent; c
 /* Course facts table (course pages) */
 .facts th { text-align: left; vertical-align: top; width: 9.5em; white-space: normal; }
 .facts td { text-align: left; white-space: normal; }
+.ticks { list-style: none; padding-left: 0; }
+.ticks li { padding: 4px 0; }

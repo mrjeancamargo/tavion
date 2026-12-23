@@ -7,7 +7,7 @@ Points rules come from cao/js/cao.js (same engine as the calculator).
 """
 import collections, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import course_facts
+import course_facts, cao_guides
 from sitekit import App, lis, table, faq_ld, faq_html, key_facts, node, og_image, TODAY
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -266,7 +266,7 @@ def build_index():
 <p><a class="btn" href="what-can-i-get.html" data-track="finder_click" data-label="calc_index">🔎 What can I get with my points? Course finder + share card</a></p>
 <div class="chip-list">{"".join(f'<a href="courses-with-{n}-points.html">{n} points</a>' for n in BANDS)}</div>
 <div class="chip-list">{"".join(f'<a href="career-{k}.html">{CAREER_INFO[k][1]} {CAREER_INFO[k][0]}</a>' for k in list(CAREER_COURSES)[:16])}<a href="careers.html">All careers →</a></div>
-<div class="cta"><h2>CAO closes 1 February 2027</h2><p>Apply by 20 January 2027 for the €35 discounted fee.</p><a class="btn" href="how-to-fill-in-cao-form.html">How to fill in the CAO form</a> <a class="btn" href="dates-2027.html">All 2027 CAO dates</a></div>"""
+<div class="cta"><h2>CAO closes 1 February 2027</h2><p>Apply by 20 January 2027 for the €35 discounted fee.</p><a class="btn" href="how-to-fill-in-cao-form.html">How to fill in the CAO form</a> <a class="btn" href="dates-2027.html">All 2027 CAO dates</a> <a class="btn" href="parents-guide.html">Guide for parents</a> <a class="btn" href="guidance-counsellors-guide.html">For guidance counsellors</a></div>"""
     ld = {"@context": "https://schema.org", "@type": "WebApplication", "name": "CAO Points Calculator Ireland", "url": app.BASE, "applicationCategory": "EducationalApplication",
           "operatingSystem": "Any", "isAccessibleForFree": True, "inLanguage": "en-IE", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
           "description": "Calculate Leaving Certificate CAO points (with the Higher Level Maths bonus and LCVP) and see which 2027 CAO courses your points could get, using 2026 points."}
@@ -767,17 +767,18 @@ def build_guides():
     body = f"""<p class="lead">The key CAO dates for everyone starting college in 2027 – applying, changing your mind, HEAR/DARE and offers.</p>
 <p class="updated">CAO timetable · Checked {CHECKED} · Dates may change – always check the CAO</p>
 {key_facts(["<strong>5 November 2026</strong> (12:00): CAO applications open for 2027.", "<strong>20 January 2027</strong> (17:00): apply by now for the discounted <strong>€35</strong> fee.",
-            "<strong>1 February 2027</strong> (17:00): normal closing date. Restricted courses must be on your list by now.",
+            "<strong>1 February 2027</strong> (17:00): normal closing date. You must have applied by now for HEAR, DARE or any restricted course.",
             "<strong>1 March 2027</strong> (17:00): last day to complete the online HEAR/DARE forms and the mature section.", "<strong>5 May – 1 July 2027</strong>: free Change of Mind.",
             "<strong>August 2027</strong>: Leaving Cert results and Round 1 offers (exact dates to be confirmed)."])}
 {table(["Date", "What happens"], [["5 Nov 2026", "Applications open"], ["5 Nov 2026 – 15 Jan 2027", "HPAT registration (undergraduate medicine)"], ["20 Jan 2027", "Discounted €35 fee deadline"],
-    ["1 Feb 2027", "Normal closing date"], ["5 Feb 2027", "Amend course choices opens (€10)"], ["12–15 Feb 2027", "HPAT test"], ["1 Mar 2027", "Amend choices, mature and HEAR/DARE forms close"],
+    ["1 Feb 2027", "Normal closing date"], ["5 Feb 2027", "Amend course choices opens (€10) – including adding restricted courses"], ["12–15 Feb 2027", "HPAT test"], ["1 Mar 2027", "Amend choices, mature and HEAR/DARE forms close"],
     ["5 Mar 2027", "Late applications open"], ["10 Mar 2027", "HEAR/DARE documents must reach the CAO"], ["1 May 2027", "Late applications close"], ["5 May 2027", "Change of Mind opens (free)"],
     ["23 Jun 2027", "HEAR/DARE outcomes"], ["1 Jul 2027", "Change of Mind closes"], ["August 2027", "Results, Round 1 offers (date TBC)"]])}
 <div class="ad" data-slot="content"></div>
 <p><strong>Applying now?</strong> <a href="how-to-fill-in-cao-form.html">Step-by-step guide to filling in the CAO form →</a></p>
+<p><strong>Helping someone apply?</strong> See the <a href="parents-guide.html">parents' guide</a> or the <a href="guidance-counsellors-guide.html">guide for guidance counsellors</a>.</p>
 <h2>Tips</h2>{lis(["List courses in your <strong>genuine order of preference</strong> – you're offered the highest one your points reach, so a 'safe' choice high up can cost you a course you'd prefer.",
-    "Use all 10 Level 8 and 10 Level 7/6 places.", "Restricted courses (portfolio, audition, some tests) can't be added after 1 February.", "Apply for a <a href='https://susi.ie/' rel='noopener' target='_blank'>SUSI grant</a> from spring – you don't need an offer first."])}"""
+    "Use all 10 Level 8 and 10 Level 7/6 places.", "Restricted courses (portfolio, audition, some tests) are best added by 1 February. You can still add one until 1 March for €10 if you applied on time, but normally not at Change of Mind.", "Apply for a <a href='https://susi.ie/' rel='noopener' target='_blank'>SUSI grant</a> from spring – you don't need an offer first."])}"""
     app.page("dates-2027.html", "CAO Dates 2027 – Closing Date 1 February, Change of Mind, Offers",
              "CAO 2027 key dates: applications open 5 November 2026, €35 fee until 20 January, closing date 1 February 2027, Change of Mind 5 May–1 July, HEAR/DARE and HPAT dates.",
              body, active="Dates 2027", crumbs=[("CAO points", "./"), ("Dates 2027", None)], h1="CAO dates 2027", sources=("dates", "tests"), cross=CROSS, priority="0.9")
@@ -795,6 +796,7 @@ def build_guides():
 {lis(["<strong>Mature entry</strong> – 23 or over on 1 January 2027: separate places, often assessed by interview or statement. <a href='https://www.cao.ie/index.php?page=mature' target='_blank' rel='noopener'>CAO mature applicants</a>",
       "<strong>QQI FET (PLC) courses</strong> – a Level 5 or 6 award gives up to 390 points and reserved places on many courses. <a href='qqi-fet.html'>QQI FET points explained</a>",
       "<strong>Level 7/6 then add-on</strong> – many Level 7 courses let you progress to Level 8.", "<strong>College-run access programmes</strong> for students from areas with low progression to college."])}
+<p>Helping someone apply? See the <a href="parents-guide.html">parents' guide</a> or the <a href="guidance-counsellors-guide.html">guide for guidance counsellors</a>.</p>
 <p>Official guide and forms: <a href="https://accesscollege.ie/" target="_blank" rel="noopener">accesscollege.ie</a>.</p>"""
     faqs = [("How many points do you get off with HEAR?", "There's no fixed number. HEAR and DARE places are allocated on reduced points, and the reduction varies by college and course."),
             ("When do I apply for HEAR or DARE?", "Tick the HEAR/DARE section in your CAO application by 1 February 2027, finish the online forms by 1 March and send documents by 10 March 2027.")]
@@ -824,7 +826,7 @@ def build_guides():
 <p class="updated">CAO 2027 course list · Checked {CHECKED}</p>
 {key_facts(["For many art and design courses the <strong>portfolio is scored</strong> and added to your Leaving Cert points – that's why some cut-offs are over 625 (up to around 1,000).",
             "Some courses only use the portfolio or audition (you must still meet minimum entry requirements).",
-            "Most of these are <strong>restricted</strong>: they must be on your CAO list by <strong>1 February 2027</strong>.",
+            "Most of these are <strong>restricted</strong>: you must apply to the CAO by <strong>1 February 2027</strong> and have the course on your list by then, or add it by <strong>1 March</strong> for €10.",
             "Portfolio deadlines are set by each college – usually in early spring. Check the official course page."])}
 <div class="ad" data-slot="content"></div>
 {ctable(sort_pts(port))}
@@ -880,9 +882,9 @@ def build_guides():
         "<strong>Apply online at cao.ie</strong> (Apply → Proceed with Application). Make <strong>only one application</strong> – a second one costs an extra €10 and isn't refunded.",
         "<strong>Pay the fee</strong>: <strong>€35</strong> if you apply by <strong>20 January 2027 (17:00)</strong>, €50 after that up to the 1 February closing date.",
         "<strong>Write down your CAO number and password</strong>. You need them to log in to My Application, change courses and accept offers.",
-        "<strong>Tick HEAR and/or DARE</strong> if they could apply to you – you can't add them after 1 February. <a href='hear-dare.html'>HEAR and DARE explained</a>",
+        "<strong>Tick HEAR and/or DARE</strong> if they could apply to you. You must apply to the CAO by 1 February and finish the HEAR or DARE form by 1 March. <a href='hear-dare.html'>HEAR and DARE explained</a>",
         "<strong>Add your courses</strong>: up to 10 Level 8 and 10 Level 7/6, each list in your genuine order of preference. You can leave this until later – the course list can be changed for free from 5 May to 1 July.",
-        "<strong>Add restricted courses by 1 February</strong> – courses with a portfolio, audition, interview or test (and some mature and HPAT routes) generally can't be added later. <a href='portfolio-courses.html'>Which courses are restricted?</a>",
+        "<strong>Add restricted courses by 1 February</strong> – courses with a portfolio, audition, interview or test (and some mature and HPAT routes) normally can't be added at Change of Mind. If you miss one, you can add it until 1 March for €10. <a href='portfolio-courses.html'>Which courses are restricted?</a>",
         "<strong>Check your email</strong> for the acknowledgement, and keep your Statement of Application Record (check your name, date of birth and exam details are right).",
     ]
     rules = [
@@ -896,23 +898,23 @@ def build_guides():
     mistakes = [
         "Missing the <strong>20 January</strong> discount (€15 more) or the <strong>1 February</strong> closing date.",
         "Ranking courses by points instead of by what you actually want to do.",
-        "Forgetting <strong>restricted</strong> courses before 1 February – they usually can't be added at Change of Mind.",
+        "Forgetting <strong>restricted</strong> courses. After 1 February they cost €10 to add, and after 1 March it's normally too late.",
         "Not checking <strong>minimum entry requirements</strong> (for example a H4 in Higher Maths for some engineering, or a language for NUI colleges). Points alone won't get you in.",
         "Using an email you don't check – offers in August come by email and text, and have short acceptance deadlines.",
         "Leaving the lists empty after 1 July – Change of Mind closes then.",
     ]
     faqs = [("How many courses can I put on my CAO form?", "Up to 20: 10 Level 8 courses and 10 Level 7/6 courses, each in order of preference. You don't have to fill every place."),
             ("Does the order of courses on the CAO matter?", "Yes – it's the only thing that matters. You're offered the highest course on each list that your points reach, so list courses in your genuine order of preference. Colleges don't see your order."),
-            ("Can I change my CAO courses after 1 February?", "Yes. From 5 February to 1 March 2027 you can amend choices for €10, and Change of Mind is free from 5 May to 1 July 2027. Restricted courses usually can't be added after 1 February."),
+            ("Can I change my CAO courses after 1 February?", "Yes. From 5 February to 1 March 2027 you can amend choices for €10, and Change of Mind is free from 5 May to 1 July 2027. Restricted courses can be added until 1 March, but normally not at Change of Mind."),
             ("How much does the CAO cost in 2027?", "€35 if you apply online by 20 January 2027 (17:00), or €50 up to the 1 February closing date. Late applications from 5 March cost more."),
-            ("Do I need to pick courses when I apply?", "No. You can apply by 1 February with an empty or partial list and add courses later, free, at Change of Mind (5 May – 1 July 2027). The exception is restricted courses, which must be listed by 1 February."),
+            ("Do I need to pick courses when I apply?", "No. You can apply by 1 February with an empty or partial list and add courses later, free, at Change of Mind (5 May – 1 July 2027). The exception is restricted courses: list them by 1 February, or add them by 1 March for €10."),
             ("What if I don't get enough points for any course?", "You'll get no offer from that list in Round 1, but you can use the Available Places facility after Round 1 and may get an offer in later rounds as places free up. Also look at PLC (QQI FET) courses, which can lead back into college."),
             ("Can I get offers from both lists?", "Yes – one from your Level 8 list and one from your Level 7/6 list, but you can accept only one of them.")]
     body = f"""<p class="lead">How to fill in your CAO application for 2027 – step by step, how the order of preference works, and the mistakes to avoid. Apply by <strong>20 January</strong> to pay €35 instead of €50.</p>
 <p class="updated">CAO 2027 · Checked {CHECKED} · Always follow the official CAO Handbook</p>
 {key_facts(["Applications are open now. <strong>€35</strong> online until <strong>20 January 2027 (17:00)</strong>, then <strong>€50</strong>. Closing date <strong>1 February 2027 (17:00)</strong>.",
             "Up to <strong>10 Level 8</strong> and <strong>10 Level 7/6</strong> courses, each in your <strong>genuine order of preference</strong>.",
-            "You don't need your final list yet – <strong>Change of Mind is free from 5 May to 1 July 2027</strong>. But restricted courses and HEAR/DARE must be in by 1 February.",
+            "You don't need your final list yet – <strong>Change of Mind is free from 5 May to 1 July 2027</strong>. But to use HEAR or DARE, or apply for a restricted course, you must apply by 1 February.",
             "In August you're offered the <strong>highest course on each list your points reach</strong>."])}
 <div class="ad" data-slot="content"></div>
 <h2>Step by step: applying to the CAO</h2>
@@ -927,7 +929,7 @@ def build_guides():
 <h2>Common mistakes</h2>
 {lis(mistakes)}
 <div class="cta"><h2>Not sure what to put on your list?</h2><p>Enter your expected grades – we'll show your points and courses within reach.</p><a class="btn" href="./">Open the CAO calculator</a></div>
-<div class="chip-list"><a href="careers.html">Courses by career</a><a href="courses-by-points.html">Courses by points</a><a href="dates-2027.html">All CAO dates 2027</a><a href="hear-dare.html">HEAR &amp; DARE</a><a href="portfolio-courses.html">Restricted / portfolio courses</a></div>
+<div class="chip-list"><a href="careers.html">Courses by career</a><a href="courses-by-points.html">Courses by points</a><a href="dates-2027.html">All CAO dates 2027</a><a href="parents-guide.html">Parents' guide</a><a href="guidance-counsellors-guide.html">For guidance counsellors</a><a href="hear-dare.html">HEAR &amp; DARE</a><a href="portfolio-courses.html">Restricted / portfolio courses</a></div>
 <h2>FAQ</h2>
 {faq_html(faqs)}"""
     howto = {"@context": "https://schema.org", "@type": "HowTo", "name": "How to fill in the CAO application form (2027)",
@@ -1084,24 +1086,38 @@ app.next_for = _cao_next
 # sends visitors to (from Search Console). Add a slug here when one starts earning clicks.
 EARNING = {"mh102-arts-with-education-studies-maynooth-university.html"}
 
+GUIDE_PAGES = {"index.html", "dates-2027.html", "how-to-fill-in-cao-form.html", "hear-dare.html", "portfolio-courses.html", "parents-guide.html", "guidance-counsellors-guide.html"}
+def build_guides_only():
+    """python tools/build_cao.py --guides : write only the pages in GUIDE_PAGES, leaving the rest of the site alone."""
+    write = app.page
+    app.page = lambda fn, *a, **k: write(fn, *a, **k) if fn in GUIDE_PAGES else None
+    build_index(); build_guides(); cao_guides.build(sys.modules[__name__])
+    add_to_sitemap()
+    print("Built", sorted(fn for fn, _ in app.files))
+
+def add_to_sitemap():
+    path = os.path.join(os.path.dirname(app.root), "sitemap.xml")
+    xml = open(path, encoding="utf-8").read()
+    new = "".join(f'\n  <url><loc>{app.BASE}{fn}</loc><lastmod>{TODAY.isoformat()}</lastmod><priority>{pr}</priority></url>'
+                  for fn, pr in app.files if fn != "index.html" and f"<loc>{app.BASE}{fn}</loc>" not in xml)
+    if new:
+        with open(path, "w", encoding="utf-8", newline="\n") as f: f.write(xml.replace("\n</urlset>", new + "\n</urlset>"))
+    import sitemap_dates; sitemap_dates.run()
+
 def build_facts_only():
     """python tools/build_cao.py --facts : rewrite only the researched course pages (course_facts.json).
     Leaves every other page and its update date alone; adds newly indexed pages to the sitemap."""
     build_course_pages(course_facts.FACTS)
-    path = os.path.join(os.path.dirname(app.root), "sitemap.xml")
-    xml = open(path, encoding="utf-8").read()
-    new = "".join(f'\n  <url><loc>{app.BASE}{fn}</loc><lastmod>{TODAY.isoformat()}</lastmod><priority>{pr}</priority></url>'
-                  for fn, pr in app.files if f"<loc>{app.BASE}{fn}</loc>" not in xml)
-    if new:
-        with open(path, "w", encoding="utf-8", newline="\n") as f: f.write(xml.replace("\n</urlset>", new + "\n</urlset>"))
-    import sitemap_dates; sitemap_dates.run()
+    add_to_sitemap()
     print("Built", len(app.files), "researched course pages;", course_facts.report())
 
 if __name__ == "__main__" and "--facts" in sys.argv:
     build_facts_only()
+elif __name__ == "__main__" and "--guides" in sys.argv:
+    build_guides_only()
 elif __name__ == "__main__":
     write_json()
-    build_index(); build_points_table(); build_course_pages(); build_colleges(); build_counties(); build_subjects(); build_bands(); build_careers(); build_all_and_changes(); build_guides(); build_finder()
+    build_index(); build_points_table(); build_course_pages(); build_colleges(); build_counties(); build_subjects(); build_bands(); build_careers(); build_all_and_changes(); build_guides(); cao_guides.build(sys.modules[__name__]); build_finder()
     og_image(os.path.join(app.root, "og.png"), "LEAVING CERT 2027", "CAO points", "calculator", "Your points · the courses they get you", f"{len(COURSES):,} courses with 2026 points",
              "tavion.ie/cao  ·  free, no sign-up", (165, 180, 252), (67, 56, 202), (30, 25, 80))
     app.update_sitemap()
