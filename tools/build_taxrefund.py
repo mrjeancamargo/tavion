@@ -82,13 +82,13 @@ SRC = {
     "ci": ("Citizens Information – Tax credits and reliefs", "https://www.citizensinformation.ie/en/money-and-tax/tax/income-tax-credits-and-reliefs/"),
 }
 
-TABS = [("./", "Checker"), ("deadline-2022.html", "31 Dec deadline"), ("medical-expenses.html", "Medical"), ("rent-tax-credit.html", "Rent credit"),
+TABS = [("./", "Checker"), ("how-to-claim.html", "How to claim"), ("medical-expenses.html", "Medical"), ("rent-tax-credit.html", "Rent credit"),
         ("remote-working-relief.html", "Work from home"), ("flat-rate-expenses.html", "Your job"), ("all-reliefs.html", "All reliefs"), ("faq.html", "FAQ")]
-FOOT = ('<a href="./">Tax refund checker</a><a href="deadline-2022.html">Claim 2022 by 31 December</a><a href="how-to-claim.html">How to claim in myAccount</a><a href="all-reliefs.html">All credits &amp; reliefs</a>'
+FOOT = ('<a href="./">Tax refund checker</a><a href="how-to-claim.html">How to claim in myAccount</a><a href="deadline-2022.html">Which years can I claim?</a><a href="all-reliefs.html">All credits &amp; reliefs</a>'
         '<a href="medical-expenses.html">Medical expenses</a><a href="can-i-claim.html">Can I claim…?</a><a href="rent-tax-credit.html">Rent Tax Credit</a><a href="remote-working-relief.html">Remote working</a>'
         '<a href="flat-rate-expenses.html">Flat-rate expenses by job</a><a href="tax-credits-by-year.html">Tax credits 2022–2027</a><a href="budget-2027.html">Budget 2027 changes</a><a href="faq.html">FAQ</a>')
 app = App("tax-refund", "Tax Refund Checker", "💸", None, "#0f766e", TABS, FOOT, SRC, None,
-          "Am I owed a tax refund? Free checker for rent, medical, working from home and more – claims for 2022 close on 31 December:",
+          "Am I owed a tax refund? Free checker for rent, medical, working from home and more, back to 2023:",
           "Most people never claim. Send this to someone who rents, works from home or paid a medical bill.", "taxrefund",
           f"Rules and amounts checked against Revenue in {CHECKED}. A free, independent tool from <a href='../'>Tavion</a>, not affiliated with Revenue. "
           "Estimates are the most you could get back – a credit can't refund more Income Tax than you paid that year. This is not tax advice.")
@@ -100,18 +100,18 @@ STEPS_PREV = ["Sign in to <strong>myAccount</strong> on revenue.ie.", "Click <st
               "In <strong>Tax Credits &amp; Reliefs</strong>, add the credit or relief and submit. Refunds usually arrive within about five working days."]
 STEPS_NOW = ["Sign in to <strong>myAccount</strong>.", "Click <strong>Manage your tax for the current year</strong> under PAYE Services.", "Choose <strong>Add new credits</strong> (or Claim tax credits) and select it – your tax credits update straight away."]
 def how_to(extra=None, now=True):
-    h = '<h2>How to claim</h2><div class="card"><div class="tl">For 2022–2025 (and 2026 after the year ends)</div><ol class="steps">' + "".join(f"<li>{s}</li>" for s in STEPS_PREV) + "</ol>"
-    if now: h += '<div class="tl" style="margin-top:12px">For this year (2026)</div><ol class="steps">' + "".join(f"<li>{s}</li>" for s in STEPS_NOW) + "</ol>"
+    h = '<h2>How to claim</h2><div class="card"><div class="tl">For 2023–2026 (the 2026 return opens in early 2027)</div><ol class="steps">' + "".join(f"<li>{s}</li>" for s in STEPS_PREV) + "</ol>"
+    if now: h += '<div class="tl" style="margin-top:12px">For this year (2027)</div><ol class="steps">' + "".join(f"<li>{s}</li>" for s in STEPS_NOW) + "</ol>"
     if extra: h += f'<p class="small" style="margin-bottom:0">{extra}</p>'
     return h + "</div>"
-DEADLINE_BOX = '<div class="callout warn">⏰ <strong>Claims for 2022 close on 31 December 2026.</strong> After that, any 2022 refund is lost for good. <a href="deadline-2022.html">What you can still claim for 2022 →</a></div>'
+DEADLINE_BOX = ""  # Bring back a warning box each autumn, when the oldest claimable year is about to close.
 CTA = '<div class="cta"><h2>What else are you owed?</h2><p>Answer a few quick questions – rent, health, work from home, your job – and see your total.</p><a class="btn" href="./">Check my refund</a></div>'
 
 # ---------- Checker ----------
 def build_index():
     ex = q({"k": "check", "o": {"rentMonthly": 1400, "medical": 900, "wfhDays": 100, "wfhBills": 2600, "flatRate": 0}})[0]
     body = f"""<p class="lead">Rent, doctor and dentist bills, working from home, your job's uniform, college fees… Most people are owed money back from Revenue and never claim it. Answer a few questions to see roughly how much – for the last four years. Free, no sign-up.</p>
-<ul class="facts"><li>Back to 2022</li><li>2022 closes 31 Dec 2026</li><li>Refunds in ~5 days</li></ul>
+<ul class="facts"><li>Back to 2023</li><li>Four years of refunds</li><li>Refunds in ~5 days</li></ul>
 {DEADLINE_BOX}
 <form id="refForm" class="card" novalidate>
   <fieldset><legend>About you</legend>
@@ -161,52 +161,52 @@ def build_index():
 <div class="ad" data-slot="result"></div>
 <h2>The most-missed refunds</h2>
 <div class="card"><ol class="steps">
-<li><strong>Rent Tax Credit</strong> – up to {r2(C['rent']['2026'])} a year ({r2(C['rent']['2026'] * 2)} for a couple), back to 2022. Parents paying a student's rent can claim too. <a href="rent-tax-credit.html">More</a></li>
+<li><strong>Rent Tax Credit</strong> – up to {r2(C['rent']['2026'])} a year ({r2(C['rent']['2026'] * 2)} for a couple), back to 2023. Parents paying a student's rent can claim too. <a href="rent-tax-credit.html">More</a></li>
 <li><strong>Medical expenses</strong> – 20% back on GP, consultant, prescriptions, physio, braces, crowns, IVF, even gluten-free food for coeliacs. <a href="medical-expenses.html">More</a></li>
 <li><strong>Working from home</strong> – 30% of your electricity, heating and broadband for days at home, at your top rate of tax. <a href="remote-working-relief.html">More</a></li>
 <li><strong>Your job</strong> – nurses, teachers, shop staff, builders, hotel staff and 60+ other jobs get a flat-rate expense every year. <a href="flat-rate-expenses.html">Find your job</a></li>
 <li><strong>Emergency tax</strong> and <strong>losing a job</strong> – often hundreds back. <a href="emergency-tax-refund.html">More</a></li>
 </ol></div>
-<p>Example: renting at €1,400 a month, €900 a year in medical bills and 100 days working from home could add up to about <strong>{r2(ex['total'])}</strong> over 2022–2026.</p>
-<div class="chip-list"><a href="can-i-claim.html">Can I claim…?</a><a href="deadline-2022.html">2022 deadline</a><a href="how-to-claim.html">How to claim</a><a href="budget-2027.html">Budget 2027</a><a href="social-welfare-tax.html">Tax on welfare</a></div>"""
+<p>Example: renting at €1,400 a month, €900 a year in medical bills and 100 days working from home could add up to about <strong>{r2(ex['total'])}</strong> over 2023–2026.</p>
+<div class="chip-list"><a href="can-i-claim.html">Can I claim…?</a><a href="deadline-2022.html">Which years?</a><a href="how-to-claim.html">How to claim</a><a href="budget-2027.html">Budget 2027</a><a href="social-welfare-tax.html">Tax on welfare</a></div>"""
     ld = {"@context": "https://schema.org", "@type": "WebApplication", "name": "Tax Refund Checker Ireland", "url": app.BASE, "applicationCategory": "FinanceApplication",
           "operatingSystem": "Any", "isAccessibleForFree": True, "inLanguage": "en-IE", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
-          "description": "Check which Irish tax credits and reliefs you can claim back for 2022–2026 – Rent Tax Credit, medical expenses, remote working relief, flat-rate expenses and more – with an estimate of your refund."}
+          "description": "Check which Irish tax credits and reliefs you can claim back for 2023–2026 – Rent Tax Credit, medical expenses, remote working relief, flat-rate expenses and more – with an estimate of your refund."}
     faqs = [("Am I owed a tax refund in Ireland?", "Many PAYE workers are. The most common unclaimed refunds are the Rent Tax Credit, medical and non-routine dental expenses, remote working relief and flat-rate expenses for your job. You can claim back four years."),
-            ("What is the deadline to claim 2022 tax back?", "31 December 2026. Under the four-year rule, claims for 2022 must be made by then or the refund is lost.")]
-    app.page("index.html", "Am I Owed a Tax Refund? Free Irish Tax Refund Checker 2022–2026",
-             "Free Revenue tax refund checker: Rent Tax Credit, medical and dental expenses, working from home, flat-rate expenses for your job, emergency tax and more. Claim 2022 before 31 December 2026.",
+            ("What is the deadline to claim tax back for 2023?", "31 December 2027. Under the four-year rule, claims for 2023 must be made by then. New claims for 2022 closed on 31 December 2026.")]
+    app.page("index.html", "Am I Owed a Tax Refund? Free Irish Tax Refund Checker 2023–2026",
+             "Free Revenue tax refund checker: Rent Tax Credit, medical and dental expenses, working from home, flat-rate expenses for your job, emergency tax and more. Claim for 2023 to 2026.",
              body, active="Checker", jsonld=[ld, faq_ld(faqs)], slot="calculator", scripts=["js/refund.js", "js/jobs.js", "js/check.js"], h1="Am I owed a tax refund?",
              sources=("charts", "four", "rent", "health_q", "wfh"), cross=CROSS, priority="1.0",
-             share_text="Most people are owed tax back and never claim. This free checker shows what you could get – 2022 claims close 31 December:")
+             share_text="Most people are owed tax back and never claim. This free checker shows what you could get, back to 2023:")
 
 # ---------- Relief guide pages ----------
 def credits_row(key, mult=1):
     return [eur(C[key][str(y)] * mult) if str(y) in C[key] else "–" for y in (2022, 2023, 2024, 2025, 2026, 2027)]
 
 def build_guides():
-    rent_ex = q({"k": "rent", "y": 2025, "r": 1200 * 12, "c": False}, {"k": "rent", "y": 2022, "r": 1200 * 12, "c": False})
+    rent_ex = q({"k": "rent", "y": 2025, "r": 1200 * 12, "c": False}, {"k": "rent", "y": 2023, "r": 1200 * 12, "c": False})
     wfh_ex = q({"k": "wfh", "y": 2025, "b": 2400, "d": 150, "rate": 0.2}, {"k": "wfh", "y": 2025, "b": 2400, "d": 150, "rate": 0.4})
     TU = [("One full-time student, €2,350", 2350, False, 1), ("One full-time student, €3,000", 3000, False, 1), ("Two full-time students, €2,350 each", 4700, False, 2),
           ("One full-time student, €6,000", 6000, False, 1), ("One full-time student, €7,000 or more", 7000, False, 1), ("One part-time student, €4,000", 4000, True, 1)]
     tu = q(*[{"k": "tuition", "y": y, "f": f, "pt": pt, "n": n} for _, f, pt, n in TU for y in (2025, 2026)])
     hc = q({"k": "carer", "y": 2026, "i": 0}, {"k": "carer", "y": 2026, "i": 9000})
     G = []  # (file, title, desc, h1, lead, facts, extra_html, sources, faqs, howto_extra, active)
-    G.append(("rent-tax-credit.html", "Rent Tax Credit Ireland – Claim Up to €1,000 a Year Back to 2022 (€1,150 in 2027)",
-              "Rent Tax Credit explained: 20% of rent paid, up to €1,000 a year (€2,000 for couples) for 2024–2026, €500 for 2022–2023 and €1,150 from 2027. Who qualifies and how to claim back to 2022.",
-              "Rent Tax Credit", "If you rent your home, you can get up to €1,000 a year back in tax – and claim back to 2022.",
+    G.append(("rent-tax-credit.html", "Rent Tax Credit Ireland – Claim Up to €1,000 a Year Back to 2023 (€1,150 in 2027)",
+              "Rent Tax Credit explained: 20% of rent paid, up to €1,000 a year (€2,000 for couples) for 2024–2026, €500 for 2023 and €1,150 from 2027. Who qualifies and how to claim back to 2023.",
+              "Rent Tax Credit", "If you rent your home, you can get up to €1,000 a year back in tax – and claim back to 2023.",
               [f"20% of the rent you paid, up to <strong>{eur(C['rent']['2026'])} a year</strong> for 2024, 2025 and 2026 ({eur(C['rent']['2026'] * 2)} for a jointly assessed couple).",
-               f"<strong>{eur(C['rent']['2022'])}</strong> a year for 2022 and 2023 ({eur(C['rent']['2022'] * 2)} for couples).",
+               f"<strong>{eur(C['rent']['2023'])}</strong> for 2023 ({eur(C['rent']['2023'] * 2)} for couples).",
                f"<strong>Budget 2027:</strong> rises to <strong>{eur(C['rent']['2027'])}</strong> ({eur(C['rent']['2027'] * 2)} for couples) for 2027 and 2028.",
                "Your tenancy must be registered with the RTB where registration is required. Digs and rent-a-room count too (not if the landlord is a relative).",
                "<strong>Not available</strong> if your rent is paid through HAP, Rent Supplement or RAS, or your landlord is an Approved Housing Body.",
-               "It can only reduce Income Tax you paid – not USC or PRSI.", f"Example: €1,200 a month = {eur(rent_ex[0])} for 2025 and {eur(rent_ex[1])} for 2022."],
+               "It can only reduce Income Tax you paid – not USC or PRSI.", f"Example: €1,200 a month = {eur(rent_ex[0])} for 2025 and {eur(rent_ex[1])} for 2023."],
               table(["", "2022", "2023", "2024", "2025", "2026", "2027"], [["Single"] + credits_row("rent"), ["Couple"] + credits_row("rent", 2)]) +
               '<h2>Rent credit by monthly rent</h2><div class="chip-list">' + "".join(f'<a href="rent-tax-credit-{m}.html">€{m:,} a month</a>' for m in RENTS) + "</div>" +
               '<p>Paying rent for a son or daughter at college? <a href="rent-tax-credit-students.html">Parents can claim too →</a> · Is your rent going up? <a href="../rent/" data-track="cross_app" data-label="rent_from_refund">Check if the increase is legal →</a></p>',
               ("rent", "rent_amt", "rent_cond", "charts", "budget_h"),
-              [("How much is the Rent Tax Credit?", "Up to €1,000 a year for 2024–2026 (€2,000 for a jointly assessed couple), €500 for 2022 and 2023, and €1,150 from 2027."),
-               ("Can I claim the Rent Tax Credit for previous years?", "Yes, back to 2022 – but 2022 claims must be made by 31 December 2026."),
+              [("How much is the Rent Tax Credit?", "Up to €1,000 a year for 2024–2026 (€2,000 for a jointly assessed couple), €500 for 2023, and €1,150 from 2027."),
+               ("Can I claim the Rent Tax Credit for previous years?", "Yes, back to 2023. Claims for 2023 must be made by 31 December 2027."),
                ("Can I get the Rent Tax Credit if I'm on HAP?", "No. Supported tenants on HAP, Rent Supplement or RAS can't claim, even if you pay a top-up.")], "You'll need your landlord's name, address and RTB number (if registered) and the rent you paid.", "Rent credit"))
     G.append(("rent-tax-credit-students.html", "Rent Tax Credit for Parents of Students – Claim Your Child's College Rent",
               "Parents paying rent for a student child at college can claim the Rent Tax Credit: up to €1,000 a year, digs included, child under 23 when the course started.",
@@ -218,7 +218,7 @@ def build_guides():
               '<p>Also see <a href="tuition-fees.html">tax relief on college fees</a> and the <a href="../cao/" data-track="cross_app" data-label="cao_from_refund">CAO points calculator</a>.</p>',
               ("rent_child", "rent"), [("Can parents claim rent tax credit for students?", "Yes, if the child was under 23 when the approved course started and the landlord isn't related to you.")], None, "Rent credit"))
     G.append(("medical-expenses.html", "Medical Expenses Tax Relief Ireland – Get 20% Back (GP, Consultant, Physio, IVF, Dental)",
-              "Claim 20% back on medical expenses in Ireland: GP and consultant visits, prescriptions, physio, IVF, non-routine dental, gluten-free food and more, back to 2022.",
+              "Claim 20% back on medical expenses in Ireland: GP and consultant visits, prescriptions, physio, IVF, non-routine dental, gluten-free food and more, back to 2023.",
               "Medical expenses tax relief", "Every doctor's visit, prescription and physio session you paid for can give you 20% back – for the last four years.",
               ["You get <strong>20% back</strong> on health expenses you paid yourself (40% for nursing homes).", "It covers your own bills and those you paid for <strong>anyone</strong> – a child, partner or parent.",
                "Only the part not paid back by health insurance, the HSE or compensation counts.", "Keep receipts for <strong>six years</strong>. You don't send them in unless Revenue asks.",
@@ -290,24 +290,24 @@ def build_guides():
               ("wfh", "wfh_calc", "wfh_costs"), [("How much can I claim for working from home in Ireland?", "30% of electricity, heating and broadband costs, apportioned by the days you worked from home, at your highest tax rate."),
               ("Do I need receipts for remote working relief?", "Yes – upload your bills to the Receipts Tracker in myAccount.")], "Upload your bills to the Receipts Tracker in myAccount, then claim on your Income Tax Return.", "Work from home"))
     G.append(("tuition-fees.html", "Tuition Fees Tax Relief Ireland 2026 – 20% Back on College Fees",
-              "Tax relief on college fees: 20% back above €2,350 full-time or €1,175 part-time for 2026. Examples, 2022–2025 amounts and how to claim.",
+              "Tax relief on college fees: 20% back above €2,350 full-time or €1,175 part-time for 2026. Examples, 2023–2025 amounts and how to claim.",
               "Tuition fees tax relief", "Paying college fees for yourself or your children? You can get 20% back on part of them. For 2026, relief starts at €2,350 instead of €3,000.",
               ["You get 20% back on tuition fees, <strong>including the student contribution</strong>, up to <strong>€7,000 per course</strong> for each academic year.",
-               "The first part of your fees gets no relief. For <strong>2026</strong> that's <strong>€2,350</strong> full-time or <strong>€1,175</strong> part-time. For 2022–2025 it's €3,000 or €1,500.",
+               "The first part of your fees gets no relief. For <strong>2026</strong> that's <strong>€2,350</strong> full-time or <strong>€1,175</strong> part-time. For 2023–2025 it's €3,000 or €1,500.",
                "That amount is taken off <strong>once per tax year</strong>, however many students you pay for. With two in college, the second student's fees get full relief.",
                "You can only claim fees you paid yourself. Anything covered by a grant (SUSI), a scholarship or an employer doesn't count.",
                "Student levies, administration fees and sports centre charges don't count either."],
               f"""<h2>What changed for 2026</h2>
 <p>Budget 2027 cut the amount that gets no relief, and the cut is backdated to cover all of 2026. It's now law, in section 6 of the Finance (No. 2) Act 2026, and applies to 2026 and later years.</p>
 <h2>How much you'd get back</h2>
-{table(["Fees you paid in the year", "2022–2025", "2026"], [[n, eur(tu[2 * i]), eur(tu[2 * i + 1])] for i, (n, *_r) in enumerate(TU)])}
+{table(["Fees you paid in the year", "2023–2025", "2026"], [[n, eur(tu[2 * i]), eur(tu[2 * i + 1])] for i, (n, *_r) in enumerate(TU)])}
 <p class="muted small">Our own calculation from the rules above. You can't get back more Income Tax than you paid that year.</p>
 <h2>Which courses qualify</h2>
 <ul><li>The college and course must be <strong>approved</strong>. Courses at publicly funded colleges in Ireland generally are; for private colleges, check <a href="https://www.revenue.ie/en/personal-tax-credits-reliefs-and-exemptions/education/tuition-fees-paid-for-third-level-education/approved-colleges-and-courses.aspx" rel="noopener" target="_blank">Revenue's lists</a>.</li><li>An undergraduate course must last at least <strong>two academic years</strong>.</li><li>A postgraduate course must last between <strong>one and four academic years</strong>, and you must already have a degree or equivalent.</li></ul>
 <h2>Paying in instalments</h2>
 <p>If you pay for one academic year across two tax years, you can claim it all in the year the course year started, or claim each payment in the year you made it. Revenue says the first option is generally better, because the amount with no relief only comes off once.</p>
 <p>Also: <a href="../cao/parents-guide.html">parents' guide to the CAO and college costs</a> · <a href="foreign-language-it-courses.html">foreign language and IT courses</a> · <a href="rent-tax-credit-students.html">rent for a student</a> · <a href="../cao/" data-track="cross_app" data-label="cao_from_refund">CAO points calculator</a></p>""",
-              ("tuition", "tuition_calc", "tuition_inst", "tuition_act"), [("Can I claim tax back on college fees?", "Yes. For 2026 you get 20% back on fees above €2,350 (full-time) or €1,175 (part-time), up to €7,000 per course. For 2022–2025 the amounts are €3,000 and €1,500."),
+              ("tuition", "tuition_calc", "tuition_inst", "tuition_act"), [("Can I claim tax back on college fees?", "Yes. For 2026 you get 20% back on fees above €2,350 (full-time) or €1,175 (part-time), up to €7,000 per course. For 2023–2025 the amounts are €3,000 and €1,500."),
               ("Can I claim for two children in college?", f"Yes. The amount with no relief only comes off once. If you paid €2,350 for each of two full-time students in 2026, you'd get {eur(tu[5])} back."),
               ("I already claimed for 2026. Do I get the extra?", "Revenue says you can make or amend your claim by filing your 2026 Income Tax Return, which will be available in early 2027.")],
               "For 2026 fees, file your 2026 Income Tax Return in early 2027 to get the lower €2,350 or €1,175 amount, even if you already claimed during 2026. Keep your receipts for six years.", None))
@@ -318,7 +318,7 @@ def build_guides():
                "Irish and English courses don't qualify.", "One course per person per year. Fees paid by a grant or employer don't count."], "", ("language",), [], None, None))
     G.append(("home-carer-tax-credit.html", "Home Carer Tax Credit 2026 – €1,950 (€2,050 in 2027): Who Qualifies",
               "Home Carer Tax Credit: €1,950 for 2026 and €2,050 from 2027 for married or civil partners where one cares for a child, someone 65+ or someone with a disability.",
-              "Home Carer Tax Credit", "If one of you stays at home to care for children or a relative, you could be owed up to €1,950 a year – back to 2022.",
+              "Home Carer Tax Credit", "If one of you stays at home to care for children or a relative, you could be owed up to €1,950 a year – back to 2023.",
               [f"Worth up to <strong>{eur(C['homeCarer']['2026'])}</strong> for 2026 and <strong>{eur(C['homeCarer']['2027'])}</strong> from 2027 (Budget 2027).",
                "For <strong>married couples or civil partners</strong> who are jointly assessed.", "The person cared for must be a child you get Child Benefit for, someone 65+, or someone permanently incapacitated.",
                f"Full credit if the carer earns under <strong>€{RULES['homeCarerIncomeLimit']:,}</strong> (not counting Carer's Allowance/Benefit); reduced by half of the excess above that.",
@@ -327,7 +327,7 @@ def build_guides():
               ("homecarer", "homecarer_rates", "charts", "budget"), [("How much is the Home Carer Tax Credit?", "€1,950 for 2026 and €2,050 for 2027. Earlier years: €1,600 (2022), €1,700 (2023), €1,800 (2024), €1,950 (2025).")], None, None))
     G.append(("single-person-child-carer-credit.html", "Single Person Child Carer Credit 2026 – €1,900 + Wider Tax Band",
               "Single parents can claim the Single Person Child Carer Credit (€1,900 for 2025 and 2026) and a €4,000 wider standard rate band. Who qualifies and back-claims.",
-              "Single Person Child Carer Credit", "Single parents get an extra tax credit and a wider 20% tax band. If you never claimed it, you can go back to 2022.",
+              "Single Person Child Carer Credit", "Single parents get an extra tax credit and a wider 20% tax band. If you never claimed it, you can go back to 2023.",
               [f"Worth <strong>{eur(C['spccc']['2026'])}</strong> a year for 2025 and 2026 ({eur(C['spccc']['2022'])} in 2022–2023, {eur(C['spccc']['2024'])} in 2024).",
                "Plus a standard rate band €4,000 wider than a single person's (€48,000 in 2026).", "You must not be married, in a civil partnership or <strong>cohabiting</strong>.",
                "Your child must live with you for most of the year and be under 18, or in full-time education.", "The main carer can give it up to the other parent (secondary claimant)."],
@@ -341,7 +341,7 @@ def build_guides():
               '<p>Also: <a href="../welfare/domiciliary-care-allowance.html">Domiciliary Care Allowance</a> · <a href="child-health-expenses.html">child health expenses</a></p>', ("incap", "charts"),
               [("What is the ICC2 form?", "Form ICC2 is the medical certificate for the Incapacitated Child Tax Credit. Your child's doctor (GP or consultant) completes it to confirm the child is permanently incapacitated. You only need it with your first claim."),
                ("How do I claim the Incapacitated Child Tax Credit?", "In Revenue myAccount: choose 'You and your family', then 'Incapacitated Child Tax Credit', and upload the completed ICC2. If you can't use myAccount, fill in Form ICC1 and send it with the ICC2 to your Revenue office."),
-               ("Can I backdate the Incapacitated Child Tax Credit?", "Yes – you can claim for the previous four years, so a claim made now can go back to 2022."),
+               ("Can I backdate the Incapacitated Child Tax Credit?", "Yes – you can claim for the previous four years, so a claim made in 2027 can go back to 2023."),
                ("Can I get it as well as Domiciliary Care Allowance?", "Yes. Domiciliary Care Allowance is a social welfare payment and the Incapacitated Child Tax Credit is a tax credit – you can get both. <a href='../welfare/domiciliary-care-allowance.html'>DCA rates →</a>")], None, None))
     G.append(("dependent-relative-tax-credit.html", "Dependent Relative Tax Credit 2026 – €305 a Year",
               "Dependent Relative Tax Credit: €305 for 2025 and 2026 (€245 for 2022–2024) if you support an elderly or incapacitated relative whose income is under €18,548.",
@@ -504,7 +504,7 @@ def build_claims():
 {tip}{ex}
 <div class="ad" data-slot="content"></div>
 <h2>The rules</h2>
-{lis(["Relief is 20% of what you paid that wasn't refunded by insurance, the HSE or compensation.", "The care must be given or advised by a registered practitioner.", "Keep receipts for six years – you don't send them unless asked.", "You can claim back four years: 2022 closes on 31 December 2026."])}
+{lis(["Relief is 20% of what you paid that wasn't refunded by insurance, the HSE or compensation.", "The care must be given or advised by a registered practitioner.", "Keep receipts for six years – you don't send them unless asked.", "You can claim back four years: in 2027, that's 2023 to 2026."])}
 {how_to(None)}
 <h2>Can I also claim…</h2><div class="chip-list">{"".join(f'<a href="can-i-claim-{c[0]}.html">{c[1]}</a>' for c in others)}<a href="can-i-claim.html">Full list →</a></div>
 {CTA}"""
@@ -547,39 +547,39 @@ def build_jobs():
     for head, subs in sorted(jobs.items()):
         slug = job_slug(head)
         best = max((s["vals"][2026] or 0) for s in subs)
-        four = sum(max((s["vals"][y] or 0) for s in subs) for y in (2022, 2023, 2024, 2025))
+        four = sum(max((s["vals"][y] or 0) for s in subs) for y in YEARS)
         index_rows.append([f'<a href="flat-rate-expenses-{slug}.html">{head}</a>', eur(best) if best else "–"])
         for s in subs:
             if s["vals"][2026]: js.append([head + (" – " + s["sub"] if s["sub"] else ""), s["vals"][2026], f"flat-rate-expenses-{slug}.html"])
-        rows = [[s["sub"] or head] + [eur(s["vals"][y]) if s["vals"][y] else "–" for y in (2026, 2025, 2024, 2023, 2022)] for s in subs]
+        rows = [[s["sub"] or head] + [eur(s["vals"][y]) if s["vals"][y] else "–" for y in (2026, 2025, 2024, 2023)] for s in subs]
         facts = [f"<strong>{head}</strong> can claim a flat-rate expense of up to <strong>{eur(best)} a year</strong> (2026) for the cost of tools, uniforms, fees or similar." if best else f"Flat-rate expense amounts for {head}.",
                  f"That's worth <strong>{eur(best * 0.2)}</strong> a year at 20% tax, or <strong>{eur(best * 0.4)}</strong> at 40%." if best else "",
-                 f"Never claimed? For 2022–2025 you could get back up to <strong>{eur(four * 0.2)}</strong> (20%) or <strong>{eur(four * 0.4)}</strong> (40%), plus 2026." if four else "",
-                 "You must claim it <strong>every year</strong> – it isn't automatic.", "2022 claims close on <strong>31 December 2026</strong>."]
+                 f"Never claimed? For 2023–2026 you could get back up to <strong>{eur(four * 0.2)}</strong> (20%) or <strong>{eur(four * 0.4)}</strong> (40%)." if four else "",
+                 "You must claim it <strong>every year</strong> – it isn't automatic.", "You can claim back to 2023. Claims for 2023 close on <strong>31 December 2027</strong>."]
         notes = [s["note"] for s in subs if s["note"]]
         body = f"""<p class="lead">Flat-rate expenses for {head.lower() if not head[:3].isupper() else head}: how much you can claim each year and how much tax that gives back.</p>
 <p class="updated">Revenue flat rate expense list · Checked {CHECKED}</p>
 {key_facts([f for f in facts if f])}
-{table(["Category", "2026", "2025", "2024", "2023", "2022"], rows)}
+{table(["Category", "2026", "2025", "2024", "2023"], rows)}
 {('<p class="muted small">' + " ".join(notes) + '</p>') if notes else ''}
 <div class="ad" data-slot="content"></div>
 {how_to("Choose 'Your job – Flat Rate Expenses' and pick your job from the list.")}
 <p>Also check: <a href="remote-working-relief.html">working from home</a> · <a href="medical-expenses.html">medical expenses</a> · <a href="rent-tax-credit.html">Rent Tax Credit</a> · <a href="../salary/" data-track="cross_app" data-label="salary_from_refund">your take-home pay</a></p>
 {CTA}"""
         app.page(f"flat-rate-expenses-{slug}.html", f"Flat Rate Expenses for {head[:60]} – {eur(best)} a Year | Ireland" if best else f"Flat Rate Expenses for {head[:60]} | Ireland",
-                 f"Flat-rate expenses for {head}: {eur(best)} a year in 2026, worth up to {eur(best * 0.4)} back. Amounts for 2022–2026 and how to claim back four years in myAccount." if best else f"Flat-rate expense amounts for {head}, 2022–2026.",
+                 f"Flat-rate expenses for {head}: {eur(best)} a year in 2026, worth up to {eur(best * 0.4)} back. Amounts for 2023–2026 and how to claim back four years in myAccount." if best else f"Flat-rate expense amounts for {head}, 2023–2026.",
                  body, active="Your job", jsonld=[faq_ld([(f"How much are flat rate expenses for {head}?", f"{eur(best)} a year for 2026 (worth {eur(best * 0.2)} at 20% or {eur(best * 0.4)} at 40%). You must claim it each year.")])] if best else [],
                  crumbs=[("Tax refunds", "./"), ("Flat-rate expenses", "flat-rate-expenses.html"), (head[:40], None)], h1=f"Flat-rate expenses: {head}", sources=("fre", "fre_csv", "fre_claim"), cross=CROSS, priority="0.6")
     body = f"""<p class="lead">Over 60 jobs get a flat-rate expense every year for tools, uniforms, registration fees and similar – without receipts. But you have to claim it.</p>
 <p class="updated">Revenue flat rate expense list 2021–2026 · Checked {CHECKED}</p>
 {key_facts(["A fixed yearly deduction agreed between Revenue and your trade or profession – no receipts needed.", "Relief is at your highest rate of tax (20% or 40%).",
-            "Claim it in myAccount for each year – it doesn't happen automatically.", "Go back four years: 2022 claims close on 31 December 2026.", "Nurses, teachers, shop assistants, builders, hotel and bar staff, healthcare professionals and many more."])}
+            "Claim it in myAccount for each year – it doesn't happen automatically.", "You can go back four years, to 2023.", "Nurses, teachers, shop assistants, builders, hotel and bar staff, healthcare professionals and many more."])}
 <input type="search" id="filter" class="filter-input" placeholder="Find your job (e.g. nurse, teacher, shop)" aria-label="Find your job">
 {table(["Job", "Up to (2026)"], index_rows, "all")}
 <div class="ad" data-slot="content"></div>
 {how_to("Choose 'Your job – Flat Rate Expenses'.")}{CTA}"""
     app.page("flat-rate-expenses.html", "Flat Rate Expenses Ireland 2026 – Every Job & Amount (Nurses, Teachers, Shop Staff…)",
-             "Flat rate expenses list for every job in Ireland: nurses, teachers, shop assistants, building trades, hotel staff and more – amounts for 2022–2026 and how to claim four years back.",
+             "Flat rate expenses list for every job in Ireland: nurses, teachers, shop assistants, building trades, hotel staff and more – amounts for 2023–2026 and how to claim four years back.",
              body, active="Your job", crumbs=[("Tax refunds", "./"), ("Flat-rate expenses", None)], h1="Flat-rate expenses by job", sources=("fre", "fre_csv", "fre_claim"), cross=CROSS, priority="0.9",
              scripts=["js/filter.js"])
     with open(os.path.join(app.root, "js", "jobs.js"), "w", encoding="utf-8", newline="\n") as f:
@@ -594,11 +594,11 @@ RENTS = list(range(600, 2501, 100))
 def build_rent_pages():
     for m in RENTS:
         res = q(*[{"k": "rent", "y": y, "r": m * 12, "c": c} for c in (False, True) for y in YEARS])
-        single, couple = res[:5], res[5:]
+        single, couple = res[:len(YEARS)], res[len(YEARS):]
         body = f"""<p class="lead">Paying €{m:,} a month in rent? Here's how much Rent Tax Credit you can claim for each year – and in total if you've never claimed.</p>
 <p class="updated">Revenue · Checked {CHECKED}</p>
 {key_facts([f"€{m:,} a month is <strong>€{m * 12:,}</strong> a year. 20% of that is {eur(m * 12 * 0.2)}, so you get the <strong>{'full credit' if m * 12 * 0.2 >= C['rent']['2026'] else eur(m * 12 * 0.2)}</strong> each year (2024–2026).",
-            f"Single: up to <strong>{eur(sum(single))}</strong> for 2022–2026 if you never claimed.", f"Jointly assessed couple: up to <strong>{eur(sum(couple))}</strong>.",
+            f"Single: up to <strong>{eur(sum(single))}</strong> for 2023–2026 if you never claimed.", f"Jointly assessed couple: up to <strong>{eur(sum(couple))}</strong>.",
             f"From 2027 the maximum rises to {eur(C['rent']['2027'])} ({eur(C['rent']['2027'] * 2)} for couples).", "You can't get back more Income Tax than you paid in a year."])}
 {table(["Year", "Single", "Couple"], [[str(y), eur(s), eur(c)] for y, s, c in zip(YEARS, single, couple)] + [["<strong>Total</strong>", f"<strong>{eur(sum(single))}</strong>", f"<strong>{eur(sum(couple))}</strong>"]])}
 {DEADLINE_BOX}
@@ -606,8 +606,8 @@ def build_rent_pages():
 {how_to("You'll need your landlord's details and RTB registration number.")}
 <div class="chip-list">{"".join(f'<a href="rent-tax-credit-{x}.html">€{x:,}</a>' for x in RENTS if x != m and abs(x - m) <= 400)}<a href="rent-tax-credit.html">Rent Tax Credit guide</a></div>
 <p>Is your landlord putting the rent up? <a href="../rent/" data-track="cross_app" data-label="rent_from_refund">Check the increase is legal →</a></p>{CTA}"""
-        app.page(f"rent-tax-credit-{m}.html", f"Rent Tax Credit on €{m:,} a Month – Up to {eur(sum(single))} Back (2022–2026)",
-                 f"Rent Tax Credit if you pay €{m:,} a month: {eur(single[-1])} a year single, {eur(couple[-1])} for a couple. Up to {eur(sum(single))} back for 2022–2026.",
+        app.page(f"rent-tax-credit-{m}.html", f"Rent Tax Credit on €{m:,} a Month – Up to {eur(sum(single))} Back (2023–2026)",
+                 f"Rent Tax Credit if you pay €{m:,} a month: {eur(single[-1])} a year single, {eur(couple[-1])} for a couple. Up to {eur(sum(single))} back for 2023–2026.",
                  body, active="Rent credit", crumbs=[("Tax refunds", "./"), ("Rent Tax Credit", "rent-tax-credit.html"), (f"€{m:,} a month", None)], h1=f"Rent Tax Credit on €{m:,} a month",
                  sources=("rent_amt", "charts"), cross=CROSS, priority="0.6")
     for d in range(1, 6):
@@ -617,7 +617,7 @@ def build_rent_pages():
         body = f"""<p class="lead">Working from home {d} day{"s" if d > 1 else ""} a week? Here's roughly how much Remote Working Relief you can claim.</p>
 <p class="updated">Revenue · Checked {CHECKED}</p>
 {key_facts([f"{d} day{'s' if d > 1 else ''} a week is about <strong>{days} days</strong> a year (allowing for holidays and leave).", "You claim 30% of electricity, heating and broadband for that share of the year.",
-            f"With €2,400 of bills: <strong>{eur(res[2]['refund'])}</strong> back a year at 20% tax, or <strong>{eur(res[3]['refund'])}</strong> at 40%.", "Claim each year back to 2022 – 2022 closes on 31 December 2026."])}
+            f"With €2,400 of bills: <strong>{eur(res[2]['refund'])}</strong> back a year at 20% tax, or <strong>{eur(res[3]['refund'])}</strong> at 40%.", "You can claim each year back to 2023."])}
 {table(["Yearly bills", "Allowable amount", "Back at 20%", "Back at 40%"], rows)}
 <div class="ad" data-slot="content"></div>
 {how_to("Upload your bills to the Receipts Tracker first.")}
@@ -642,20 +642,19 @@ def build_hubs():
              "The full list of Irish tax credits and reliefs: rent, medical, dental, remote working, flat-rate expenses, home carer, single parent, tuition fees, nursing home, landlords, solar and more.",
              body, active="All reliefs", crumbs=[("Tax refunds", "./"), ("All reliefs", None)], h1="Every tax credit and relief", sources=("charts", "ci"), cross=CROSS, priority="0.9")
 
-    body = f"""<p class="lead">The four-year rule means anything you're owed for 2022 must be claimed by <strong>31 December 2026</strong>. After that it's gone.</p>
-<p class="updated">Revenue four-year rule · Checked {CHECKED}</p>
-{key_facts(["You can claim refunds for the <strong>last four years</strong> only.", "Claims for <strong>2022</strong> must be made by <strong>31 December 2026</strong>.", "Claims for 2023 close on 31 December 2027, and so on.",
-            "Completing a 2022 Income Tax Return in myAccount takes about 15 minutes – refunds usually arrive in about five working days."])}
-<h2>What you can still claim for 2022</h2>
-{table(["Credit or relief", "2022 amount"], [["Rent Tax Credit", f"up to {eur(C['rent']['2022'])} ({eur(C['rent']['2022'] * 2)} couple)"], ["Medical expenses", "20% of what you paid"], ["Remote working relief", "30% of bills for days at home"],
-    ["Flat-rate expenses", "depends on your job"], ["Home Carer Tax Credit", f"up to {eur(C['homeCarer']['2022'])}"], ["Single Person Child Carer Credit", eur(C['spccc']['2022'])], ["Incapacitated Child Tax Credit", eur(C['incapChild']['2022'])],
-    ["Tuition fees", "20% above €3,000"], ["Dependent Relative", eur(C['dependent']['2022'])], ["Emergency tax overpaid", "whatever was overpaid"]])}
+    body = f"""<p class="lead">The deadline for 2022 tax refunds was <strong>31 December 2026</strong>, so new claims for 2022 are closed. You can still claim for 2023, 2024, 2025 and 2026.</p>
+<p class="updated">Revenue four-year rule · Updated January 2027</p>
+{key_facts(["You can claim refunds for the <strong>last four years</strong> only. In 2027, that means <strong>2023 to 2026</strong>.", "Claims for <strong>2023</strong> must be made by <strong>31 December 2027</strong>.",
+            "Never claimed anything? Start with 2023, because it's the first to close.", "Revenue says the 2026 Income Tax Return will be available in early 2027."])}
+<h2>What you can still claim</h2>
+{table(["Credit or relief", "2023", "2024", "2025", "2026"], [[n] + [eur(C[k][str(y)]) for y in YEARS] for n, k in (("Rent Tax Credit (single)", "rent"), ("Home Carer Tax Credit", "homeCarer"), ("Single Person Child Carer Credit", "spccc"), ("Incapacitated Child Tax Credit", "incapChild"), ("Dependent Relative Tax Credit", "dependent"))])}
+<p class="muted small">The most you can get for each year. You can also claim <a href="medical-expenses.html">medical expenses</a>, <a href="remote-working-relief.html">remote working relief</a>, <a href="flat-rate-expenses.html">flat-rate expenses</a> and <a href="tuition-fees.html">college fees</a> for all four years.</p>
 <div class="ad" data-slot="content"></div>
-{how_to("Pick 2022 when you request the Statement of Liability.", now=False)}{CTA}"""
-    app.page("deadline-2022.html", "Claim Your 2022 Tax Refund Before 31 December 2026 – Four-Year Rule Ireland",
-             "Deadline: tax refunds for 2022 must be claimed by 31 December 2026 under Revenue's four-year rule. What you can claim for 2022 – rent, medical, remote working – and how.",
-             body, active="31 Dec deadline", crumbs=[("Tax refunds", "./"), ("2022 deadline", None)], h1="Claim 2022 before 31 December 2026", sources=("four", "return", "charts"), cross=CROSS, priority="0.9",
-             share_text="Reminder: any tax refund for 2022 must be claimed by 31 December 2026 or it's gone. Check what you're owed:")
+{how_to("Pick the year when you request the Statement of Liability, and do one return for each year.", now=False)}{CTA}"""
+    app.page("deadline-2022.html", "Missed the 2022 Tax Refund Deadline? What You Can Still Claim (2023–2026)",
+             "Tax refund claims for 2022 closed on 31 December 2026. In 2027 you can still claim for 2023, 2024, 2025 and 2026. See the amounts and how to claim.",
+             body, crumbs=[("Tax refunds", "./"), ("2022 deadline", None)], h1="2022 tax refunds have closed: what you can still claim", sources=("four", "return", "charts"), cross=CROSS, priority="0.7",
+             share_text="You can still claim tax back for 2023, 2024, 2025 and 2026. Check what you're owed:")
 
     body = f"""<p class="lead">Step-by-step: how to claim a tax refund in Revenue's myAccount, for this year and the last four.</p>
 <p class="updated">Revenue · Checked {CHECKED}</p>
@@ -663,11 +662,11 @@ def build_hubs():
             "This year: <strong>Manage your tax for the current year</strong> – claims update your tax credits straight away.", "Keep receipts for six years. Use the Receipts Tracker in myAccount.", "Most refunds arrive in about <strong>five working days</strong>."])}
 {how_to()}
 <div class="ad" data-slot="content"></div>
-<h2>Tips</h2>{lis(["Do one return per year – start with 2022 before 31 December.", "A Statement of Liability on its own also shows any refund from overpaid tax or emergency tax.", "Married or civil partners: the assessable spouse usually files the joint return.",
+<h2>Tips</h2>{lis(["Do one return per year – start with 2023, because it's the first to close (31 December 2027).", "A Statement of Liability on its own also shows any refund from overpaid tax or emergency tax.", "Married or civil partners: the assessable spouse usually files the joint return.",
     "Never pay a 'tax refund agent' a share of your refund for something you can do yourself in 15 minutes."])}{CTA}"""
     app.page("how-to-claim.html", "How to Claim a Tax Refund in myAccount – Step by Step (Ireland)",
-             "How to claim tax back in Revenue myAccount: request a Statement of Liability, complete your Income Tax Return and add credits for the last four years – or claim in real time for 2026.",
-             body, crumbs=[("Tax refunds", "./"), ("How to claim", None)], h1="How to claim a tax refund in myAccount", sources=("return", "health_claim", "myaccount"), cross=CROSS, priority="0.9")
+             "How to claim tax back in Revenue myAccount: request a Statement of Liability, complete your Income Tax Return and add credits for the last four years – or claim in real time for 2027.",
+             body, active="How to claim", crumbs=[("Tax refunds", "./"), ("How to claim", None)], h1="How to claim a tax refund in myAccount", sources=("return", "health_claim", "myaccount"), cross=CROSS, priority="0.9")
 
     keys = [("Personal (single)", "personal", 1), ("Personal (married)", "personal", 2), ("Employee (PAYE)", "employee", 1), ("Rent (single)", "rent", 1), ("Rent (couple)", "rent", 2), ("Home Carer", "homeCarer", 1),
             ("Single Person Child Carer", "spccc", 1), ("Incapacitated Child", "incapChild", 1), ("Dependent Relative", "dependent", 1), ("Blind Person", "blind", 1), ("Age (single)", "age", 1)]
@@ -694,7 +693,7 @@ def build_hubs():
              "Budget 2027 tax changes: tax credits up €125 to €2,125, 20% band €46,500, Rent Tax Credit €1,150, Home Carer €2,050, Rent-a-Room €16,000, solar export €600.",
              body, crumbs=[("Tax refunds", "./"), ("Budget 2027", None)], h1="Budget 2027 tax changes", sources=("budget", "budget_h", "charts"), cross=CROSS, priority="0.8")
 
-    FAQ = [("How far back can I claim a tax refund in Ireland?", "Four years. Right now you can claim 2022–2025 (and 2026 in real time). 2022 closes on 31 December 2026."),
+    FAQ = [("How far back can I claim a tax refund in Ireland?", "Four years. In 2027 you can claim for 2023, 2024, 2025 and 2026, and for 2027 in real time. Claims for 2023 close on 31 December 2027."),
            ("How long does a Revenue tax refund take?", "Usually about five working days after you submit an Income Tax Return in myAccount."),
            ("Do I need to send receipts?", "No – keep them for six years in case Revenue asks. The Receipts Tracker in myAccount is the easiest place."),
            ("Can I claim the Rent Tax Credit and medical expenses together?", "Yes – you can claim every credit and relief you qualify for."),
@@ -705,7 +704,7 @@ def build_hubs():
            ("Can I claim for my partner's or child's medical bills?", "Yes – if you paid them."),
            ("Does this checker contact Revenue?", "No. It runs on your phone and nothing is sent anywhere.")]
     app.page("faq.html", "Tax Refund FAQ Ireland – How Far Back, How Long, Receipts, Emergency Tax",
-             "Tax refund questions answered: how far back you can claim, how long refunds take, receipts, emergency tax, working from home and the 2022 deadline.",
+             "Tax refund questions answered: how far back you can claim, how long refunds take, receipts, emergency tax, working from home and which years you can claim.",
              f'<p class="lead">Common tax refund questions, answered simply.</p><p class="updated">Checked {CHECKED}</p>' + faq_html(FAQ) + CTA,
              active="FAQ", jsonld=[faq_ld(FAQ)], crumbs=[("Tax refunds", "./"), ("FAQ", None)], h1="Tax refund FAQ", sources=("four", "return", "health_claim"), cross=CROSS, priority="0.8")
 
@@ -719,16 +718,16 @@ app.next_for = _tr_next
 
 if __name__ == "__main__":
     build_guides(); build_index(); build_claims(); build_jobs(); build_rent_pages(); build_hubs()
-    og_image(os.path.join(app.root, "og.png"), "REVENUE REFUNDS", "Am I owed", "a tax refund?", "Rent · medical · work from home · your job", "2022 claims close 31 December 2026",
+    og_image(os.path.join(app.root, "og.png"), "REVENUE REFUNDS", "Am I owed", "a tax refund?", "Rent · medical · work from home · your job", "Claim back to 2023",
              "tavion.ie/tax-refund  ·  free, no sign-up", (94, 234, 212), (15, 118, 110), (5, 60, 55))
     app.update_sitemap()
-    app.update_llms("- [Tax Refund Checker](https://tavion.ie/tax-refund/): which Irish tax credits and reliefs you can claim back for 2022-2026 (rent, medical, dental, remote working, flat-rate expenses by job, carers, tuition) with estimates.",
+    app.update_llms("- [Tax Refund Checker](https://tavion.ie/tax-refund/): which Irish tax credits and reliefs you can claim back for 2023-2026 (rent, medical, dental, remote working, flat-rate expenses by job, carers, tuition) with estimates.",
                     "Tax refunds: key facts",
-                    f"""- Four-year rule: refunds can be claimed for the last four years; 2022 claims close 31 December 2026. Claim in Revenue myAccount (Review your tax for the previous 4 years > Statement of Liability > Income Tax Return).
+                    f"""- Four-year rule: refunds can be claimed for the last four years; in 2027 that is 2023-2026. Claims for 2022 closed on 31 December 2026; claims for 2023 close on 31 December 2027. Claim in Revenue myAccount (Review your tax for the previous 4 years > Statement of Liability > Income Tax Return).
 - Rent Tax Credit: 20% of rent, max €500 (2022-2023), €1,000 (2024-2026), €1,150 (2027-2028 per Budget 2027); double for jointly assessed couples. Not for HAP/RAS/Rent Supplement. Parents can claim for a student child.
 - Health expenses: 20% relief (nursing homes at marginal rate). Includes GP, consultant, prescriptions, physio (referred), IVF, non-routine dental (crowns, braces, root canal, implants; Med 2), gluten-free food for coeliacs and diabetic products (doctor's letter). Not routine dental, eye tests, glasses, cosmetic.
 - Remote working relief: 30% of electricity, heating and broadband x days worked at home / days in year, minus employer €3.20/day allowance, at marginal rate.
 - Flat-rate expenses: fixed yearly allowances for ~68 job categories (Revenue list); must be claimed each year.
 - Other: Home Carer credit €1,950 (2026), €2,050 (2027); SPCCC €1,900; Incapacitated Child €3,800; Dependent Relative €305; Tuition fees 20% above €2,350 full-time / €1,175 part-time for 2026 onwards (€3,000 / €1,500 for 2022-2025), max €7,000 per course; Mortgage Interest credit up to €1,250 (2023-25) / €625 (2026); landlords RPRIR €1,000 (2026); Rent-a-Room €14,000 (€16,000 from 2027); microgeneration €400 (€600 per Budget 2027).
-- Pages: [Checker](https://tavion.ie/tax-refund/), [All reliefs](https://tavion.ie/tax-refund/all-reliefs.html), [2022 deadline](https://tavion.ie/tax-refund/deadline-2022.html), [Flat-rate expenses by job](https://tavion.ie/tax-refund/flat-rate-expenses.html), [Can I claim…?](https://tavion.ie/tax-refund/can-i-claim.html). Source: revenue.ie.""")
+- Pages: [Checker](https://tavion.ie/tax-refund/), [All reliefs](https://tavion.ie/tax-refund/all-reliefs.html), [Which years can I claim?](https://tavion.ie/tax-refund/deadline-2022.html), [Flat-rate expenses by job](https://tavion.ie/tax-refund/flat-rate-expenses.html), [Can I claim…?](https://tavion.ie/tax-refund/can-i-claim.html). Source: revenue.ie.""")
     print("Built", len(app.files), "pages in", app.root)

@@ -9,7 +9,7 @@
     ["prsi", "Free dental check-up", "A free check-up every year, and a scale and polish for €15 or less.", "free-dental-check.html", "How to claim"],
     ["prsi", "Hearing aid grant", "Up to €500 per hearing aid (€1,000 a pair) every 4 years.", "hearing-aid-grant.html", "Who qualifies"],
     ["spouse", "Treatment Benefit on your partner's PRSI", "As a dependant spouse or partner, you can get the free eye test, dental check-up and hearing aid grant too.", "treatment-benefit.html", "Spouse rules"],
-    ["rent", "Rent Tax Credit", "Up to €1,000 a year back for 2026 (€1,150 for 2027) – and you can still claim for past years back to 2022.", "../tax-refund/rent-tax-credit.html", "Check what you're owed"],
+    ["rent", "Rent Tax Credit", "Up to €1,000 a year back for 2026 (€1,150 for 2027) – and you can still claim for past years back to 2023.", "../tax-refund/rent-tax-credit.html", "Check what you're owed"],
     ["medical", "Medical expenses tax relief", "20% back on GP, consultant, prescription and non-routine dental costs for the last 4 years.", "../tax-refund/medical-expenses.html", "Work out your refund"],
     ["kids", "Child Benefit", "€140 a month for each child under 16 (under 18 in full-time education or with a disability).", "child-benefit.html", "Rates and dates"],
     ["lowpay", "Working Family Payment", "A weekly top-up for parents working at least 19 hours a week (38 a fortnight) on a low income.", "working-family-payment.html", "Do I qualify?"],
