@@ -837,7 +837,7 @@
   <url><loc>https://tavion.ie/cao/ck413-science-education-ucc.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ck504-nutritional-sciences-ucc.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ck505-food-science-ucc.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/ck600-engineering-ucc.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/ck600-engineering-ucc.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ck606-architecture-offered-jointly-by-ucc-and-mtu-ucc.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ck701-medicine-undergraduate-entry-ucc.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ck702-dentistry-ucc.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -921,7 +921,7 @@
   <url><loc>https://tavion.ie/cao/dc190-electronic-and-computer-engineering-dcu.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc193-mechatronic-engineering-dcu.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc194-mechanical-and-sustainability-engineering-dcu.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/dc195-mechanical-and-manufacturing-engineering-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/dc195-mechanical-and-manufacturing-engineering-dcu.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc197-biomedical-engineering-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc200-common-entry-into-engineering-undenominated-entry-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc202-sport-science-and-health-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -1182,7 +1182,7 @@
   <url><loc>https://tavion.ie/cao/lm114-music-media-and-performance-technology-ul.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/lm115-chemical-and-biochemical-engineering-ul.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/lm116-engineering-ul.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/lm118-electronic-and-computer-engineering-ul.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/lm118-electronic-and-computer-engineering-ul.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/lm121-computer-science-ul.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/lm123-biological-and-chemical-sciences-ul.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/lm124-mathematics-ul.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -1670,8 +1670,8 @@
   <url><loc>https://tavion.ie/cao/us946-business-studies-with-beauty-and-spa-management-tus.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us947-business-with-fashion-management-tus.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us950-nutrition-and-health-science-tus.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/us951-sports-science-with-exercise-physiology-tus.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/us953-business-studies-with-sports-management-tus.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/us951-sports-science-with-exercise-physiology-tus.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/us953-business-studies-with-sports-management-tus.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us954-sports-development-and-performance-tus.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us956-athletic-and-rehabilitation-therapy-tus.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us957-physical-activity-and-health-science-tus.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
