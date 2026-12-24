@@ -762,7 +762,7 @@
   <url><loc>https://tavion.ie/cao/au918-social-care-practice-atu.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/au919-early-education-and-care-atu.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/au925-architecture-atu.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/au926-interior-architecture-and-design-atu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/au926-interior-architecture-and-design-atu.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/au927-creative-design-atu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/au928-fine-art-atu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/au929-writing-and-literature-atu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -910,7 +910,7 @@
   <url><loc>https://tavion.ie/cao/dc133-multimedia-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc155-languages-cultures-and-translation-technologies-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc160-chemistry-with-artificial-intelligence-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/dc161-analytical-science-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/dc161-analytical-science-dcu.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc162-chemical-and-pharmaceutical-sciences-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc163-chemical-sciences-general-entry-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc166-environmental-science-and-technology-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -1170,7 +1170,7 @@
   <url><loc>https://tavion.ie/cao/lm095-graphics-engineering-and-technology-concurrent-teacher-educa-ul.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/lm096-physical-science-with-chemistry-and-physics-concurrent-teach-ul.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/lm097-mathematics-and-computer-science-concurrent-teacher-educatio-ul.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/lm099-architecture-ul.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/lm099-architecture-ul.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/lm100-physiotherapy-ul.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/lm101-medicine-graduate-entry-ul.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/lm102-psychology-ul.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -1576,7 +1576,7 @@
   <url><loc>https://tavion.ie/cao/tu992-community-development-and-youth-work-tu-dublin.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tu995-early-childhood-education-tu-dublin.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tu996-social-care-tu-dublin.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/tu997-applied-social-care-tu-dublin.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/tu997-applied-social-care-tu-dublin.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us800-art-and-design-common-entry-tus.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us801-art-and-design-teacher-education-offered-jointly-by-tus-and-tus.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us802-animation-and-illustration-tus.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -1649,7 +1649,7 @@
   <url><loc>https://tavion.ie/cao/us914-precision-engineering-tus.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us915-automotive-engineering-and-transport-management-tus.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us916-automation-and-robotics-tus.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/us917-computer-engineering-tus.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/us917-computer-engineering-tus.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us920-social-care-work-tus.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us921-social-care-practice-tus.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us922-social-care-work-tus.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
