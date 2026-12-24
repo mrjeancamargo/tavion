@@ -858,9 +858,9 @@
   <url><loc>https://tavion.ie/cao/cm003-oideachas-bunmh-inteoireacht-tr-mhe-n-na-gaeilge-teg-marino.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/cm004-oideachas-bunmh-inteoireacht-tr-mhe-n-na-gaeilge-dalta-gaelt-marino.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/cm010-education-studies-marino.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/cm020-early-childhood-education-marino.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/cm020-early-childhood-education-marino.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ct125-computing-and-it-cct.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/ct325-business-cct.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/ct325-business-cct.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/db500-computing-dbs.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/db510-audio-production-and-music-project-management-dbs.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/db512-business-studies-dbs.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -926,7 +926,7 @@
   <url><loc>https://tavion.ie/cao/dc200-common-entry-into-engineering-undenominated-entry-dcu.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc202-sport-science-and-health-dcu.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc203-science-and-mathematics-education-dcu.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/dc204-athletic-therapy-and-training-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/dc204-athletic-therapy-and-training-dcu.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc205-physical-education-with-biology-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc206-physical-education-with-mathematics-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc207-psychology-and-mathematics-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -1194,7 +1194,7 @@
   <url><loc>https://tavion.ie/cao/lm134-voice-ul.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/lm135-music-ul.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/lm150-general-nursing-ul.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/lm152-mental-health-nursing-ul.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/lm152-mental-health-nursing-ul.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/lm154-intellectual-disability-nursing-ul.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/lm156-midwifery-ul.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/lm173-immersive-software-engineering-ul.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -1341,7 +1341,7 @@
   <url><loc>https://tavion.ie/cao/rc001-medicine-undergraduate-entry-rcsi.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/rc004-physiotherapy-rcsi.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/rc005-pharmacy-4-year-bpharm-or-5-year-mpharm-rcsi.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/rc006-advanced-therapeutic-technologies-rcsi.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/rc006-advanced-therapeutic-technologies-rcsi.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/rc007-dentistry-rcsi.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/se200-arts-setu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/se201-design-visual-communications-setu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
