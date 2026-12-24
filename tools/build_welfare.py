@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sitekit import App, eur, lis, table, faq_ld, faq_html, key_facts, node, og_image, TODAY
 
 ENGINE = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "welfare", "js", "welfare.js"))
-CHECKED = "23 December 2026"
+CHECKED = "24 December 2026"
 CI = "https://www.citizensinformation.ie"
 SRC = {
     "dsp27": ("Department of Social Protection – Budget 2027 factsheet (rates from January 2027)", "https://www.inou.ie/assets/files/pdf/budget_factsheet_2027_-_department_of_social_protection.pdf"),
@@ -380,7 +380,7 @@ def build_dates():
            ["Week starting Monday 7 December 2026", "<strong>Christmas Bonus</strong> (100% of your weekly payment) paid with your normal payment"],
            ["Week starting Monday 14 December 2026", "<strong>Christmas double week</strong>: most payments for this week and the week of 21 December were paid together"],
            ["Week starting Monday 21 December 2026", "No payment for most people (already paid in the double week). Maternity, Paternity, CE, Jobs Initiative and Wage Subsidy are paid as usual"],
-           ["Wednesday 23 &amp; Thursday 24 December 2026", "Payments due on Monday 28 December are paid on Wed 23; payments due on Tuesday 29 December on Thu 24"],
+           ["Wednesday 23 &amp; Thursday 24 December 2026", "Payments due on Monday 28 December were paid on Wed 23; payments due on Tuesday 29 December are paid on Thu 24"],
            ["Wednesday 30 &amp; Thursday 31 December 2026", "Payments due on Wed 30 are paid that day; most Thursday 31 payments on Wed 30; New Year's Day (Fri 1 January) payments on Thu 31"],
            ["Week of 4 January 2027", "<strong>Budget 2027 increases</strong> start (+€10 on most payments). Fuel Allowance rises to €43. January Fuel Allowance lump sum €602"],
            [nice(jan27), "Child Benefit (€140)"],
@@ -461,7 +461,7 @@ def build_xmas_dates():
     q = [("When is the Christmas Bonus 2026 paid?", "It was paid in the week beginning 7 December 2026, with your normal payment. Casual jobseekers got it in the week beginning 14 December 2026. The minimum bonus is €20."),
          ("When is the Christmas double payment 2026?", "In the week commencing Monday 14 December 2026. Most payments due that week and the week of 21 December were paid together that week. Maternity, Paternity and schemes like Community Employment, Jobs Initiative and Wage Subsidy are paid weekly as usual."),
          ("Will I get paid in the week of 21 December?", "Most people won't, because that week's payment was already paid in the double week of 14 December."),
-         ("When are payments due on 28, 29, 30 and 31 December paid?", "Monday 28 December payments are paid on Wednesday 23 December. Tuesday 29 December payments on Thursday 24 December. Wednesday 30 December payments on Wednesday 30 December. Most Thursday 31 December payments are paid on Wednesday 30 December, but Illness Benefit, Occupational Injury Benefit, Partial Capacity Benefit, Carer's Benefit, Deserted Wife's Allowance/Benefit, Working Family Payment, Magdalen Commission Scheme, Rent Allowance and CE/Jobs Initiative/Wage Subsidy/Jobs Plus are paid on Thursday 31 December as normal."),
+         ("When are payments due on 28, 29, 30 and 31 December paid?", "Monday 28 December payments were paid early, on Wednesday 23 December. Tuesday 29 December payments are paid on Thursday 24 December. Wednesday 30 December payments are paid on Wednesday 30 December. Most Thursday 31 December payments are paid on Wednesday 30 December, but Illness Benefit, Occupational Injury Benefit, Partial Capacity Benefit, Carer's Benefit, Deserted Wife's Allowance/Benefit, Working Family Payment, Magdalen Commission Scheme, Rent Allowance and CE/Jobs Initiative/Wage Subsidy/Jobs Plus are paid on Thursday 31 December as normal."),
          ("When is the New Year's Day payment paid?", "Payments due on Friday 1 January 2027 are paid on New Year's Eve, Thursday 31 December 2026."),
          ("When do jobseekers get paid over Christmas?", "If you've sent your dockets in advance: Jobseeker's Allowance got two payments on Friday 18 December (signing weeks ending 15 and 22 December), and Jobseeker's Benefit got two payments on Friday 18 December (signing weeks ending 16 and 23 December). Normal payments for the signing weeks ending 29 and 30 December resume on Tuesday 5 January 2027."),
          ("When is Child Benefit paid in December 2026?", "On Tuesday 1 December 2026, then Tuesday 5 January 2027. Child Benefit doesn't get a Christmas double payment or bonus."),
@@ -472,7 +472,7 @@ def build_xmas_dates():
 {key_facts(["<strong>Week beginning 7 December 2026:</strong> the 100% <strong>Christmas Bonus</strong> with your normal payment (casual jobseekers: week of 14 December). <a href='christmas-bonus.html'>Do I qualify?</a>",
             "<strong>Week commencing 14 December 2026: Christmas double week.</strong> Most payments for that week and the week of 21 December were paid together.",
             "<strong>Week of 21 December:</strong> no payment for most people – it was paid in the double week.",
-            "<strong>Paid early:</strong> Mon 28 Dec payments on Wed 23 Dec, Tue 29 Dec on Thu 24 Dec, most Thu 31 Dec on Wed 30 Dec, and Fri 1 Jan on Thu 31 Dec.",
+            "<strong>Paid early:</strong> Mon 28 Dec payments were paid on Wed 23 Dec. Tue 29 Dec payments are paid on Thu 24 Dec, most Thu 31 Dec on Wed 30 Dec, and Fri 1 Jan on Thu 31 Dec.",
             "<strong>Jobseekers:</strong> two payments on Friday 18 December; normal payments resume Tuesday 5 January 2027.",
             "Offices closed on 25 and 28 December 2026 and 1 January 2027."])}
 <h2>Week by week</h2>
@@ -480,7 +480,7 @@ def build_xmas_dates():
     ["Week of 30 November", "Normal payment. Child Benefit on Tuesday 1 December"],
     ["Week of 7 December", "Normal payment <strong>+ Christmas Bonus</strong> (100%, minimum €20)"],
     ["Week of 14 December", "<strong>Double week</strong>: this week's payment + next week's. Jobseeker's Allowance and Jobseeker's Benefit: two payments on Friday 18 December"],
-    ["Week of 21 December (Christmas)", "Nothing for most people (already paid). Maternity, Paternity, CE, Jobs Initiative and Wage Subsidy paid as usual. Payments due Mon 28 paid Wed 23; due Tue 29 paid Thu 24"],
+    ["Week of 21 December (Christmas)", "Nothing for most people (already paid). Maternity, Paternity, CE, Jobs Initiative and Wage Subsidy paid as usual. Payments due Mon 28 were paid Wed 23; payments due Tue 29 are paid Thu 24"],
     ["Week of 28 December (New Year)", "Payments due Wed 30 paid Wed 30. Most payments due Thu 31 paid Wed 30 (Illness Benefit, Carer's Benefit, Working Family Payment, Rent Allowance and some others stay on Thu 31). Payments due Fri 1 January paid Thu 31 December"],
     ["Week of 4 January 2027", "Normal payments, at the <strong>new 2027 rates</strong>. Jobseeker payments resume Tuesday 5 January. Child Benefit Tuesday 5 January. Fuel Allowance rises to €43"]])}
 <div class="callout warn">Planning tip: if you were paid the double week of 14 December, it covers the week of 21 December too. Your next payment follows the early dates above.</div>
