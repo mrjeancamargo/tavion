@@ -72,6 +72,10 @@
   "TR080": {
    "checked": "2026-12-23",
    "why": "page has almost no readable text"
+  },
+  "TU965": {
+   "checked": "2026-12-24",
+   "why": "HTTP 404 from the CAO link"
   }
  },
  "colleges_blocked": {
