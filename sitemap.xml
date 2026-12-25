@@ -650,7 +650,7 @@
   <url><loc>https://tavion.ie/cao/ac137-liberal-arts-american-college-dublin.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ad101-first-year-art-and-design-common-entry-ncad.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ad102-graphic-design-and-moving-image-design-ncad.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/ad103-textile-and-surface-design-and-jewellery-and-objects-ncad.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/ad103-textile-and-surface-design-and-jewellery-and-objects-ncad.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ad104-fine-art-and-applied-art-ncad.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ad202-education-and-art-or-design-second-level-teaching-ncad.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ad211-fashion-design-ncad.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -959,9 +959,9 @@
   <url><loc>https://tavion.ie/cao/dk823-computing-in-data-science-and-ai-dkit.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dk824-computing-in-development-and-operations-engineering-dkit.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dk825-computing-in-cybersecurity-and-computing-infrastructure-dkit.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/dk830-building-surveying-dkit.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/dk830-building-surveying-dkit.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dk831-architectural-technology-dkit.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/dk832-construction-management-dkit.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/dk832-construction-management-dkit.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dk834-quantity-surveying-dkit.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dk843-engineering-common-entry-dkit.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dk844-mechanical-engineering-dkit.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
@@ -1441,8 +1441,8 @@
   <url><loc>https://tavion.ie/cao/tr021-classics-ancient-history-and-archaeology-trinity.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tr022-early-and-modern-irish-trinity.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tr023-english-studies-trinity.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/tr024-european-studies-trinity.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/tr025-drama-and-theatre-studies-trinity.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/tr024-european-studies-trinity.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/tr025-drama-and-theatre-studies-trinity.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tr028-ancient-and-medieval-history-and-culture-trinity.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tr031-mathematics-trinity.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tr032-engineering-trinity.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>

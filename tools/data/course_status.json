@@ -108,26 +108,6 @@
   "DB567": {
    "checked": "2026-12-25",
    "why": "page has almost no readable text"
-  },
-  "DL822": {
-   "checked": "2026-12-25",
-   "why": "HTTP 503 from the CAO link"
-  },
-  "DL826": {
-   "checked": "2026-12-25",
-   "why": "HTTP 503 from the CAO link"
-  },
-  "DL827": {
-   "checked": "2026-12-25",
-   "why": "HTTP 503 from the CAO link"
-  },
-  "DL832": {
-   "checked": "2026-12-25",
-   "why": "HTTP 503 from the CAO link"
-  },
-  "DL833": {
-   "checked": "2026-12-25",
-   "why": "HTTP 503 from the CAO link"
   }
  },
  "colleges_blocked": {
@@ -138,6 +118,7 @@
   "NC": "NCI link returns 404"
  },
  "url_fixes": {
-  "AD102": "https://www.ncad.ie/undergraduate/school-of-design/graphic-design/"
+  "AD102": "https://www.ncad.ie/undergraduate/school-of-design/graphic-design/",
+  "AD103": "https://www.ncad.ie/undergraduate/school-of-design/textile-and-surface-design/"
  }
 }
