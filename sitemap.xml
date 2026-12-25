@@ -647,13 +647,13 @@
   <url><loc>https://tavion.ie/cao/</loc><lastmod>2026-12-23</lastmod><priority>1.0</priority></url>
   <url><loc>https://tavion.ie/cao/points-table.html</loc><lastmod>2026-12-03</lastmod><priority>0.9</priority></url>
   <url><loc>https://tavion.ie/cao/ac120-international-business-american-college-dublin.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/ac137-liberal-arts-american-college-dublin.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/ac137-liberal-arts-american-college-dublin.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ad101-first-year-art-and-design-common-entry-ncad.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ad102-graphic-design-and-moving-image-design-ncad.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ad103-textile-and-surface-design-and-jewellery-and-objects-ncad.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ad104-fine-art-and-applied-art-ncad.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ad202-education-and-art-or-design-second-level-teaching-ncad.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/ad211-fashion-design-ncad.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/ad211-fashion-design-ncad.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ad212-product-design-portfolio-optional-ncad.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ad215-visual-culture-ncad.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ad217-illustration-ncad.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -707,8 +707,8 @@
   <url><loc>https://tavion.ie/cao/au618-art-atu.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/au620-education-art-and-design-and-communication-graphics-atu.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/au621-textile-and-fashion-design-atu.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/au622-interior-design-atu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/au623-graphic-design-and-illustration-atu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/au622-interior-design-atu.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/au623-graphic-design-and-illustration-atu.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/au624-product-design-atu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/au625-heritage-atu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/au628-international-tourism-management-atu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -1584,7 +1584,7 @@
   <url><loc>https://tavion.ie/cao/us805-digital-animation-tus.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us806-game-art-and-design-tus.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us807-creative-broadcast-and-film-production-tus.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/us808-music-production-and-technology-tus.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/us808-music-production-and-technology-tus.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us809-music-and-sound-engineering-tus.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us811-interior-design-tus.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/us813-music-and-the-live-events-industry-tus.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
