@@ -847,7 +847,7 @@
   <url><loc>https://tavion.ie/cao/ck706-public-health-sciences-ucc.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ck707-medical-and-health-sciences-ucc.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ck708-paramedicine-ucc.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/ck710-general-nursing-ucc.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/ck710-general-nursing-ucc.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ck712-childrens-and-general-nursing-integrated-ucc.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ck720-mental-health-nursing-ucc.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ck730-intellectual-disability-nursing-ucc.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -933,8 +933,8 @@
   <url><loc>https://tavion.ie/cao/dc208-psychology-dcu.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc209-health-and-society-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc210-psychology-and-disruptive-technologies-dcu.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/dc215-general-nursing-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/dc216-mental-health-nursing-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/dc215-general-nursing-dcu.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/dc216-mental-health-nursing-dcu.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc217-intellectual-disability-nursing-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc218-childrens-and-general-nursing-integrated-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc230-economics-politics-and-law-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -1137,7 +1137,7 @@
   <url><loc>https://tavion.ie/cao/gy503-speech-and-language-therapy-university-of-galway.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/gy504-podiatric-medicine-university-of-galway.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/gy505-pharmacy-university-of-galway.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/gy515-general-nursing-university-of-galway.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/gy515-general-nursing-university-of-galway.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/gy516-mental-health-nursing-university-of-galway.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/gy517-midwifery-university-of-galway.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/lm002-arts-ul.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
@@ -1200,7 +1200,7 @@
   <url><loc>https://tavion.ie/cao/lm173-immersive-software-engineering-ul.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/lm174-artificial-intelligence-and-machine-learning-ul.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/lm175-immersive-bioscience-and-biotherapeutics-ul.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/lm301-medicine-undergraduate-entry-ul.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/lm301-medicine-undergraduate-entry-ul.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/mh001-education-primary-teaching-froebel-maynooth-university.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/mh002-education-primary-teaching-gaeltacht-applicants-froebel-maynooth-university.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/mh003-early-childhood-teaching-and-learning-full-time-maynooth-university.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
