@@ -112,6 +112,14 @@
   "TU866": {
    "checked": "2026-12-25",
    "why": "HTTP 404 from the CAO link"
+  },
+  "DK868": {
+   "checked": "2026-12-25",
+   "why": "HTTP 403 from the CAO link"
+  },
+  "TU882": {
+   "checked": "2026-12-25",
+   "why": "HTTP 404 from the CAO link"
   }
  },
  "colleges_blocked": {
