@@ -88,6 +88,34 @@
   "DB510": {
    "checked": "2026-12-25",
    "why": "page has almost no readable text"
+  },
+  "DB517": {
+   "checked": "2026-12-25",
+   "why": "page has almost no readable text"
+  },
+  "DB518": {
+   "checked": "2026-12-25",
+   "why": "page has almost no readable text"
+  },
+  "DB531": {
+   "checked": "2026-12-25",
+   "why": "page has almost no readable text"
+  },
+  "DB535": {
+   "checked": "2026-12-25",
+   "why": "page has almost no readable text"
+  },
+  "DB567": {
+   "checked": "2026-12-25",
+   "why": "page has almost no readable text"
+  },
+  "DL822": {
+   "checked": "2026-12-25",
+   "why": "HTTP 503 from the CAO link"
+  },
+  "DL826": {
+   "checked": "2026-12-25",
+   "why": "HTTP 503 from the CAO link"
   }
  },
  "colleges_blocked": {
@@ -97,5 +125,7 @@
   "SC": "Setanta refused (403)",
   "NC": "NCI link returns 404"
  },
- "url_fixes": {}
+ "url_fixes": {
+  "AD102": "https://www.ncad.ie/undergraduate/school-of-design/graphic-design/"
+ }
 }
