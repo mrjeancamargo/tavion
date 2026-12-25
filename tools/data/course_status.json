@@ -116,6 +116,18 @@
   "DL826": {
    "checked": "2026-12-25",
    "why": "HTTP 503 from the CAO link"
+  },
+  "DL827": {
+   "checked": "2026-12-25",
+   "why": "HTTP 503 from the CAO link"
+  },
+  "DL832": {
+   "checked": "2026-12-25",
+   "why": "HTTP 503 from the CAO link"
+  },
+  "DL833": {
+   "checked": "2026-12-25",
+   "why": "HTTP 503 from the CAO link"
   }
  },
  "colleges_blocked": {
