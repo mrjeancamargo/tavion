@@ -140,6 +140,10 @@
   "DL861": {
    "checked": "2026-12-26",
    "why": "Course starts at a partner school abroad, not in Ireland; the page template only fits Irish campuses. Needs its own campus source"
+  },
+  "GY136": {
+   "checked": "2026-12-26",
+   "why": "HTTP 404 from the CAO link"
   }
  },
  "colleges_blocked": {
