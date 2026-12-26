@@ -240,6 +240,70 @@
   "DK827": {
    "checked": "2026-12-26",
    "why": "HTTP 403 from the CAO link"
+  },
+  "TR111": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR112": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR114": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR117": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR166": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR177": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR179": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR198": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR202": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR207": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR208": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR209": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR212": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR214": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR228": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR230": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
   }
  },
  "colleges_blocked": {
