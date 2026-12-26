@@ -831,7 +831,7 @@
   <url><loc>https://tavion.ie/cao/ck405-genetics-ucc.html</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ck406-chemical-sciences-ucc.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ck407-mathematical-sciences-ucc.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/ck408-physics-and-astrophysics-ucc.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/ck408-physics-and-astrophysics-ucc.html</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ck411-data-science-and-artificial-intelligence-ucc.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ck412-agricultural-science-ucc.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ck413-science-education-ucc.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
@@ -840,7 +840,7 @@
   <url><loc>https://tavion.ie/cao/ck600-engineering-ucc.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ck606-architecture-offered-jointly-by-ucc-and-mtu-ucc.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ck701-medicine-undergraduate-entry-ucc.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/ck702-dentistry-ucc.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/ck702-dentistry-ucc.html</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ck703-pharmacy-ucc.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ck704-occupational-therapy-ucc.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ck705-speech-and-language-therapy-ucc.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
@@ -946,9 +946,9 @@
   <url><loc>https://tavion.ie/cao/dc241-digital-business-and-innovation-dcu.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc291-arts-joint-honours-media-studies-dcu.html</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc292-arts-joint-honours-law-dcu.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/dc293-arts-joint-honours-international-languages-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/dc294-climate-and-environmental-sustainability-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/dc295-arts-joint-honours-politics-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/dc293-arts-joint-honours-international-languages-dcu.html</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/dc294-climate-and-environmental-sustainability-dcu.html</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/dc295-arts-joint-honours-politics-dcu.html</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dk801-international-business-with-technology-dkit.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dk802-business-with-management-dkit.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dk810-accounting-and-finance-dkit.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
