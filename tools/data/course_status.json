@@ -124,6 +124,22 @@
   "LM103": {
    "checked": "2026-12-26",
    "why": "page has almost no readable text"
+  },
+  "DL858": {
+   "checked": "2026-12-26",
+   "why": "Course starts at a partner school abroad, not in Ireland; the page template only fits Irish campuses, and luca-arts.be gives almost no readable text to scripts. Needs its own campus source"
+  },
+  "DL859": {
+   "checked": "2026-12-26",
+   "why": "Course starts at a partner school abroad, not in Ireland; the page template only fits Irish campuses. Needs its own campus source"
+  },
+  "DL860": {
+   "checked": "2026-12-26",
+   "why": "Course starts at a partner school abroad, not in Ireland; the page template only fits Irish campuses. Needs its own campus source"
+  },
+  "DL861": {
+   "checked": "2026-12-26",
+   "why": "Course starts at a partner school abroad, not in Ireland; the page template only fits Irish campuses. Needs its own campus source"
   }
  },
  "colleges_blocked": {
