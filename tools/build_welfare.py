@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sitekit import App, eur, lis, table, faq_ld, faq_html, key_facts, node, og_image, TODAY
 
 ENGINE = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "welfare", "js", "welfare.js"))
-CHECKED = "25 December 2026"
+CHECKED = "26 December 2026"
 CI = "https://www.citizensinformation.ie"
 SRC = {
     "dsp27": ("Department of Social Protection – Budget 2027 factsheet (rates from January 2027)", "https://www.inou.ie/assets/files/pdf/budget_factsheet_2027_-_department_of_social_protection.pdf"),
@@ -98,7 +98,7 @@ INFO = {
  "disablement-benefit": dict(what="A payment if you have an injury or disease caused by your job (Occupational Injuries Scheme).", who=["Injured at work or have an occupational disease", "Loss of faculty assessed by a medical assessor"], dur="Depends on your assessment.", tip="Paid on top of most other payments.", rel=["illness-benefit", "invalidity-pension", "disability-allowance"]),
  "carers-allowance": dict(what="A means-tested weekly payment for people caring full-time for someone who needs care.", who=["Caring full-time for someone who needs full-time care", "Aged 18 or over", "Pass a means test – the income disregards rise from July 2027 (€1,150 single, €2,300 couple)"], dur="Paid as long as you're caring.", tip="You also get the Carer's Support Grant (€2,000 a year). Half-rate Carer's Allowance can be paid on top of another payment.", rel=["carers-benefit", "carers-support-grant", "domiciliary-care-allowance"]),
  "carers-benefit": dict(what="A weekly payment, based on PRSI, if you leave work to care for someone full-time.", who=["Left work to care full-time", "Enough PRSI contributions", "Aged 16 to 66"], dur="Up to 104 weeks per person cared for.", tip="Not means-tested. Carer's Leave protects your job for up to 104 weeks.", rel=["carers-allowance", "carers-support-grant", "illness-benefit"]),
- "carers-support-grant": dict(what="An annual grant of €2,000 for carers, paid on the first Thursday of June.", who=["Caring full-time for at least 6 months, or getting Carer's Allowance/Benefit or DCA", "Not means-tested"], dur="Once a year.", tip="Paid automatically if you get Carer's Allowance, Carer's Benefit or Domiciliary Care Allowance.", rel=["carers-allowance", "carers-benefit", "domiciliary-care-allowance"]),
+ "carers-support-grant": dict(what="An annual grant of €2,000 for each person you care for, usually paid on the first Thursday of June.", who=["Caring full-time for at least 6 months, or getting Carer's Allowance/Benefit or DCA", "Not means-tested"], dur="Once a year.", tip="Paid automatically if you get Carer's Allowance, Carer's Benefit or Domiciliary Care Allowance.", rel=["carers-allowance", "carers-benefit", "domiciliary-care-allowance"]),
  "domiciliary-care-allowance": dict(what="A monthly payment for a child under 16 with a severe disability who needs much more care than other children of the same age.", who=["Child under 16 with a severe disability expected to last at least 12 months", "Living at home with you", "Not means-tested"], dur="Until the child turns 16 (they may then apply for Disability Allowance).", tip="DCA gets a Christmas Bonus calculated on its weekly equivalent, separately from your other payments.", rel=["carers-allowance", "carers-support-grant", "child-benefit"]),
  "one-parent-family-payment": dict(what="A means-tested weekly payment for lone parents with a child under 7.", who=["Lone parent with your youngest child under 7", "Pass a means test", "Not living with a partner"], dur="Until your youngest child turns 7 (then Jobseeker's Transitional Payment).", tip="From July 2027 you can earn €175 a week before your payment is affected.", rel=["jobseekers-transitional-payment", "working-family-payment", "child-benefit"]),
  "working-family-payment": dict(what="A weekly top-up for employees on low pay with children: 60% of the gap between your family income and a threshold.", who=["Working at least 38 hours a fortnight", "At least one child", "Family income below the threshold for your family size"], dur="Paid for 52 weeks, then reviewed.", tip="Budget 2027 raises every threshold by €30 a week. If you get it, you can also get the Back to School allowance and you qualify for Fuel Allowance.", rel=["child-benefit", "one-parent-family-payment", "jobseekers-allowance"]),
@@ -386,7 +386,7 @@ def build_dates():
            [nice(jan27), "Child Benefit (€140)"],
            ["Week starting 15 February 2027", "<strong>€500 Cost of Disability payment</strong> (Disability Allowance, Blind Pension, Invalidity Pension, Partial Capacity Benefit)"],
            ["April 2027", "Fuel Allowance season ends"],
-           ["First Thursday of June 2027", "Carer's Support Grant (€2,000)"],
+           ["June 2027", "Carer's Support Grant (€2,000) – usually the first Thursday of June; 2027 date to be confirmed by the Department"],
            ["July 2027", "Higher earnings disregards (€175 a week) and Carer's Allowance income limits"]]
     pd_faq = [("When are social welfare payments paid?", "Most weekly payments are paid on the same day every week – the day is on your payment notice and depends on the payment and how you're paid."),
               ("When is the Christmas Bonus 2026 paid?", "It was paid in the week starting Monday 7 December 2026, on your normal payment day."),
@@ -410,7 +410,7 @@ def build_dates():
     app.page("payment-dates.html", "Social Welfare Payment Dates 2026–2027 Ireland – Christmas Bonus, January Increase, €500",
              "Social welfare payment dates in Ireland: Christmas Bonus week of 7 December 2026, Child Benefit dates, Budget 2027 increases from 4 January, €500 disability payment week of 15 February 2027, Fuel Allowance.",
              body, active="Payment dates", jsonld=[faq_ld(pd_faq)], crumbs=[("Welfare", "./"), ("Payment dates", None)], h1="Social welfare payment dates 2026–2027",
-             sources=("dsp_xmas26", "ci_xmas", "ci_child-benefit", "ci_fuel-allowance", "dsp27"), cross=["salary", "rent"], priority="0.9")
+             sources=("dsp_xmas26", "ci_xmas", "ci_child-benefit", "ci_fuel-allowance", "ci_carers-support-grant", "dsp27"), cross=["salary", "rent"], priority="0.9")
 
     fa_faq = [("When does Fuel Allowance start in 2026?", "The 2026/2027 season started in the week of Monday 28 September 2026, paid on your usual payment day."),
               ("When is the Fuel Allowance lump sum paid?", "If you take it as two lump sums, the first (€532) was paid in the week of 28 September 2026 and the second (€602) is paid in January 2027."),
@@ -443,7 +443,7 @@ def build_dates():
     paid = [['<a href="christmas-bonus.html">Christmas Bonus</a>', "100% of your weekly payment (min €20)", "Week starting 7 December 2026", "Long-term payments"],
             ['<a href="cost-of-disability-payment.html">Cost of Disability payment</a>', "€500 lump sum in 2027", "Week starting 15 February 2027", "Disability Allowance, Blind Pension, Invalidity Pension, Partial Capacity Benefit"],
             ['<a href="fuel-allowance-payment-dates.html">Fuel Allowance lump sum</a>', "€602", "January 2027", "Fuel Allowance lump-sum payees"],
-            ['<a href="carers-support-grant.html">Carer&#39;s Support Grant</a>', "€2,000", "First Thursday of June 2027", "Carers"]]
+            ['<a href="carers-support-grant.html">Carer&#39;s Support Grant</a>', "€2,000", "June 2027 – usually the first Thursday (date to be confirmed by the Department)", "Carers"]]
     body = f"""<p class="lead">Is there an autumn bonus, a double Child Benefit or a Fuel Allowance lump sum this year? Here's what is – and isn't – being paid in 2026 and 2027.</p>
 <p class="updated">Budget 2027 · Checked {CHECKED}</p>
 <h2>Being paid</h2>{table(["Payment", "Amount", "When", "Who"], paid)}
@@ -455,7 +455,7 @@ def build_dates():
     app.page("lump-sum-payments.html", "Social Welfare Bonus & Lump Sum Payments 2026–2027 – Autumn Bonus? Double Child Benefit?",
              "Extra social welfare payments 2026–2027: Christmas Bonus (week of 7 December), €500 Cost of Disability (week of 15 February 2027), Fuel Allowance lump sum. No autumn bonus or double Child Benefit this year.",
              body, active="Payment dates", jsonld=[faq_ld(ls_faq)], crumbs=[("Welfare", "./"), ("Payment dates", "payment-dates.html"), ("Bonus and lump sums", None)], h1="Social welfare bonus and lump sum payments 2026–2027",
-             sources=("ci_xmas", "dsp27", "gov27", "ci_fuel-allowance"), cross=["salary", "rent", "pension"], priority="0.8")
+             sources=("ci_xmas", "dsp27", "gov27", "ci_fuel-allowance", "ci_carers-support-grant"), cross=["salary", "rent", "pension"], priority="0.8")
 
 def build_xmas_dates():
     q = [("When is the Christmas Bonus 2026 paid?", "It was paid in the week beginning 7 December 2026, with your normal payment. Casual jobseekers got it in the week beginning 14 December 2026. The minimum bonus is €20."),
