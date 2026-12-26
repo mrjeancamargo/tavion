@@ -817,7 +817,7 @@
   <url><loc>https://tavion.ie/cao/ck201-commerce-ucc.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ck202-accounting-ucc.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ck203-business-information-systems-ucc.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/ck204-finance-ucc.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/ck204-finance-ucc.html</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ck212-applied-economics-ucc.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ck213-food-marketing-and-entrepreneurship-ucc.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/ck215-international-business-with-languages-ucc.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
@@ -915,7 +915,7 @@
   <url><loc>https://tavion.ie/cao/dc163-chemical-sciences-general-entry-dcu.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc166-environmental-science-and-technology-dcu.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc168-genetics-and-cell-biology-dcu.html</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/dc175-physics-general-entry-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/dc175-physics-general-entry-dcu.html</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc180-biological-sciences-general-entry-dcu.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc181-biotechnology-dcu.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc190-electronic-and-computer-engineering-dcu.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
@@ -1115,7 +1115,7 @@
   <url><loc>https://tavion.ie/cao/gy308-environmental-science-university-of-galway.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/gy309-financial-mathematics-and-economics-university-of-galway.html</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/gy310-marine-science-university-of-galway.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/gy313-occupational-health-and-safety-management-university-of-galway.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/gy313-occupational-health-and-safety-management-university-of-galway.html</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/gy314-earth-and-ocean-sciences-university-of-galway.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/gy318-biopharmaceutical-chemistry-university-of-galway.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/gy319-mathematical-science-university-of-galway.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
@@ -1191,8 +1191,8 @@
   <url><loc>https://tavion.ie/cao/lm131-irish-music-ul.html</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/lm132-irish-dance-ul.html</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/lm133-contemporary-dance-ul.html</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/lm134-voice-ul.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/lm135-music-ul.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/lm134-voice-ul.html</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/lm135-music-ul.html</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/lm150-general-nursing-ul.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/lm152-mental-health-nursing-ul.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/lm154-intellectual-disability-nursing-ul.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
