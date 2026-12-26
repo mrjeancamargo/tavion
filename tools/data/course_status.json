@@ -532,6 +532,26 @@
   "DB573": {
    "checked": "2026-12-26",
    "why": "page has almost no readable text"
+  },
+  "DK720": {
+   "checked": "2026-12-26",
+   "why": "HTTP 403 from the CAO link"
+  },
+  "DK722": {
+   "checked": "2026-12-26",
+   "why": "HTTP 403 from the CAO link"
+  },
+  "DK723": {
+   "checked": "2026-12-26",
+   "why": "HTTP 403 from the CAO link"
+  },
+  "DK725": {
+   "checked": "2026-12-26",
+   "why": "HTTP 403 from the CAO link"
+  },
+  "DK726": {
+   "checked": "2026-12-26",
+   "why": "HTTP 403 from the CAO link"
   }
  },
  "colleges_blocked": {
