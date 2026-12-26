@@ -120,6 +120,10 @@
   "TU882": {
    "checked": "2026-12-25",
    "why": "HTTP 404 from the CAO link"
+  },
+  "LM103": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
   }
  },
  "colleges_blocked": {
