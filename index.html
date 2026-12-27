@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-adsense-account" content="ca-pub-1899156597455780">
 <script src="/assets/tavion.js"></script>
-<title>Tavion – Free Apps for Everyday Life in Ireland</title>
-<meta name="description" content="Free, simple web apps built in Ireland: take-home pay calculator (Budget 2027), mortgage calculator, stamp duty calculator, social welfare rates 2027, auto-enrolment pension calculator, CAO points calculator, tax refund checker, bank holidays and leave planner, rent increase checker, driver theory test practice and Irish citizenship calculator. Nothing to install, no sign-up.">
+<title>Tavion – Outsourced Technical Support for Businesses | Ireland</title>
+<meta name="description" content="Outsourced technical support, white label support for IT providers, and SPF, DKIM and DMARC email setup. Based in Longford, Ireland.">
 <link rel="canonical" href="https://tavion.ie/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tavion.ie/">
-<meta property="og:title" content="Tavion – Free apps for everyday life in Ireland">
-<meta property="og:description" content="Nothing to install. No sign-up. Works on any phone. Take-home pay calculator, theory test practice and citizenship calculator.">
-<meta property="og:image" content="https://tavion.ie/images/og-home.png">
+<meta property="og:title" content="Tavion – Outsourced technical support for growing businesses">
+<meta property="og:description" content="Outsourced support, white label support, and SPF, DKIM and DMARC setup. Based in Longford, Ireland.">
+<meta property="og:image" content="https://tavion.ie/images/og-services.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -21,361 +21,208 @@
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root {
     --bg: #0b0f19;
     --surface: #0f1726;
     --surface2: #141d2e;
-    --border: rgba(255,255,255,.08);
+    --border: rgba(255,255,255,.1);
     --accent: #38bdf8;
     --text: #f1f5f9;
-    --muted: #94a3b8;
-    --dim: #64748b;
+    --muted: #a3b1c6;
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-  [id] { scroll-margin-top: 76px; } /* keep section headings clear of the sticky menu */
-  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 "DM Sans", system-ui, sans-serif; overflow-x: hidden; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  [id] { scroll-margin-top: 80px; } /* keep section headings clear of the sticky menu */
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 "Plus Jakarta Sans", system-ui, sans-serif; }
   a { color: inherit; }
-  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
-  h1, h2, h3 { font-family: Syne, "DM Sans", sans-serif; line-height: 1.15; margin: 0; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  h1, h2, h3 { font-family: "Plus Jakarta Sans", system-ui, sans-serif; line-height: 1.18; letter-spacing: -.02em; margin: 0; text-wrap: balance; }
+  h2 { font-size: clamp(26px, 4vw, 36px); font-weight: 700; }
+  p { margin: 0; }
 
-  /* Nav */
-  nav { position: sticky; top: 0; z-index: 10; background: rgba(11,15,25,.85); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); }
-  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; gap: 12px; }
-  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: Syne, sans-serif; font-weight: 800; letter-spacing: .04em; font-size: 18px; }
-  .brand img { width: 32px; height: 32px; }
-  .links { display: flex; gap: 6px; align-items: center; }
-  .links a { text-decoration: none; color: var(--muted); font-size: 15px; padding: 8px 10px; border-radius: 8px; }
-  .links a:hover { color: var(--text); background: var(--surface2); }
-  @media (max-width: 480px) { .links .hide-sm { display: none; } }
+  /* Menu */
+  nav { position: sticky; top: 0; z-index: 10; background: rgba(11,15,25,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); }
+  nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 12px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: "Plus Jakarta Sans", sans-serif; font-weight: 800; letter-spacing: .04em; font-size: 18px; }
+  .links { display: flex; gap: 4px; align-items: center; }
+  .links a:not(.btn) { text-decoration: none; color: var(--muted); font-size: 15px; padding: 10px; white-space: nowrap; }
+  .links a:not(.btn):hover { color: var(--text); }
+  .links .btn { min-height: 42px; padding: 0 16px; font-size: 15px; margin-left: 8px; }
+  @media (max-width: 760px) { .links .wide { display: none; } }
 
-  /* Hero */
-  .hero { position: relative; padding: 72px 0 48px; text-align: center; }
-  .hero::before { content: ""; position: absolute; inset: -200px 0 auto; height: 520px; background: radial-gradient(closest-side, rgba(56,189,248,.16), transparent); pointer-events: none; }
-  .eyebrow { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); background: rgba(56,189,248,.1); border: 1px solid rgba(56,189,248,.25); padding: 5px 12px; border-radius: 99px; margin-bottom: 18px; }
-  .hero h1 { font-size: clamp(34px, 7vw, 60px); font-weight: 800; max-width: 800px; margin: 0 auto; }
-  .hero h1 span { color: var(--accent); }
-  .hero p { color: var(--muted); font-size: clamp(17px, 2.4vw, 20px); max-width: 600px; margin: 18px auto 28px; }
-  .btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
-  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 22px; border-radius: 12px; font-weight: 600; text-decoration: none; border: 1px solid var(--border); background: var(--surface); color: var(--text); font-size: 16px; }
-  .btn:hover { border-color: rgba(56,189,248,.4); }
-  .btn.primary { background: var(--accent); border-color: var(--accent); color: #06121c; }
-  .btn.primary:hover { background: #7dd3fc; }
-  .perks { display: flex; gap: 18px; justify-content: center; flex-wrap: wrap; margin-top: 28px; color: var(--dim); font-size: 14px; }
-  .perks span::before { content: "✓ "; color: #22c55e; font-weight: 700; }
-  @media (max-width: 600px) {
-    .hero { padding: 44px 0 20px; }
-    .hero p { margin: 14px auto 22px; }
-    .perks { gap: 6px 14px; margin-top: 20px; }
-    section { padding: 28px 0; }
-  }
+  .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 24px; border-radius: 10px; font-weight: 600; text-decoration: none; background: var(--accent); color: #06121c; white-space: nowrap; }
+  .btn:hover { background: #7dd3fc; }
+  .more { color: var(--accent); font-weight: 600; text-decoration: none; }
+  .more:hover { text-decoration: underline; }
+
+  /* Headline */
+  .hero { padding: 88px 0 80px; }
+  .hero .wrap { display: grid; gap: 48px; }
+  @media (min-width: 900px) { .hero .wrap { grid-template-columns: 1.35fr 1fr; align-items: center; } }
+  .hero h1 { font-size: clamp(33px, 4.6vw, 52px); font-weight: 800; }
+  .hero .lead { color: var(--muted); font-size: clamp(18px, 2.2vw, 20px); max-width: 34em; margin: 20px 0 30px; }
+  .actions { display: flex; gap: 14px 24px; align-items: center; flex-wrap: wrap; }
+
+  .check { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 26px; }
+  .check h2 { font-size: 21px; }
+  .check p { color: var(--muted); font-size: 16px; margin: 8px 0 14px; }
+  .check dl { margin: 0; }
+  .check dl div { padding: 11px 0; border-top: 1px solid var(--border); }
+  .check dt { font-weight: 600; font-size: 16px; }
+  .check dd { margin: 0; color: var(--muted); font-size: 15px; }
 
   /* Sections */
-  section { padding: 40px 0; }
-  .sec-head { display: flex; align-items: end; justify-content: space-between; gap: 12px; margin-bottom: 20px; flex-wrap: wrap; }
-  .sec-head h2 { font-size: clamp(24px, 4vw, 32px); }
-  .sec-head p { color: var(--muted); margin: 6px 0 0; }
+  section { padding: 76px 0; border-top: 1px solid var(--border); }
+  .intro { color: var(--muted); max-width: 40em; margin-top: 12px; }
+  .three { display: grid; gap: 36px; margin-top: 40px; }
+  @media (min-width: 800px) { .three { grid-template-columns: repeat(3, 1fr); } }
+  .three h3 { font-size: 21px; margin-bottom: 10px; }
+  .three p { color: var(--muted); }
+  .three ul { margin: 14px 0 0; padding: 0; list-style: none; }
+  .three li { padding: 8px 0; border-top: 1px solid var(--border); font-size: 16px; }
+  .foot-link { margin-top: 32px; }
+  .step { color: var(--accent); font: 700 17px "Plus Jakarta Sans", sans-serif; display: block; margin-bottom: 8px; }
 
-  /* App cards */
-  .apps { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); }
-  .app { --c: var(--accent); display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 20px; text-decoration: none; transition: transform .2s, border-color .2s; position: relative; overflow: hidden; }
-  .app::after { content: ""; position: absolute; inset: 0 0 auto; height: 4px; background: var(--c); }
-  .app:hover { transform: translateY(-3px); border-color: color-mix(in srgb, var(--c) 50%, transparent); }
-  .app-top { display: flex; gap: 14px; align-items: center; margin-bottom: 12px; }
-  .app-icon { flex: 0 0 56px; height: 56px; border-radius: 14px; display: grid; place-items: center; font-size: 28px; background: color-mix(in srgb, var(--c) 18%, var(--surface2)); }
-  .app h3 { font-size: 20px; }
-  .app .cat { font-size: 13px; color: var(--muted); margin-top: 2px; }
-  .app p { color: var(--muted); margin: 0 0 14px; font-size: 15px; }
-  .tags { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 16px; }
-  .tags span { font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 99px; background: var(--surface2); color: var(--text); border: 1px solid var(--border); }
-  .app .go { margin-top: auto; font-weight: 600; color: var(--c); }
-  .app.new { border-style: dashed; background: transparent; justify-content: center; text-align: center; align-items: center; min-height: 230px; }
-  .app.new::after { display: none; }
-  .app.new .app-icon { background: var(--surface2); margin-bottom: 12px; }
+  .two { display: grid; gap: 32px; }
+  @media (min-width: 800px) { .two { grid-template-columns: 1fr 1.4fr; gap: 56px; } }
+  .two p { color: var(--muted); }
+  .two p + p { margin-top: 14px; }
+  .two strong { color: var(--text); font-weight: 600; }
 
-  /* Share */
-  .share-box { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 24px; display: flex; gap: 20px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
-  .share-box h2 { font-size: 22px; }
-  .share-box p { color: var(--muted); margin: 6px 0 0; }
-  .share-btns { display: flex; gap: 10px; flex-wrap: wrap; }
-  .share-btns a { color: #fff; border: 0; }
-  .share-btns .wa { background: #1f9d55; }
-  .share-btns .fb { background: #1877f2; }
-  .share-btns svg { width: 20px; height: 20px; fill: currentColor; }
+  .strip { padding: 30px 0; background: var(--surface); }
+  .strip .wrap { display: flex; gap: 10px 28px; align-items: center; justify-content: space-between; flex-wrap: wrap; }
 
-  /* Services strip */
-  .svc { display: grid; gap: 16px; grid-template-columns: 1fr; background: linear-gradient(135deg, #0f1726, #141d2e); border: 1px solid var(--border); border-radius: 18px; padding: 24px; }
-  @media (min-width: 768px) { .svc { grid-template-columns: 1.4fr 1fr; align-items: center; padding: 32px; } }
-  .svc h2 { font-size: 22px; margin-bottom: 6px; }
-  .svc p { color: var(--muted); margin: 0; }
-  .svc ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; color: var(--muted); font-size: 15px; }
-  .svc li::before { content: "→ "; color: var(--accent); }
-  .svc .btn { margin-top: 16px; }
+  .contact h2 { font-size: clamp(28px, 4.6vw, 42px); }
+  .contact .actions { margin-top: 26px; }
 
-  .contact { text-align: center; }
-  .contact h2 { font-size: 24px; margin-bottom: 8px; }
-  .contact p { color: var(--muted); margin: 0 0 16px; }
-  footer { border-top: 1px solid var(--border); padding: 28px 0 40px; color: var(--dim); font-size: 13px; text-align: center; }
-  footer a { color: var(--muted); }
+  footer { border-top: 1px solid var(--border); padding: 28px 0 44px; color: var(--muted); font-size: 14px; }
+  footer p + p { margin-top: 8px; }
+  @media (max-width: 600px) {
+    .hero { padding: 48px 0 52px; }
+    section { padding: 52px 0; }
+    .strip { padding: 26px 0; }
+    .links a:not(.btn) { padding: 10px 4px; }
+    .links .btn { padding: 0 12px; margin-left: 2px; }
+    nav .wrap { padding: 0 14px; gap: 6px; }
+    .brand { font-size: 16px; gap: 8px; }
+    .brand img { width: 28px; height: 28px; }
+  }
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"Free apps from Tavion","itemListElement":[
-{"@type":"ListItem","position":1,"url":"https://tavion.ie/driving/","name":"Irish Driver Theory Test Practice"},
-{"@type":"ListItem","position":2,"url":"https://tavion.ie/citizenship/","name":"Irish Citizenship Calculator"},
-{"@type":"ListItem","position":3,"url":"https://tavion.ie/salary/","name":"Irish Take-Home Pay Calculator"},
-{"@type":"ListItem","position":4,"url":"https://tavion.ie/rent/","name":"Irish Rent Increase & Notice Checker"},
-{"@type":"ListItem","position":5,"url":"https://tavion.ie/mortgage/","name":"Irish Mortgage Calculator"},
-{"@type":"ListItem","position":6,"url":"https://tavion.ie/stamp-duty/","name":"Irish Stamp Duty & LPT Calculator"},
-{"@type":"ListItem","position":7,"url":"https://tavion.ie/welfare/","name":"Irish Social Welfare Rates 2027"},
-{"@type":"ListItem","position":8,"url":"https://tavion.ie/auto-enrolment/","name":"Auto-Enrolment (MyFutureFund) Pension Calculator"},
-{"@type":"ListItem","position":9,"url":"https://tavion.ie/cao/","name":"CAO Points Calculator & Course Finder 2027"},
-{"@type":"ListItem","position":10,"url":"https://tavion.ie/tax-refund/","name":"Tax Refund Checker Ireland"},
-{"@type":"ListItem","position":11,"url":"https://tavion.ie/bank-holidays/","name":"Bank Holidays Ireland 2027 & Leave Planner"},
-{"@type":"ListItem","position":12,"url":"https://tavion.ie/solar/","name":"Solar Panel Calculator Ireland"},
-{"@type":"ListItem","position":13,"url":"https://tavion.ie/work-permit/","name":"Work Permit Salary Checker Ireland"},
-{"@type":"ListItem","position":14,"url":"https://tavion.ie/pip-game/","name":"Pip's Star Hunt – Free Kids Game"}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Tavion","url":"https://tavion.ie/","logo":"https://tavion.ie/images/logo.png","email":"jean@tavion.ie","areaServed":"IE"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Tavion","legalName":"TAVION LIMITED","url":"https://tavion.ie/","logo":"https://tavion.ie/images/logo.png","image":"https://tavion.ie/images/og-services.png","email":"jean@tavion.ie","telephone":"+353871217855","description":"Outsourced technical support, white label support, and SPF, DKIM and DMARC setup for growing businesses and IT providers.","areaServed":["IE","GB","EU"],"address":{"@type":"PostalAddress","streetAddress":"7 Sandy Lane, Richmond Street","addressLocality":"Longford","postalCode":"N39 NY20","addressCountry":"IE"}}</script>
 </head>
 <body>
 
-<nav>
+<nav aria-label="Main">
   <div class="wrap">
     <a class="brand" href="./"><img src="images/mark-white.png" alt="" width="32" height="32">TAVION</a>
     <div class="links">
-      <a href="#apps">Apps</a>
-      <a href="services.html" data-track="services_click" data-label="home_nav">IT Services</a>
-      <a href="#contact" class="hide-sm">Contact</a>
+      <a class="wide" href="#services">Services</a>
+      <a class="wide" href="#how">How it works</a>
+      <a class="wide" href="#about">About</a>
+      <a href="apps/" data-track="apps_click" data-label="home_nav">Free apps</a>
+      <a class="btn" href="#contact">Book a call</a>
     </div>
   </div>
 </nav>
 
 <header class="hero">
   <div class="wrap">
-    <span class="eyebrow">Free web apps · Made in Ireland</span>
-    <h1>Handy apps for <span>everyday life</span> in Ireland</h1>
-    <p>Simple, free tools that work on any phone, tablet or computer. Nothing to install and no sign-up — just open and go.</p>
-    <div class="btns">
-      <a class="btn primary" href="driving/" data-track="app_open" data-label="driving_hero">🚗 Try the Theory Test</a>
-      <a class="btn" href="#apps">Browse all apps</a>
-      <a class="btn" href="#" data-install hidden data-track="install_button" data-label="home_hero">📲 Install the free app</a>
+    <div>
+      <h1>Outsourced technical support for growing businesses</h1>
+      <p class="lead">Tavion handles the support tickets your team doesn't have time for, under our name or yours. We also set up the email records that help stop others sending as you.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:jean@tavion.ie?subject=Book%20a%20call%20with%20Tavion" data-track="contact_click" data-label="home_hero">Book a call</a>
+        <a class="more" href="#services">See what we do</a>
+      </div>
     </div>
-    <div class="perks"><span>100% free</span><span>No account needed</span><span>Works on mobile</span></div>
+    <aside class="check" aria-labelledby="check-title">
+      <h2 id="check-title">Start with an email health check</h2>
+      <p>We check three records on your domain. One fixed price, and a plain-English list of what to fix.</p>
+      <dl>
+        <div><dt>SPF</dt><dd>Which services are allowed to send your email?</dd></div>
+        <div><dt>DKIM</dt><dd>Are your messages signed, so changes can be spotted?</dd></div>
+        <div><dt>DMARC</dt><dd>What should happen to email that fails the checks?</dd></div>
+      </dl>
+    </aside>
   </div>
 </header>
 
 <main>
-  <section id="apps">
+  <section id="services">
     <div class="wrap">
-      <div class="sec-head">
+      <h2>What we do</h2>
+      <div class="three">
         <div>
-          <h2>Apps</h2>
-          <p>Tap any app to open it straight away.</p>
+          <h3>Outsourced support</h3>
+          <p>We answer and solve your customers' technical questions, so your team can get on with its own work.</p>
+          <ul><li>Ticket handling</li><li>Escalations</li><li>Help articles</li></ul>
+        </div>
+        <div>
+          <h3>SPF, DKIM and DMARC</h3>
+          <p>We set up and fix the records that show other mail systems which emails are really from you.</p>
+          <ul><li>Check of your current setup</li><li>Setup and fixes</li><li>DMARC reports explained</li></ul>
+        </div>
+        <div>
+          <h3>White label support</h3>
+          <p>For IT providers and software companies. We work as your support team, under your brand.</p>
+          <ul><li>Replies in your name</li><li>Your ticket system</li><li>Your support processes</li></ul>
         </div>
       </div>
-      <div data-recent></div>
+      <p class="foot-link"><a class="more" href="services.html" data-track="services_click" data-label="home_services">Services and prices →</a></p>
+    </div>
+  </section>
 
-      <div class="apps">
-        <!-- To add a new app: copy this <a class="app"> block, change the link, colour (--c), icon, text and tags. -->
-        <a class="app" href="driving/" data-track="app_open" data-label="driving_card" style="--c:#34b27b">
-          <div class="app-top">
-            <div class="app-icon" aria-hidden="true">🚗</div>
-            <div>
-              <h3>Theory Test Practice</h3>
-              <div class="cat">Learning · Driving</div>
-            </div>
-          </div>
-          <p>Practise for the Irish driver theory test. Timed mock exams, road signs and practice by topic for car, tractor, motorcycle, truck and bus.</p>
-          <div class="tags"><span>878 questions</span><span>Car &amp; tractor</span><span>Motorbike</span><span>Truck &amp; bus</span></div>
-          <span class="go">Start practising →</span>
-        </a>
-
-        <a class="app" href="citizenship/" data-track="app_open" data-label="citizenship_card" style="--c:#5aa9f0">
-          <div class="app-top">
-            <div class="app-icon" aria-hidden="true">🛂</div>
-            <div>
-              <h3>Citizenship Calculator</h3>
-              <div class="cat">Immigration · Naturalisation</div>
-            </div>
-          </div>
-          <p>Enter your IRP stamps and trips abroad to count your reckonable residence and find the earliest date you can apply for Irish citizenship.</p>
-          <div class="tags"><span>All stamps</span><span>Application tracker</span><span>FAQ</span></div>
-          <span class="go">Check my date →</span>
-        </a>
-
-        <a class="app" href="salary/" data-track="app_open" data-label="salary_card" style="--c:#a78bfa">
-          <div class="app-top">
-            <div class="app-icon" aria-hidden="true">💶</div>
-            <div>
-              <h3>Take-Home Pay Calculator</h3>
-              <div class="cat">Money · Tax · Budget 2027</div>
-            </div>
-          </div>
-          <p>See your pay after income tax, USC and PRSI per month, week, day and hour – and how much better off you'll be after Budget 2027.</p>
-          <div class="tags"><span>2025–2027</span><span>Married &amp; single</span><span>Annual leave</span></div>
-          <span class="go">Calculate my pay →</span>
-        </a>
-
-        <a class="app" href="rent/" data-track="app_open" data-label="rent_card" style="--c:#2dd4bf">
-          <div class="app-top">
-            <div class="app-icon" aria-hidden="true">🏠</div>
-            <div>
-              <h3>Rent Increase &amp; Notice Checker</h3>
-              <div class="cat">Housing · Renting · 2026 rules</div>
-            </div>
-          </div>
-          <p>Is your rent increase legal? Check the maximum rent, the earliest date it can start, and how much notice is needed to end a tenancy – for tenants and landlords.</p>
-          <div class="tags"><span>2% cap</span><span>Notice periods</span><span>Every county</span></div>
-          <span class="go">Check my rent →</span>
-        </a>
-
-        <a class="app" href="mortgage/" data-track="app_open" data-label="mortgage_card" style="--c:#fbbf24">
-          <div class="app-top">
-            <div class="app-icon" aria-hidden="true">🔑</div>
-            <div>
-              <h3>Mortgage Calculator</h3>
-              <div class="cat">Money · Buying a home</div>
-            </div>
-          </div>
-          <p>How much can you borrow? See the house price you can afford, the deposit, stamp duty and fees you need, and your repayments – first-time buyers and movers.</p>
-          <div class="tags"><span>Help to Buy</span><span>Sole or joint</span><span>Every county</span></div>
-          <span class="go">See what I can borrow →</span>
-        </a>
-
-        <a class="app" href="stamp-duty/" data-track="app_open" data-label="stamp_card" style="--c:#fb7185">
-          <div class="app-top">
-            <div class="app-icon" aria-hidden="true">🧾</div>
-            <div>
-              <h3>Stamp Duty &amp; Property Tax</h3>
-              <div class="cat">Money · Buying a home · LPT</div>
-            </div>
-          </div>
-          <p>Stamp duty, solicitor and every other cost of buying a home – plus your Local Property Tax for 2026 and 2027 in every council.</p>
-          <div class="tags"><span>1% · 2% · 6%</span><span>Buying costs</span><span>LPT bands</span></div>
-          <span class="go">Calculate my costs →</span>
-        </a>
-
-        <a class="app" href="welfare/" data-track="app_open" data-label="welfare_card" style="--c:#7dd3fc">
-          <div class="app-top"><div class="app-icon" aria-hidden="true">🤝</div><div><h3>Social Welfare Rates 2027</h3><div class="cat">Money · Benefits · Budget 2027</div></div></div>
-          <p>Your new weekly rate from January 2027 for every payment – State Pension, Jobseeker's, Carer's, Disability, One-Parent Family – plus your Christmas Bonus.</p>
-          <div class="tags"><span>Christmas Bonus</span><span>Child Benefit dates</span><span>30 payments</span></div>
-          <span class="go">Check my payment →</span>
-        </a>
-
-        <a class="app" href="auto-enrolment/" data-track="app_open" data-label="pension_card" style="--c:#86efac">
-          <div class="app-top"><div class="app-icon" aria-hidden="true">🌱</div><div><h3>Auto-Enrolment Pension</h3><div class="cat">Money · Pensions · MyFutureFund</div></div></div>
-          <p>Auto-enrolled in MyFutureFund? See what comes out of your pay, what your employer and the State add, and what you could have at 66.</p>
-          <div class="tags"><span>Rates to 2035</span><span>Opt-out windows</span><span>By salary</span></div>
-          <span class="go">Check my pension →</span>
-        </a>
-
-        <a class="app" href="cao/" data-track="app_open" data-label="cao_card" style="--c:#a5b4fc">
-          <div class="app-top"><div class="app-icon" aria-hidden="true">🎓</div><div><h3>CAO Points Calculator 2027</h3><div class="cat">Education · Leaving Cert · College</div></div></div>
-          <p>Work out your CAO points (maths bonus and LCVP included) and see 10–15 courses they could get you – with 2026 points for every course and college.</p>
-          <div class="tags"><span>1,475 courses</span><span>29 colleges</span><span>HEAR &amp; DARE</span></div>
-          <span class="go">Calculate my points →</span>
-        </a>
-
-        <a class="app" href="tax-refund/" data-track="app_open" data-label="taxrefund_card" style="--c:#5eead4">
-          <div class="app-top"><div class="app-icon" aria-hidden="true">💸</div><div><h3>Am I Owed a Tax Refund?</h3><div class="cat">Money · Tax · Revenue</div></div></div>
-          <p>Rent, doctor and dentist bills, working from home, your job's flat-rate expenses and more – see what you could claim back to 2022. 2022 closes 31 December.</p>
-          <div class="tags"><span>Rent credit</span><span>Medical</span><span>68 jobs</span></div>
-          <span class="go">Check my refund →</span>
-        </a>
-
-        <a class="app" href="bank-holidays/" data-track="app_open" data-label="holidays_card" style="--c:#fcd34d">
-          <div class="app-top"><div class="app-icon" aria-hidden="true">📅</div><div><h3>Bank Holidays 2027 &amp; Leave Planner</h3><div class="cat">Everyday · Work · School holidays</div></div></div>
-          <p>All 10 bank holidays, school holiday dates, and a planner that turns your annual leave into the most days off in a row.</p>
-          <div class="tags"><span>Countdown</span><span>School breaks</span><span>Add to calendar</span></div>
-          <span class="go">Plan my time off →</span>
-        </a>
-
-        <a class="app" href="solar/" data-track="app_open" data-label="solar_card" style="--c:#fbbf24">
-          <div class="app-top"><div class="app-icon" aria-hidden="true">☀️</div><div><h3>Solar Panel Calculator</h3><div class="cat">Home · Energy · SEAI grants</div></div></div>
-          <p>Are solar panels worth it for your home? See your payback, the SEAI grant and what you'd save, with a 25-year graph for your county.</p>
-          <div class="tags"><span>€1,800 + €600 battery grant</span><span>26 counties</span><span>Payback graph</span></div>
-          <span class="go">Check my payback →</span>
-        </a>
-
-        <a class="app" href="pip-game/" data-track="app_open" data-label="pip_card" style="--c:#c4b5fd">
-          <div class="app-top"><div class="app-icon" aria-hidden="true">🦊</div><div><h3>Pip's Star Hunt</h3><div class="cat">Kids · Game · 20 levels</div></div></div>
-          <p>A gentle touch game for little explorers: guide Pip the Lantern Fox through the dark meadow and find every fallen star.</p>
-          <div class="tags"><span>Free</span><span>Phone &amp; tablet</span><span>No sign-up</span></div>
-          <span class="go">Play now →</span>
-        </a>
-
-        <a class="app" href="work-permit/" data-track="app_open" data-label="permit_card" style="--c:#a5b4fc">
-          <div class="app-top"><div class="app-icon" aria-hidden="true">💼</div><div><h3>Work Permit Salary Checker</h3><div class="cat">Work · Immigration · 2026 minimums</div></div></div>
-          <p>Is your pay high enough for an Irish employment permit or your renewal? Check it against the new minimums from 1 March 2026.</p>
-          <div class="tags"><span>GEP €36,605</span><span>Critical Skills €40,904</span><span>Graduate rates</span></div>
-          <span class="go">Check my salary →</span>
-        </a>
-
-        <a class="app new" data-track="app_suggest" href="mailto:jean@tavion.ie?subject=App%20idea%20for%20Tavion">
-          <div class="app-icon" aria-hidden="true">✨</div>
-          <h3>More apps on the way</h3>
-          <p style="margin-top:8px">New free tools are being added regularly. Got an idea for something useful? Tell us.</p>
-          <span class="go">Suggest an app →</span>
-        </a>
+  <section id="how">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <div class="three">
+        <div><span class="step">1</span><h3>A 30-minute call</h3><p>Tell us what's going wrong or taking up your time. There's no commitment.</p></div>
+        <div><span class="step">2</span><h3>A clear proposal</h3><p>Within 48 hours you get the scope and the price in writing.</p></div>
+        <div><span class="step">3</span><h3>We get to work</h3><p>We work with the tools you already use and keep you updated as we go.</p></div>
       </div>
     </div>
   </section>
 
-  <section>
-    <div class="wrap">
-      <div class="share-box">
-        <div>
-          <h2>Know someone who'd find these useful?</h2>
-          <p>Share Tavion with friends and family — it's free for everyone.</p>
-        </div>
-        <div class="share-btns" id="share"></div>
+  <section id="about">
+    <div class="wrap two">
+      <h2>You deal directly with the person doing the work</h2>
+      <div>
+        <p><strong>Tavion is run by Jean Camargo</strong> from Longford. Jean's background is in email security and technical support for IT providers, and in production support for regulated fintech systems.</p>
+        <p>Jean also holds an MSc in Artificial Intelligence, and works in English and Portuguese.</p>
       </div>
     </div>
   </section>
 
-  <section>
+  <section class="strip" aria-label="Free apps">
     <div class="wrap">
-      <div class="svc">
-        <div>
-          <h2>Need IT help for your business?</h2>
-          <p>Tavion also provides technical support, automation and app development for businesses across Ireland and Europe.</p>
-          <a class="btn" href="services.html" data-track="services_click" data-label="home_strip">See IT services &amp; pricing →</a>
-        </div>
-        <ul>
-          <li>Technical &amp; managed support</li>
-          <li>Microsoft 365, identity &amp; security</li>
-          <li>Python &amp; workflow automation</li>
-          <li>Custom web &amp; app development</li>
-        </ul>
-      </div>
+      <p>We also build free tools for everyday life in Ireland, from take-home pay to CAO points.</p>
+      <a class="more" href="apps/" data-track="apps_click" data-label="home_strip">See the free apps →</a>
     </div>
   </section>
 
   <section id="contact" class="contact">
     <div class="wrap">
-      <h2>Get in touch</h2>
-      <p>Questions, feedback or an app idea? We'd love to hear from you.</p>
-      <a class="btn primary" href="mailto:jean@tavion.ie" data-track="contact_click" data-label="home">jean@tavion.ie</a>
+      <h2>Tell us what you need help with</h2>
+      <p class="intro">Email or ring, and we'll arrange a time to talk.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:jean@tavion.ie?subject=Book%20a%20call%20with%20Tavion" data-track="contact_click" data-label="home_contact">jean@tavion.ie</a>
+        <a class="more" href="tel:+353871217855" data-track="contact_click" data-label="home_phone">+353 87 121 7855</a>
+      </div>
     </div>
   </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <p>© <span id="year"></span> TAVION LIMITED · All rights reserved · <a href="https://www.facebook.com/groups/1654910890013938" target="_blank" rel="noopener" data-track="community_click" data-label="fb_group_footer">👥 Facebook community</a> · <a href="about.html">About</a> · <a href="contact.html">Contact</a> · <a href="editorial-policy.html">Editorial policy</a> · <a href="privacy.html">Privacy &amp; cookies</a></p>
-    <p>TAVION LIMITED (CRO 800757), registered office: 7 Sandy Lane, Richmond Street, Longford, N39 NY20, Ireland</p>
+    <p><a href="services.html">Services and prices</a> · <a href="apps/">Free apps</a> · <a href="about.html">About</a> · <a href="contact.html">Contact</a> · <a href="editorial-policy.html">Editorial policy</a> · <a href="privacy.html">Privacy &amp; cookies</a></p>
+    <p>© <span id="year">2026</span> TAVION LIMITED (CRO 800757), registered office: 7 Sandy Lane, Richmond Street, Longford, N39 NY20, Ireland</p>
   </div>
 </footer>
 
-<script>
-  document.getElementById("year").textContent = new Date().getFullYear();
-  (function () {
-    var url = "https://tavion.ie/";
-    var text = "Free handy apps made in Ireland — no sign-up needed, including a free driver theory test practice:";
-    document.getElementById("share").innerHTML =
-      '<a class="btn wa" data-track="share" data-method="whatsapp" data-label="tavion_home" target="_blank" rel="noopener" href="https://wa.me/?text=' + encodeURIComponent(text + " " + url) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>WhatsApp</a>' +
-      '<a class="btn fb" data-track="share" data-method="facebook" data-label="tavion_home" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>Facebook</a>';
-  })();
-</script>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>

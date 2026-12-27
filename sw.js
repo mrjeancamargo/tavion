@@ -5,8 +5,8 @@
  * Other sites (Google Analytics, AdSense, fonts) are never touched.
  * Bump VERSION whenever this file changes.
  */
-var VERSION = "tavion-v3";
-var CORE = ["/", "/offline.html", "/assets/tavion.js", "/images/icon-192.png", "/images/favicon.png", "/manifest.webmanifest"];
+var VERSION = "tavion-v4";
+var CORE = ["/", "/apps/", "/offline.html", "/assets/tavion.js", "/images/icon-192.png", "/images/favicon.png", "/manifest.webmanifest"];
 
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(VERSION).then(function (c) { return c.addAll(CORE); }).then(function () { return self.skipWaiting(); }));

@@ -3,7 +3,7 @@
   "short_name": "Tavion",
   "description": "Free Irish calculators and tools: take-home pay, social welfare, mortgage, stamp duty, rent rights, pension, citizenship and theory test practice. No sign-up.",
   "id": "/",
-  "start_url": "/?source=app",
+  "start_url": "/apps/?source=app",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait-primary",
