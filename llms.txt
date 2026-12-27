@@ -1,6 +1,6 @@
 # Tavion
 
-> Free, simple web apps for everyday life in Ireland. No sign-up, nothing to install. Made in Ireland.
+> IT services for businesses (outsourced technical support, white label support, SPF/DKIM/DMARC email setup), and free, simple web apps for everyday life in Ireland with no sign-up.
 
 ## Apps
 
@@ -129,4 +129,5 @@
 ## Optional
 
 - [IT services](https://tavion.ie/services.html)
+- [All free apps](https://tavion.ie/apps/)
 - [Privacy](https://tavion.ie/privacy.html)

@@ -203,7 +203,7 @@ def page(filename, title, desc, body, active=None, jsonld=(), crumbs=None, slot=
 {ld}</head>
 <body>
 <header class="top">
-  <div class="wrap bar"><a class="logo" href="./"><b>€</b> Take-Home Pay</a><a class="small" href="../" data-track="apps_click" data-label="salary_header">More Tavion apps</a></div>
+  <div class="wrap bar"><a class="logo" href="./"><b>€</b> Take-Home Pay</a><a class="small" href="../apps/" data-track="apps_click" data-label="salary_header">More Tavion apps</a></div>
   <nav class="tabs" aria-label="Sections"><div class="wrap">{tabs}</div></nav>
 </header>
 <main class="wrap">
@@ -219,7 +219,7 @@ def page(filename, title, desc, body, active=None, jsonld=(), crumbs=None, slot=
     <p>After tax: {footer_sal}</p>
     <p>Figures checked against Revenue's tax charts and Budget 2027 (announced 6 October 2026) in {CHECKED}. This is a free, independent tool from <a href="../">Tavion</a> and is not affiliated with Revenue or the Government of Ireland. Results are estimates for a full tax year – your payslip can differ (for example with benefit-in-kind, health insurance, emergency tax or a mid-year start). Official source: <a href="{REVENUE}" rel="noopener">revenue.ie</a>.</p>
     <p>Also free: <a href="../mortgage/" data-track="cross_app" data-label="mortgage">🔑 Mortgage calculator – how much can I borrow?</a> · <a href="../rent/" data-track="cross_app" data-label="rent">🏠 Rent increase checker</a> · <a href="../stamp-duty/" data-track="cross_app" data-label="stamp">🧾 Stamp duty calculator</a> · <a href="../welfare/" data-track="cross_app" data-label="welfare">🤝 Social welfare rates 2027</a> · <a href="../auto-enrolment/" data-track="cross_app" data-label="pension">🌱 Auto-enrolment pension</a></p>
-    <p><a href="https://www.facebook.com/groups/1654910890013938" target="_blank" rel="noopener" data-track="community_click" data-label="fb_group_footer">👥 Facebook community</a> · <a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../editorial-policy.html">Editorial policy</a> · <a href="../privacy.html">Privacy &amp; cookies</a> · <a href="../" data-track="apps_click" data-label="salary_footer">More free apps from Tavion</a></p>
+    <p><a href="https://www.facebook.com/groups/1654910890013938" target="_blank" rel="noopener" data-track="community_click" data-label="fb_group_footer">👥 Facebook community</a> · <a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../editorial-policy.html">Editorial policy</a> · <a href="../privacy.html">Privacy &amp; cookies</a> · <a href="../apps/" data-track="apps_click" data-label="salary_footer">More free apps from Tavion</a></p>
   </div>
 </footer>
 <script src="js/site.js"></script>{extra}
@@ -790,7 +790,7 @@ def write_llms():
     ex = {a: (calc(CURRENT, a), calc(NEXT, a)) for a in (30000, 40000, 50000, 60000, 80000, 100000)}
     lines = [
         "# Tavion", "",
-        "> Free, simple web apps for everyday life in Ireland. No sign-up, nothing to install. Made in Ireland.", "",
+        "> IT services for businesses (email security, Microsoft 365, technical support, cloud monitoring), and free, simple web apps for everyday life in Ireland with no sign-up.", "",
         "## Apps", "",
         "- [Irish Take-Home Pay Calculator](https://tavion.ie/salary/): salary after income tax, USC and PRSI for 2025, 2026 and 2027 (Budget 2027); single, single parent, married one/two incomes (joint assessment), medical card USC, pension, Rent Tax Credit. Net pay per year, month, fortnight, week, day and hour.",
         "- [Driver Theory Test Practice](https://tavion.ie/driving/): free Irish driver theory test practice for car and motorcycle, 40-question mock exams.",
@@ -810,7 +810,7 @@ def write_llms():
         f"- Employee PRSI: {pct(c['prsi']['jan'])} ({CURRENT}, {pct(c['prsi']['oct'])} from 1 Oct); {pct(n['prsi']['jan'])} ({NEXT}, {pct(n['prsi']['oct'])} from 1 Oct). None at €352/week or less.",
     ] + [f"- {eur(a)} after tax (single PAYE): {eur(p[0]['net'])}/year ({eur(p[0]['net'] / 12)}/month) in {CURRENT}; {eur(p[1]['net'])}/year ({eur(p[1]['net'] / 12)}/month) in {NEXT}. Details: https://tavion.ie/salary/{slug(a)}" for a, p in ex.items()] + [
         "", "## Optional", "",
-        "- [IT services](https://tavion.ie/services.html)", "- [Privacy](https://tavion.ie/privacy.html)", ""]
+        "- [IT services](https://tavion.ie/services.html)", "- [All free apps](https://tavion.ie/apps/)", "- [Privacy](https://tavion.ie/privacy.html)", ""]
     with open(os.path.join(REPO, "llms.txt"), "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(lines))
     # Other apps add their own sections to llms.txt – put them back.

@@ -295,7 +295,7 @@ def page(filename, title, desc, body, active=None, jsonld=(), crumbs=None, slot=
 {ld}</head>
 <body>
 <header class="top">
-  <div class="wrap bar"><a class="logo" href="./"><b>🛂</b> Citizenship Calculator</a><span><a class="lang" href="pt/{(filename if filename != "index.html" else "") if paired else ""}" hreflang="pt-BR" lang="pt-BR" data-track="language_switch" data-label="pt">🇧🇷 Português</a><a class="small hide-s" style="margin-left:14px" href="../" data-track="apps_click" data-label="citizenship_header">More Tavion apps</a></span></div>
+  <div class="wrap bar"><a class="logo" href="./"><b>🛂</b> Citizenship Calculator</a><span><a class="lang" href="pt/{(filename if filename != "index.html" else "") if paired else ""}" hreflang="pt-BR" lang="pt-BR" data-track="language_switch" data-label="pt">🇧🇷 Português</a><a class="small hide-s" style="margin-left:14px" href="../apps/" data-track="apps_click" data-label="citizenship_header">More Tavion apps</a></span></div>
   <nav class="tabs" aria-label="Sections"><div class="wrap">{tabs}</div></nav>
 </header>
 <main class="wrap">
@@ -310,7 +310,7 @@ def page(filename, title, desc, body, active=None, jsonld=(), crumbs=None, slot=
     <nav aria-label="Citizenship pages"><a href="./">Calculator</a><a href="whats-changing.html">What's changing</a><a href="tracker.html">Application tracker</a><a href="stamps.html">All stamps</a><a href="requirements.html">Requirements &amp; fees</a><a href="faq.html">FAQ</a></nav>
     <p>Stamps explained: {footer_stamps}</p>
     <p>Information checked against Immigration Service Delivery (ISD) guidance in {CHECKED}. This is an independent, free tool from <a href="../">Tavion</a> and is not affiliated with ISD or the Department of Justice. It is general information, not legal advice – your official reckonable residence is assessed by ISD when you apply. Official source: <a href="{ISD}" rel="noopener">irishimmigration.ie</a>.</p>
-    <p><a href="https://www.facebook.com/groups/1654910890013938" target="_blank" rel="noopener" data-track="community_click" data-label="fb_group_footer">👥 Facebook community</a> · <a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../editorial-policy.html">Editorial policy</a> · <a href="../privacy.html">Privacy &amp; cookies</a> · <a href="../" data-track="apps_click" data-label="citizenship_footer">More free apps from Tavion</a></p>
+    <p><a href="https://www.facebook.com/groups/1654910890013938" target="_blank" rel="noopener" data-track="community_click" data-label="fb_group_footer">👥 Facebook community</a> · <a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../editorial-policy.html">Editorial policy</a> · <a href="../privacy.html">Privacy &amp; cookies</a> · <a href="../apps/" data-track="apps_click" data-label="citizenship_footer">More free apps from Tavion</a></p>
   </div>
 </footer>
 <script src="js/site.js"></script>{extra}
@@ -812,7 +812,7 @@ def pt_page(fn, title, desc, body, active=None, jsonld=(), crumb=None, slot="con
 {ld}</head>
 <body>
 <header class="top">
-  <div class="wrap bar"><a class="logo" href="./"><b>🛂</b> Cidadania Irlandesa</a><span><a class="lang" href="../{f}" hreflang="en-IE" lang="en" data-track="language_switch" data-label="en">🇮🇪 English</a><a class="small hide-s" style="margin-left:14px" href="../../" data-track="apps_click" data-label="citizenship_header_pt">Mais apps (em inglês)</a></span></div>
+  <div class="wrap bar"><a class="logo" href="./"><b>🛂</b> Cidadania Irlandesa</a><span><a class="lang" href="../{f}" hreflang="en-IE" lang="en" data-track="language_switch" data-label="en">🇮🇪 English</a><a class="small hide-s" style="margin-left:14px" href="../../apps/" data-track="apps_click" data-label="citizenship_header_pt">Mais apps (em inglês)</a></span></div>
   <nav class="tabs" aria-label="Seções"><div class="wrap">{tabs}</div></nav>
 </header>
 <main class="wrap">
@@ -827,7 +827,7 @@ def pt_page(fn, title, desc, body, active=None, jsonld=(), crumb=None, slot="con
     <nav aria-label="Páginas de cidadania"><a href="./">Calculadora</a><a href="whats-changing.html">O que pode mudar</a><a href="tracker.html">Acompanhar pedido</a><a href="stamps.html">Todos os stamps</a><a href="requirements.html">Requisitos e taxas</a><a href="faq.html">Dúvidas</a><a href="../updates.html" hreflang="en">Atualizações (em inglês)</a></nav>
     <p>Stamps explicados: {stamps}</p>
     <p>Informações conferidas com as orientações do Immigration Service Delivery (ISD) em {PT.CHECKED}. Esta é uma ferramenta gratuita e independente da <a href="../../">Tavion</a>, sem ligação com o ISD ou o Department of Justice. É informação geral, não aconselhamento jurídico – a sua reckonable residence oficial é avaliada pelo ISD quando você solicita. Fonte oficial: <a href="{ISD}" rel="noopener">irishimmigration.ie</a>.</p>
-    <p>Em inglês: <a href="../../about.html">Sobre</a> · <a href="../../contact.html">Contato</a> · <a href="../../editorial-policy.html">Política editorial</a> · <a href="../../privacy.html">Privacidade e cookies</a> · <a href="../../" data-track="apps_click" data-label="citizenship_footer_pt">Mais apps gratuitos da Tavion</a></p>
+    <p>Em inglês: <a href="../../about.html">Sobre</a> · <a href="../../contact.html">Contato</a> · <a href="../../editorial-policy.html">Política editorial</a> · <a href="../../privacy.html">Privacidade e cookies</a> · <a href="../../apps/" data-track="apps_click" data-label="citizenship_footer_pt">Mais apps gratuitos da Tavion</a></p>
   </div>
 </footer>
 <script src="../js/site.js"></script>{extra}

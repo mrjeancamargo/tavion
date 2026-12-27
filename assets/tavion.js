@@ -117,7 +117,7 @@ window.TAVION = {
  *  - TAVION.next(container, [{t, s, href, label}])  → "Next step" card after a calculator result
  *  - static <div class="tv-next"> cards from the page builders get the same look
  *  - quick checks: <div class="tv-check" data-check="id"> with <button data-a="0"> … and <div class="tv-ans" data-for="0" hidden>
- *  - "Continue where you left off" strip on the home page (last pages viewed, stored only in this browser)
+ *  - "Continue where you left off" strip on the apps page (last pages viewed, stored only in this browser)
  *  - "Copy link" button added to every share box
  * Tracked as next_step, quick_check, continue_click and copy_link.
  */
@@ -173,8 +173,9 @@ window.TAVION = {
     track("quick_check", { label: box.getAttribute("data-check") || "check", result: b.textContent.trim().slice(0, 40) });
   });
 
-  // Remember recently viewed pages (this browser only) and show them on the home page.
-  var path = location.pathname, isHome = path === "/" || path === "/index.html";
+  // Remember recently viewed pages (this browser only) and show them on the apps page.
+  var path = location.pathname, isHome = /^\/apps\/(index\.html)?$/.test(path),
+      isBusiness = /^\/(index\.html|services\.html)?$/.test(path);  // the IT services pages: no app extras here
   var recent = []; try { recent = JSON.parse(store.get("tavion_recent2") || "[]"); } catch (e) {}
   document.addEventListener("DOMContentLoaded", function () {
     if (isHome) {
@@ -185,7 +186,7 @@ window.TAVION = {
           return '<a href="' + esc(r.p + (r.q || "")) + '" data-track="continue_click" data-label="' + esc(r.p) + '">' + esc(r.t) + '</a>';
         }).join("") + '</div></div>';
       }
-    } else if (!/404|offline|question|results|privacy/.test(path)) {
+    } else if (!isBusiness && !/404|offline|question|results|privacy/.test(path)) {
       // The page title is fixed; some h1s change while the page is used (quiz questions, results).
       var t = document.title.split(/ [–|-] /)[0] || (document.querySelector("h1") || {}).textContent || "";
       t = t.trim().slice(0, 60);
@@ -227,6 +228,7 @@ window.TAVION = {
   }
 
   var track = function (n, p) { if (window.TAVION && TAVION.track) TAVION.track(n, p || {}); };
+  if (/^\/(index\.html|services\.html)?$/.test(location.pathname)) return;  // never offer the app on the IT services pages
   var standalone = (window.matchMedia && matchMedia("(display-mode: standalone)").matches) || navigator.standalone === true;
   if (standalone) { track("app_open", { label: location.pathname }); return; }
 

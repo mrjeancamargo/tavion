@@ -80,6 +80,478 @@
   "LM097": {
    "checked": "2026-12-24",
    "why": "page has almost no readable text"
+  },
+  "LM101": {
+   "checked": "2026-12-24",
+   "why": "page has almost no readable text"
+  },
+  "DB510": {
+   "checked": "2026-12-25",
+   "why": "page has almost no readable text"
+  },
+  "DB517": {
+   "checked": "2026-12-25",
+   "why": "page has almost no readable text"
+  },
+  "DB518": {
+   "checked": "2026-12-25",
+   "why": "page has almost no readable text"
+  },
+  "DB531": {
+   "checked": "2026-12-25",
+   "why": "page has almost no readable text"
+  },
+  "DB535": {
+   "checked": "2026-12-25",
+   "why": "page has almost no readable text"
+  },
+  "DB567": {
+   "checked": "2026-12-25",
+   "why": "page has almost no readable text"
+  },
+  "TU866": {
+   "checked": "2026-12-25",
+   "why": "HTTP 404 from the CAO link"
+  },
+  "DK868": {
+   "checked": "2026-12-25",
+   "why": "HTTP 403 from the CAO link"
+  },
+  "TU882": {
+   "checked": "2026-12-25",
+   "why": "HTTP 404 from the CAO link"
+  },
+  "LM103": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "DL858": {
+   "checked": "2026-12-26",
+   "why": "Course starts at a partner school abroad, not in Ireland; the page template only fits Irish campuses, and luca-arts.be gives almost no readable text to scripts. Needs its own campus source"
+  },
+  "DL859": {
+   "checked": "2026-12-26",
+   "why": "Course starts at a partner school abroad, not in Ireland; the page template only fits Irish campuses. Needs its own campus source"
+  },
+  "DL860": {
+   "checked": "2026-12-26",
+   "why": "Course starts at a partner school abroad, not in Ireland; the page template only fits Irish campuses. Needs its own campus source"
+  },
+  "DL861": {
+   "checked": "2026-12-26",
+   "why": "Course starts at a partner school abroad, not in Ireland; the page template only fits Irish campuses. Needs its own campus source"
+  },
+  "GY136": {
+   "checked": "2026-12-26",
+   "why": "HTTP 404 from the CAO link"
+  },
+  "DB502": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "DB503": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "DB516": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR113": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR173": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR188": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR197": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR231": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR240": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR241": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR263": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR328": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR443": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR455": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR457": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR479": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR482": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR485": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR580": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR581": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR582": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR665": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR758": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "DK827": {
+   "checked": "2026-12-26",
+   "why": "HTTP 403 from the CAO link"
+  },
+  "TR111": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR112": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR114": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR117": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR166": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR177": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR179": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR198": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR202": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR207": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR208": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR209": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR212": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR214": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR228": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR230": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR233": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR239": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR262": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR269": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR272": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR276": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR277": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR311": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR312": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR320": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR322": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR323": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR324": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR325": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR326": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR332": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR447": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR449": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR454": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR546": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR547": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR548": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR554": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR563": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR564": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR565": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR566": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR587": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR588": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR589": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR592": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR597": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR598": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR599": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR629": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR635": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR636": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR638": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR639": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR662": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR663": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR664": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR666": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR667": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR668": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR669": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR670": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR671": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR672": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR756": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR757": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "TR759": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "MT815": {
+   "checked": "2026-12-26",
+   "why": "page does not mention this course"
+  },
+  "DB534": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "DB571": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "DB572": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "DB573": {
+   "checked": "2026-12-26",
+   "why": "page has almost no readable text"
+  },
+  "DK720": {
+   "checked": "2026-12-26",
+   "why": "HTTP 403 from the CAO link"
+  },
+  "DK722": {
+   "checked": "2026-12-26",
+   "why": "HTTP 403 from the CAO link"
+  },
+  "DK723": {
+   "checked": "2026-12-26",
+   "why": "HTTP 403 from the CAO link"
+  },
+  "DK725": {
+   "checked": "2026-12-26",
+   "why": "HTTP 403 from the CAO link"
+  },
+  "DK726": {
+   "checked": "2026-12-26",
+   "why": "HTTP 403 from the CAO link"
   }
  },
  "colleges_blocked": {
@@ -89,5 +561,12 @@
   "SC": "Setanta refused (403)",
   "NC": "NCI link returns 404"
  },
- "url_fixes": {}
+ "url_fixes": {
+  "AD102": "https://www.ncad.ie/undergraduate/school-of-design/graphic-design/",
+  "AD103": "https://www.ncad.ie/undergraduate/school-of-design/textile-and-surface-design/",
+  "AD104": "https://www.ncad.ie/undergraduate/school-of-fine-art/fine-art-painting/",
+  "RC007": "https://www.rcsi.com/dublin/undergraduate/dentistry",
+  "GY128": "https://www.universityofgalway.ie/courses/undergraduate-courses/arts-global-languages.html",
+  "GY320": "https://www.universityofgalway.ie/courses/undergraduate-courses/physics-with-options.html"
+ }
 }

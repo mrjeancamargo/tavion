@@ -1,11 +1,15 @@
 {
 "https://tavion.ie/": {
-"d": "2026-12-20",
-"h": "c11fa1fd744c526d1f23068008cece08ddf07d9f"
+"d": "2026-12-27",
+"h": "807ca9077c3540455bb2ec86191c25a1c72930a7"
 },
 "https://tavion.ie/about.html": {
-"d": "2026-12-03",
-"h": "560a7d57977fd148c58c14bbc67ec2a5366fe85e"
+"d": "2026-12-27",
+"h": "7fe5727f14dee956bf77db5583967703cb629e14"
+},
+"https://tavion.ie/apps/": {
+"d": "2026-12-26",
+"h": "2e278cbf0937e978e6e5b84e55a113fb1ab0f3de"
 },
 "https://tavion.ie/auto-enrolment/": {
 "d": "2026-12-03",
@@ -508,80 +512,80 @@
 "h": "31e9fbd411a287b520f48995b4f84dcd6320fb7b"
 },
 "https://tavion.ie/cao/ac137-liberal-arts-american-college-dublin.html": {
-"d": "2026-12-06",
-"h": "38a76fe34de644829d715002b8fc7c0f18eae7fb"
+"d": "2026-12-25",
+"h": "f99d7ff1488548117349f776e58ea69ab5ac79b4"
 },
 "https://tavion.ie/cao/ad101-first-year-art-and-design-common-entry-ncad.html": {
-"d": "2026-12-06",
-"h": "0c9ad2086405306092afc75f1b91a7307cf05f07"
+"d": "2026-12-25",
+"h": "85e2d9b1d7b04bba105b2e74751173f8934596ba"
 },
 "https://tavion.ie/cao/ad102-graphic-design-and-moving-image-design-ncad.html": {
-"d": "2026-12-06",
-"h": "dc54934629815284356c500e69329650ce775b1c"
+"d": "2026-12-25",
+"h": "40d2788e8e5db56ac3a58bc1dea186cf7adda108"
 },
 "https://tavion.ie/cao/ad103-textile-and-surface-design-and-jewellery-and-objects-ncad.html": {
-"d": "2026-12-06",
-"h": "cf4fb8072c23fe2db36b3bac351d4aafcd8456e1"
+"d": "2026-12-25",
+"h": "eb80a5c9f3f6367c7d0de4744655bf60d3555156"
 },
 "https://tavion.ie/cao/ad104-fine-art-and-applied-art-ncad.html": {
-"d": "2026-12-06",
-"h": "437832540bdd9b51b36f5bd01585dd07dd9b67ce"
+"d": "2026-12-25",
+"h": "fb0753f98034e15b7662894acd960945865c9f72"
 },
 "https://tavion.ie/cao/ad202-education-and-art-or-design-second-level-teaching-ncad.html": {
 "d": "2026-12-23",
 "h": "bae87c7c063968fae4d201adb3a64f1fedb2dc57"
 },
 "https://tavion.ie/cao/ad211-fashion-design-ncad.html": {
-"d": "2026-12-06",
-"h": "c39a98b8b9e2a3e1b30668d06e10bd606113836c"
+"d": "2026-12-25",
+"h": "2cb0681c12a03b104b2806fead94a60fde48557d"
 },
 "https://tavion.ie/cao/ad212-product-design-portfolio-optional-ncad.html": {
-"d": "2026-12-06",
-"h": "f552ee9fe3553670a8b95d266df329279422464c"
+"d": "2026-12-25",
+"h": "fa370548684626a22f87771eaeb3fd2da78e97d2"
 },
 "https://tavion.ie/cao/ad215-visual-culture-ncad.html": {
-"d": "2026-12-06",
-"h": "4073852cbf84e6e0b233e2ba676b6ffa2e6fccc4"
+"d": "2026-12-26",
+"h": "3f260cffc6e2a2adcbdb773ebd4ebb9ca382470d"
 },
 "https://tavion.ie/cao/ad217-illustration-ncad.html": {
-"d": "2026-12-06",
-"h": "bd5a35fc3d357899d222c3dd1c8d782468e2cf4d"
+"d": "2026-12-26",
+"h": "b48a6fba654389107249253567fac5553d04cb43"
 },
 "https://tavion.ie/cao/ad222-interaction-design-portfolio-optional-ncad.html": {
-"d": "2026-12-06",
-"h": "7fcd56c6f1f313073023195cd5f970b9d4c711d3"
+"d": "2026-12-26",
+"h": "6c51a927af5a2b24f5878d524f2b83f65246f64e"
 },
 "https://tavion.ie/cao/all-courses.html": {
 "d": "2026-12-03",
 "h": "33865d5ebe3966cf6ec99f3c25d6eff6dad4bb04"
 },
 "https://tavion.ie/cao/au171-health-science-with-occupational-therapy-studies-atu.html": {
-"d": "2026-12-01",
-"h": "9e6abe7f5eafdaf3498f59b822cfc716595cddb9"
+"d": "2026-12-26",
+"h": "21db7975f3512e3373f894bcbc693fec4589962a"
 },
 "https://tavion.ie/cao/au172-health-science-with-dietetics-studies-atu.html": {
-"d": "2026-12-01",
-"h": "540d9a13e5f78f71af3647202a9a66337005a166"
+"d": "2026-12-26",
+"h": "740a322ae1bcc024ca3e4e816c8b28da8e11ec87"
 },
 "https://tavion.ie/cao/au173-dental-nursing-atu.html": {
-"d": "2026-12-01",
-"h": "4c00fd6fee5ef227141512f1cc482a04ae69fb40"
+"d": "2026-12-26",
+"h": "2375ca75a9b9a2e6fe53eb2b2f707af2212d13c8"
 },
 "https://tavion.ie/cao/au174-pharmacy-technician-atu.html": {
-"d": "2026-12-01",
-"h": "f9bc82dbae53a7cd0f1abcf8f393e43db957f22a"
+"d": "2026-12-26",
+"h": "5536d8f731df81510facd18d0c7283ff20b48f24"
 },
 "https://tavion.ie/cao/au190-early-childhood-care-health-and-education-atu.html": {
-"d": "2026-12-01",
-"h": "6d53789da436d30d992e6c4d6e71b796429da136"
+"d": "2026-12-26",
+"h": "44779858142112781f5c82cb02c3beac38b6e78d"
 },
 "https://tavion.ie/cao/au200-business-common-entry-atu.html": {
-"d": "2026-12-01",
-"h": "3b42fc03315ff6bffeeefa909640b1108654670e"
+"d": "2026-12-26",
+"h": "12f9b844ac7c6db8411fad8247410a38a6837a00"
 },
 "https://tavion.ie/cao/au210-law-with-criminal-justice-atu.html": {
-"d": "2026-12-01",
-"h": "651b1cbae1ac0a800968305792695f253ec45a84"
+"d": "2026-12-26",
+"h": "2121c3f948f3a67cc22cd9eda5f2082725df0e27"
 },
 "https://tavion.ie/cao/au220-culinary-arts-atu.html": {
 "d": "2026-12-01",
@@ -604,32 +608,32 @@
 "h": "a0ff611f7bbd72dfb93bf3671214fe3172086fe5"
 },
 "https://tavion.ie/cao/au241-civil-engineering-atu.html": {
-"d": "2026-12-01",
-"h": "8671db9ce910363d41fa9fe931ba932b96fc87c3"
+"d": "2026-12-26",
+"h": "9b3092b3ed438c2718a90feb8c5f2c28b484a4ea"
 },
 "https://tavion.ie/cao/au242-construction-common-entry-atu.html": {
 "d": "2026-12-01",
 "h": "47d623592fa5b92d4143dd3fd8051e3347d4edbc"
 },
 "https://tavion.ie/cao/au243-building-engineering-common-entry-atu.html": {
-"d": "2026-12-01",
-"h": "b9a0ca9f56f43e5ccec93b3811cba705e9ad5c90"
+"d": "2026-12-26",
+"h": "2475eacc3cf84f54ac2a93afff8b8826ff7c6c7d"
 },
 "https://tavion.ie/cao/au251-mechanical-engineering-atu.html": {
-"d": "2026-12-01",
-"h": "f75908f50790f59d63fbea8e258f1f0989b69d5d"
+"d": "2026-12-26",
+"h": "15c9d535f0ededf018d8240fc27ed6a69519a551"
 },
 "https://tavion.ie/cao/au261-computing-atu.html": {
-"d": "2026-12-01",
-"h": "884c378750196e6c9f5cc09fbebcac3ec829ac0c"
+"d": "2026-12-27",
+"h": "fcb4b6e75036ddf93a3b1809e1b9f9a304e851df"
 },
 "https://tavion.ie/cao/au270-science-common-entry-atu.html": {
-"d": "2026-12-01",
-"h": "98948f4395a13d1eab328fb23d80a97c8dea873d"
+"d": "2026-12-27",
+"h": "ee6cb42c536e3123e6a31098c24301d1356f5b73"
 },
 "https://tavion.ie/cao/au271-veterinary-nursing-atu.html": {
-"d": "2026-12-01",
-"h": "7a193e6845041b2a8c4be6a73b64cb552fad8551"
+"d": "2026-12-27",
+"h": "6b29a11ff3f111e18b587cdc3908352509e65921"
 },
 "https://tavion.ie/cao/au272-agriculture-atu.html": {
 "d": "2026-12-01",
@@ -644,8 +648,8 @@
 "h": "54a51cf0f219daf41203e689e8a643cffb8257e2"
 },
 "https://tavion.ie/cao/au302-marketing-atu.html": {
-"d": "2026-12-06",
-"h": "e62c4b08e2534018bb9c6da865472167c907ce67"
+"d": "2026-12-25",
+"h": "9b4cf52eea90c776d9ab447279d88e935ed5c8b5"
 },
 "https://tavion.ie/cao/au310-llb-law-atu.html": {
 "d": "2026-12-23",
@@ -656,48 +660,48 @@
 "h": "f562128bfdb19f42c522d768cd78a24a2323c0c1"
 },
 "https://tavion.ie/cao/au312-communications-with-english-atu.html": {
-"d": "2026-12-06",
-"h": "f6c1bba97c2e6d5135f4d50a5975520040efc778"
+"d": "2026-12-25",
+"h": "9f32f01d778b77e5285de7510b2029a52cab0016"
 },
 "https://tavion.ie/cao/au320-sports-and-exercise-common-entry-atu.html": {
-"d": "2026-12-06",
-"h": "35ce9fa2a0c5112f16d77ca9f9f5a6a0e0edbd90"
+"d": "2026-12-25",
+"h": "9b362e95edf14fc43fb1bf4b98a76472f1343713"
 },
 "https://tavion.ie/cao/au321-athletic-therapy-and-exercise-rehabilitation-atu.html": {
 "d": "2026-12-23",
 "h": "18c43256be1fbd53e1719c3d593404febdb540bd"
 },
 "https://tavion.ie/cao/au322-hospitality-management-atu.html": {
-"d": "2026-12-06",
-"h": "268e4864d3426101300ff5f835abfaae85f284a0"
+"d": "2026-12-25",
+"h": "7804a7f595f75afee345641a532fa190ac25a0c6"
 },
 "https://tavion.ie/cao/au331-animation-atu.html": {
-"d": "2026-12-06",
-"h": "efd0949b033d9e2b9a3f69905feefaf750d5b12b"
+"d": "2026-12-25",
+"h": "e75b6089d116978020ec23f3209fe582804f9239"
 },
 "https://tavion.ie/cao/au332-film-and-media-production-atu.html": {
-"d": "2026-12-06",
-"h": "822e8211c00b0bc624a7077171a8a9d07e83cd7a"
+"d": "2026-12-25",
+"h": "5791b2817cff6d6c484610ae3a749a034a498c3a"
 },
 "https://tavion.ie/cao/au333-graphic-design-and-illustration-atu.html": {
-"d": "2026-12-06",
-"h": "eafd4f80f662580a0af594367a129edad1f5cf3d"
+"d": "2026-12-25",
+"h": "02b38726509f1a3df58b3a84074a708d26204ac5"
 },
 "https://tavion.ie/cao/au334-fashion-design-with-promotion-atu.html": {
-"d": "2026-12-06",
-"h": "22625ab9428729cf47c7e9581ab7ca63c3aeaaff"
+"d": "2026-12-25",
+"h": "fcecfdcf5c926c78c19888afaf5f834c2eaf88ae"
 },
 "https://tavion.ie/cao/au340-fire-safety-engineering-atu.html": {
 "d": "2026-12-23",
 "h": "b3cf196006588e98e5e733dde2b96c1819b4c266"
 },
 "https://tavion.ie/cao/au341-quantity-surveying-atu.html": {
-"d": "2026-12-06",
-"h": "d8c51088964241ada94ba8aef34ecff45295b6f4"
+"d": "2026-12-25",
+"h": "5dbba881c7aad6c4294f788850b77d647b8da3a3"
 },
 "https://tavion.ie/cao/au342-construction-management-atu.html": {
-"d": "2026-12-06",
-"h": "60fa8f50c70ba0e3a54cdf44d274bdafc0c44dfe"
+"d": "2026-12-25",
+"h": "33d4736872a4bb7d095d9ee235acbb4ac2925481"
 },
 "https://tavion.ie/cao/au343-architectural-technology-atu.html": {
 "d": "2026-12-23",
@@ -712,8 +716,8 @@
 "h": "55709b623989d1abe6b76e8cc7108cb1786090cd"
 },
 "https://tavion.ie/cao/au354-electric-vehicle-engineering-atu.html": {
-"d": "2026-12-01",
-"h": "b90b0c22a25cd4c9e3fc05e79a97033471ee1a26"
+"d": "2026-12-26",
+"h": "f74fbcfae79d6c7e7c0fdeed3c5ae5b62821110e"
 },
 "https://tavion.ie/cao/au360-applied-computing-atu.html": {
 "d": "2026-12-23",
@@ -736,8 +740,8 @@
 "h": "7996a801eef2e7ec821003a1becad06e317b4085"
 },
 "https://tavion.ie/cao/au371-agriculture-common-entry-atu.html": {
-"d": "2026-12-06",
-"h": "39fb08940095387579f2d260b83bf2bc58b5dda4"
+"d": "2026-12-25",
+"h": "fa85b5ccce0ac8fdd319c4d781116009598ac9ad"
 },
 "https://tavion.ie/cao/au372-bioanalytical-science-atu.html": {
 "d": "2026-12-23",
@@ -780,8 +784,8 @@
 "h": "e0692d6d4b55ab581b18f52f663a52296e067360"
 },
 "https://tavion.ie/cao/au401-business-atu.html": {
-"d": "2026-12-01",
-"h": "60d84e13f7a1625c61fcb97a341652aad032b9fa"
+"d": "2026-12-27",
+"h": "0b4ea4e8865818f911f71482906c7cf572a55a72"
 },
 "https://tavion.ie/cao/au426-business-in-tourism-atu.html": {
 "d": "2026-12-01",
@@ -792,24 +796,24 @@
 "h": "b9a54019302a569928bb5ec6d09751ae2ad7c5fa"
 },
 "https://tavion.ie/cao/au491-early-childhood-education-and-care-atu.html": {
-"d": "2026-12-01",
-"h": "78f2fece347225d2f40749b914e9b3345f1e9175"
+"d": "2026-12-27",
+"h": "1148652bd0fcb1fa766a26212d63c31791594147"
 },
 "https://tavion.ie/cao/au501-business-atu.html": {
-"d": "2026-12-01",
-"h": "6c06a785a66897df39c57a0db8347e7a1a6571ee"
+"d": "2026-12-27",
+"h": "a2f3b4d66727022de548e459e7c034a379fb546e"
 },
 "https://tavion.ie/cao/au502-business-information-systems-atu.html": {
-"d": "2026-12-01",
-"h": "a1c4f7b0356c6a26c5d430dd44c15b6c54a64604"
+"d": "2026-12-27",
+"h": "61932c9a068d57ad8e8abc5d120746df341d45c0"
 },
 "https://tavion.ie/cao/au503-marketing-and-sales-atu.html": {
 "d": "2026-12-01",
 "h": "a21f4da8ebd26edb3d1bbeb035fa5b2c61e85f22"
 },
 "https://tavion.ie/cao/au506-agri-business-management-atu.html": {
-"d": "2026-12-01",
-"h": "d0237f79806036e5d007dbac64cc832864d2cf17"
+"d": "2026-12-27",
+"h": "32f327cc6ed8cb40d45ddecc887697af52dafbd3"
 },
 "https://tavion.ie/cao/au518-art-atu.html": {
 "d": "2026-12-01",
@@ -820,8 +824,8 @@
 "h": "9da2b28f04c1070cca886d6de34cb66193e92e20"
 },
 "https://tavion.ie/cao/au531-gastronomy-science-and-food-innovation-atu.html": {
-"d": "2026-12-01",
-"h": "1962611536328d24ce49a4f68d5453330e1d8a8a"
+"d": "2026-12-27",
+"h": "73bf2ffbf8dea9f9a05181ad93ba2c8fad487656"
 },
 "https://tavion.ie/cao/au532-tourism-hospitality-and-event-management-common-entry-atu.html": {
 "d": "2026-12-01",
@@ -840,56 +844,56 @@
 "h": "ea6583892e7be2ae8c1ed75fc07fb08e5b80b95d"
 },
 "https://tavion.ie/cao/au542-software-and-electronic-engineering-atu.html": {
-"d": "2026-12-01",
-"h": "f6b95744eebfad35d390500be23020bc0accec42"
+"d": "2026-12-27",
+"h": "aa59924fc1edb9bfa3ebb7cba5367ad58133cca5"
 },
 "https://tavion.ie/cao/au545-mechanical-engineering-atu.html": {
-"d": "2026-12-01",
-"h": "3f62cf4046f895e607347dd2ab13e793ffd1990a"
+"d": "2026-12-27",
+"h": "3419cb5449c966ba61b71217712634fb4f3f5b50"
 },
 "https://tavion.ie/cao/au547-biomedical-engineering-atu.html": {
-"d": "2026-12-01",
-"h": "0cd3814a90083a2da72060bfbe36d27dc018538d"
+"d": "2026-12-27",
+"h": "b73b6397c8bc415ad82739a3fad25d1903eeeffe"
 },
 "https://tavion.ie/cao/au549-engineering-common-entry-atu.html": {
-"d": "2026-12-01",
-"h": "80def746ad42a00c1172e5239afa36d8fbfd2d82"
+"d": "2026-12-27",
+"h": "541d6985b0dc6ec6b7b903e5d19861ff81a15ee2"
 },
 "https://tavion.ie/cao/au555-applied-freshwater-and-marine-biology-atu.html": {
 "d": "2026-12-01",
 "h": "dbcbe8130de0386048041f8bc85af6eab79cc69a"
 },
 "https://tavion.ie/cao/au556-science-common-entry-atu.html": {
-"d": "2026-12-01",
-"h": "e756e92bfafc89c1e0ee4b6de9cce6535ee255e8"
+"d": "2026-12-27",
+"h": "0f842c7451025fffc543c044e37f87d4a4418b0a"
 },
 "https://tavion.ie/cao/au557-agriculture-and-environmental-management-atu.html": {
 "d": "2026-12-01",
 "h": "66933c89cc659b846701270eee7fc2a19ce8cc4e"
 },
 "https://tavion.ie/cao/au569-applied-biology-and-biopharmaceutical-science-atu.html": {
-"d": "2026-12-01",
-"h": "81220524b5777ddc5a1d0512f0dc4ab2d2143dee"
+"d": "2026-12-27",
+"h": "e8dedf3340762ccdecd4fcfa98a6e5e94bb2a2fc"
 },
 "https://tavion.ie/cao/au576-computing-in-software-development-atu.html": {
-"d": "2026-12-01",
-"h": "17cedea460f5ff6da7a19dadb0642422b265ad55"
+"d": "2026-12-27",
+"h": "e79a6d5ff5355cb00523f0e1da4898bc79775ef6"
 },
 "https://tavion.ie/cao/au577-computing-and-digital-media-atu.html": {
-"d": "2026-12-01",
-"h": "5f0e1cda43ece7e88b672447e0977ccc451b11d5"
+"d": "2026-12-27",
+"h": "9e7cbc79d481cf671eb9551cfa84faa986fe1fe5"
 },
 "https://tavion.ie/cao/au583-furniture-design-making-and-technology-common-entry-atu.html": {
 "d": "2026-12-01",
 "h": "f0e8fccbcf9debb373a59e359b8693d2abe51bbb"
 },
 "https://tavion.ie/cao/au590-outdoor-and-environmental-education-common-entry-atu.html": {
-"d": "2026-12-01",
-"h": "510dd8f73f49252a810953e563ebd31f6d5625bf"
+"d": "2026-12-27",
+"h": "4acb04eea2690930de58001a698b07357980c43c"
 },
 "https://tavion.ie/cao/au593-applied-social-care-atu.html": {
-"d": "2026-12-01",
-"h": "6754c6f4f4bf59cba84b323f9f591de37c6d1877"
+"d": "2026-12-27",
+"h": "cd097cb6619668922610dacaf038e81bcefabb4b"
 },
 "https://tavion.ie/cao/au600-accounting-atu.html": {
 "d": "2026-12-23",
@@ -904,12 +908,12 @@
 "h": "bdeaef3d1197a9f1d54cab62539926b6e3dca8d2"
 },
 "https://tavion.ie/cao/au603-marketing-and-sales-atu.html": {
-"d": "2026-12-06",
-"h": "3f68930f2523f9fe9f0760a970a8205a5f41d9f3"
+"d": "2026-12-25",
+"h": "ecb0e4e649b526123beec2667dc9ef0d408e18f2"
 },
 "https://tavion.ie/cao/au604-finance-and-economics-atu.html": {
-"d": "2026-12-06",
-"h": "a517b5d5897344196ce2181495b6b33ae200dac2"
+"d": "2026-12-25",
+"h": "965cf9ca16225d7ad3ff9b6e54ca1b8e076601d4"
 },
 "https://tavion.ie/cao/au605-business-with-entrepreneurship-atu.html": {
 "d": "2026-12-23",
@@ -924,68 +928,68 @@
 "h": "dbebda0390c9e63fddd0b310862ac7c9e9ea8d7d"
 },
 "https://tavion.ie/cao/au615-film-and-documentary-atu.html": {
-"d": "2026-12-06",
-"h": "b167b71d853d3c2afa4363b9c7d2fa83e6c58a7d"
+"d": "2026-12-25",
+"h": "e744869854fb18739e7513fba5bd8b654bfdcaf9"
 },
 "https://tavion.ie/cao/au616-communications-and-media-atu.html": {
-"d": "2026-12-06",
-"h": "af5195743f3eba823e469c3eb2881d39ca5d86cc"
+"d": "2026-12-25",
+"h": "82b75d8927b6e46c2536fffcce5b5155764b043c"
 },
 "https://tavion.ie/cao/au617-animation-and-game-design-atu.html": {
-"d": "2026-12-06",
-"h": "ae6666aafc0baa6c6824628a06a480a7fb8bb810"
+"d": "2026-12-25",
+"h": "2a55312d2fab49942012331a2cb7240b93e39dc9"
 },
 "https://tavion.ie/cao/au618-art-atu.html": {
-"d": "2026-12-06",
-"h": "ab0c4a2fd810b18955ab1d8d240dbcdf17dc82c4"
+"d": "2026-12-25",
+"h": "9c280f1d0e6f4a973a979202236647c639c6ed6f"
 },
 "https://tavion.ie/cao/au620-education-art-and-design-and-communication-graphics-atu.html": {
 "d": "2026-12-23",
 "h": "7367143a0ab623e1eaf63f4117a1651999e08c0a"
 },
 "https://tavion.ie/cao/au621-textile-and-fashion-design-atu.html": {
-"d": "2026-12-06",
-"h": "767db51a039af5e8a241227d2caa3594a46b217f"
+"d": "2026-12-25",
+"h": "9de61796078f84373b776ad9515763f6036f667b"
 },
 "https://tavion.ie/cao/au622-interior-design-atu.html": {
-"d": "2026-12-06",
-"h": "2ee2e0f1bf127fe9e67eaedc635823d78bc8a8a7"
+"d": "2026-12-25",
+"h": "abc66b303c591bbb7d0f986958dfe87820091886"
 },
 "https://tavion.ie/cao/au623-graphic-design-and-illustration-atu.html": {
-"d": "2026-12-06",
-"h": "de6c26bf03db996d4744e8864acb0c0b5af09e05"
+"d": "2026-12-25",
+"h": "d3cfa7516f63447de68d45a1eca8b1d9c74b42de"
 },
 "https://tavion.ie/cao/au624-product-design-atu.html": {
-"d": "2026-12-06",
-"h": "cc8d58275446d01f09c1b4473d9ac504bc0486e0"
+"d": "2026-12-25",
+"h": "7df23f44f709b670a9408f2e8b305363d45b9b38"
 },
 "https://tavion.ie/cao/au625-heritage-atu.html": {
-"d": "2026-12-06",
-"h": "5ce5d8c1f6271d41f0f8a5fa79d5bc470c17adaf"
+"d": "2026-12-25",
+"h": "f6d953bcd05334f63afb111850932602198617c5"
 },
 "https://tavion.ie/cao/au628-international-tourism-management-atu.html": {
-"d": "2026-12-06",
-"h": "36d85b3bb70f352a65921e351ee4b4756d5a9059"
+"d": "2026-12-25",
+"h": "8a81a46c31c41627ef6f810520f865f83d1ef02e"
 },
 "https://tavion.ie/cao/au629-event-management-with-public-relations-atu.html": {
-"d": "2026-12-06",
-"h": "cf944467eea8a283b1d7c14a5cc6f4fc19e9870f"
+"d": "2026-12-25",
+"h": "935546c88b5f7929cff55984886c9fa31aedb668"
 },
 "https://tavion.ie/cao/au630-international-hotel-and-hospitality-management-atu.html": {
-"d": "2026-12-06",
-"h": "619b4ea4b9d5269091d4419174d3736f1d0716fc"
+"d": "2026-12-25",
+"h": "56dda9a6c3cae50e94c5434fe414b2108cb5b136"
 },
 "https://tavion.ie/cao/au631-gastronomy-science-and-food-innovation-atu.html": {
 "d": "2026-12-23",
 "h": "20eff39a3c54caf049978c13909ddda33fc9830e"
 },
 "https://tavion.ie/cao/au635-construction-management-atu.html": {
-"d": "2026-12-06",
-"h": "6f212089d3d5bcfb7573f9c6d530fe45b8813894"
+"d": "2026-12-25",
+"h": "fa35e54d2cfc5046fd0371f4a22ec873876e7a6e"
 },
 "https://tavion.ie/cao/au636-quantity-surveying-and-construction-economics-atu.html": {
-"d": "2026-12-06",
-"h": "27888fd4cc79064e7a413f7380022c514e0ac99f"
+"d": "2026-12-25",
+"h": "809c24aba0955d760d25fbd282087aec515a2d62"
 },
 "https://tavion.ie/cao/au637-architectural-technology-atu.html": {
 "d": "2026-12-23",
@@ -1024,28 +1028,28 @@
 "h": "2e12fa2429732e7ca35958e591173bf7d1ec82df"
 },
 "https://tavion.ie/cao/au655-applied-freshwater-and-marine-biology-atu.html": {
-"d": "2026-12-06",
-"h": "09ea539c2a3a0e942452dfec738c67d3fe4d0316"
+"d": "2026-12-25",
+"h": "852f76d62d53fe8c5cb520b653f663ada1ba12a6"
 },
 "https://tavion.ie/cao/au656-science-common-entry-atu.html": {
 "d": "2026-12-23",
 "h": "64d65b59a756bd07f168dcb498176e63b2bca395"
 },
 "https://tavion.ie/cao/au657-agriculture-and-environmental-management-atu.html": {
-"d": "2026-12-06",
-"h": "5f731f2854682c4ca8fc1177437a4777ab55119c"
+"d": "2026-12-25",
+"h": "3682321ea7d01622f878ca5603265b34c3455edf"
 },
 "https://tavion.ie/cao/au662-sport-and-exercise-science-atu.html": {
 "d": "2026-12-23",
 "h": "fd0a90155991c5aebb03e0ec10dc1e30b6a2bc07"
 },
 "https://tavion.ie/cao/au663-public-health-nutrition-atu.html": {
-"d": "2026-12-06",
-"h": "236bb486091f8631b097e6e8609e167730a4a50d"
+"d": "2026-12-25",
+"h": "98d5756822eb06542f11c7d4ba83fa51d17073bd"
 },
 "https://tavion.ie/cao/au664-sports-coaching-atu.html": {
-"d": "2026-12-06",
-"h": "759f37f25fd096b8b371262f63470590cbfabcd3"
+"d": "2026-12-25",
+"h": "0ce364bf64b4e6d91f5cb366b7592bbdaa00ccd5"
 },
 "https://tavion.ie/cao/au668-chemical-and-pharmaceutical-science-atu.html": {
 "d": "2026-12-24",
@@ -1064,8 +1068,8 @@
 "h": "f9357f4b5e4dbf66a8726c34abff805d7ebf2494"
 },
 "https://tavion.ie/cao/au675-physics-and-instrumentation-atu.html": {
-"d": "2026-12-06",
-"h": "61de169774fea0f3337860c20b7f17c1cbb3c0d7"
+"d": "2026-12-25",
+"h": "ba81038aff5a649e934fdca22a9487a465537bde"
 },
 "https://tavion.ie/cao/au676-computing-in-software-development-atu.html": {
 "d": "2026-12-24",
@@ -1080,16 +1084,16 @@
 "h": "2437882d8a16352c0b0630845fc73e1036c7d588"
 },
 "https://tavion.ie/cao/au681-furniture-design-and-manufacture-atu.html": {
-"d": "2026-12-06",
-"h": "4fd6a55011aeff8dee11ef96e87e664821fbf89e"
+"d": "2026-12-25",
+"h": "10f0150e817b8f33e9ec11a9f355ac29b2714bca"
 },
 "https://tavion.ie/cao/au682-furniture-making-and-architectural-woodworking-atu.html": {
 "d": "2026-12-24",
 "h": "a2c8e2faf11b0a5e2babac904c4429f99e6c31f0"
 },
 "https://tavion.ie/cao/au683-furniture-design-making-and-technology-common-entry-atu.html": {
-"d": "2026-12-06",
-"h": "db4e6f15908fc7f7465baa93f48853ab216a6437"
+"d": "2026-12-25",
+"h": "d9f5e965504f3eb07a51826347b53e09499afc40"
 },
 "https://tavion.ie/cao/au690-general-nursing-atu.html": {
 "d": "2026-12-24",
@@ -1100,8 +1104,8 @@
 "h": "33576f3a850246a2f4d1f9d8d4c9480e611f68af"
 },
 "https://tavion.ie/cao/au694-history-and-geography-atu.html": {
-"d": "2026-12-06",
-"h": "da4e92caa9970255ba61847e1c655fa3fc0bbbab"
+"d": "2026-12-25",
+"h": "f6181d246b241baf1fa0349b2176bbdf4193fd06"
 },
 "https://tavion.ie/cao/au695-early-childhood-education-and-care-atu.html": {
 "d": "2026-12-24",
@@ -1120,8 +1124,8 @@
 "h": "3c9282a09c630b6ac6ff8390c8cdc7d0355652ad"
 },
 "https://tavion.ie/cao/au725-computing-atu.html": {
-"d": "2026-12-01",
-"h": "d0da6eded10e8f2214e58b6544262f2ad6c72a21"
+"d": "2026-12-27",
+"h": "f1a8d65da1d06c5e4717404034f5becbbc448858"
 },
 "https://tavion.ie/cao/au730-science-atu.html": {
 "d": "2026-12-01",
@@ -1236,24 +1240,24 @@
 "h": "d922662df0811a64c4677fb39a31b57fa3210f68"
 },
 "https://tavion.ie/cao/au904-marketing-atu.html": {
-"d": "2026-12-06",
-"h": "0a56bc2ba5ef7b9ff58ec87cbe57c689b5c133e2"
+"d": "2026-12-25",
+"h": "1b29f3566a7758e88bc8fa8b2c5957003233803e"
 },
 "https://tavion.ie/cao/au905-tourism-and-event-management-atu.html": {
-"d": "2026-12-06",
-"h": "f8900fcffcab214725f6112dcf5dc555124a77cc"
+"d": "2026-12-25",
+"h": "ea838ccf20c47e533210f12ab2fe919c7a3f7e1e"
 },
 "https://tavion.ie/cao/au906-business-and-irish-atu.html": {
-"d": "2026-12-01",
-"h": "6c3ffde668d992dd28bd614781c6dfc59c7d9e85"
+"d": "2026-12-26",
+"h": "fa205a1fc31428333b95b4681f850961a66724ed"
 },
 "https://tavion.ie/cao/au915-law-and-business-atu.html": {
 "d": "2026-12-24",
 "h": "d46ce37f551a146a14f0d396931ea034f821baed"
 },
 "https://tavion.ie/cao/au916-sociology-and-politics-atu.html": {
-"d": "2026-12-06",
-"h": "c6e7ebc3455757b729d32741b9cef048df0da27a"
+"d": "2026-12-25",
+"h": "8ffdd27c22bc6a8a93b0b8ade62504bc2cb66849"
 },
 "https://tavion.ie/cao/au917-english-and-psychology-atu.html": {
 "d": "2026-12-24",
@@ -1276,136 +1280,136 @@
 "h": "2e70527dd655b6266a24f61716870eee6a823e72"
 },
 "https://tavion.ie/cao/au927-creative-design-atu.html": {
-"d": "2026-12-06",
-"h": "113a7ab6d8ab7e63dd304a3304d41061ddf54bab"
+"d": "2026-12-25",
+"h": "933b4a44fab2e7d06927c6b99668871ce42ec6e8"
 },
 "https://tavion.ie/cao/au928-fine-art-atu.html": {
-"d": "2026-12-06",
-"h": "e85bb27b6257cfbecf1f0cb37f337b0bd3b9de1f"
+"d": "2026-12-25",
+"h": "110e95e4a45720087a24b96712946ba54a9f107b"
 },
 "https://tavion.ie/cao/au929-writing-and-literature-atu.html": {
-"d": "2026-12-06",
-"h": "544e0e8d18da2aace2aef695574b75e149f97a2f"
+"d": "2026-12-25",
+"h": "9594ceac237d2ccff21cb4145d0be94823bd2158"
 },
 "https://tavion.ie/cao/au930-writing-and-literature-online-atu.html": {
-"d": "2026-12-06",
-"h": "e058e72591e8552e83201e2bc9e51fce2d1fef2c"
+"d": "2026-12-25",
+"h": "bec30ae173515bf059a51854ec91e3483db2b663"
 },
 "https://tavion.ie/cao/au931-performing-arts-atu.html": {
-"d": "2026-12-06",
-"h": "3a5f727f989fa13937a7a7d5c2b2b977841452a1"
+"d": "2026-12-25",
+"h": "47262dd4e958db6d5124f6001ef1d500aff25e47"
 },
 "https://tavion.ie/cao/au940-engineering-common-entry-atu.html": {
 "d": "2026-12-24",
 "h": "ca484d647f27409b8c92f7823ca2e2cd8b80004e"
 },
 "https://tavion.ie/cao/au943-mechanical-engineering-atu.html": {
-"d": "2026-12-06",
-"h": "d4fc934180c7d6c93e3a33219428f3d356a0daa5"
+"d": "2026-12-24",
+"h": "9b775cd25cd70b4a86361db664bc732a2dae61fe"
 },
 "https://tavion.ie/cao/au944-civil-engineering-atu.html": {
-"d": "2026-12-06",
-"h": "7495c7ffc8f2c96f2be26c880432c09b8b4f19fd"
+"d": "2026-12-24",
+"h": "651457b28e373122a93f1f76e3c95bdd865be3eb"
 },
 "https://tavion.ie/cao/au945-quantity-surveying-atu.html": {
-"d": "2026-12-06",
-"h": "caa94a7d9e1b676915e8c685e931f9ae098541cd"
+"d": "2026-12-25",
+"h": "ae04e0982be1f6be27e5eabf17bb2dd9de018355"
 },
 "https://tavion.ie/cao/au946-construction-project-management-and-applied-technology-atu.html": {
-"d": "2026-12-06",
-"h": "3111ef490f7d6444cf57de37b07910ada6c59633"
+"d": "2026-12-25",
+"h": "6f895141c90e4678e796256983b4b00dbb300a68"
 },
 "https://tavion.ie/cao/au955-computing-common-entry-atu.html": {
-"d": "2026-12-06",
-"h": "477b8dc66664452d3c719262d847b3f29508bc0d"
+"d": "2026-12-24",
+"h": "6e28776f6ac52d902a0e91a5d68bb454e55bdd86"
 },
 "https://tavion.ie/cao/au956-computer-networks-and-cyber-security-atu.html": {
-"d": "2026-12-06",
-"h": "1ebf09c61c846372631e6759b279d76e1f10995f"
+"d": "2026-12-24",
+"h": "9b2973d12ed51272ed10d625626af33741940bc4"
 },
 "https://tavion.ie/cao/au957-software-development-atu.html": {
-"d": "2026-12-06",
-"h": "32dd1e1d6f44aa3401fb424767c9e2051f1da99c"
+"d": "2026-12-24",
+"h": "a9b432769fd453d81c1f1a0ea2a54cfb50a576a2"
 },
 "https://tavion.ie/cao/au965-science-common-entry-atu.html": {
-"d": "2026-12-06",
-"h": "3a9b7cb02f9509c27e424794289efbddf97fffba"
+"d": "2026-12-24",
+"h": "604438ee611ffc58fc09db9f44261759c57a4c7e"
 },
 "https://tavion.ie/cao/au966-environmental-science-with-ecology-atu.html": {
-"d": "2026-12-06",
-"h": "3be263da7be6116634a07a7b4b5ba502025e7af9"
+"d": "2026-12-24",
+"h": "f75325c46b1c8d4996897bedf164f9f95f44bd18"
 },
 "https://tavion.ie/cao/au967-occupational-safety-and-health-atu.html": {
-"d": "2026-12-06",
-"h": "855c99df8b5e7d9d84f4b8e1e073658fca54c373"
+"d": "2026-12-25",
+"h": "b7fa49458057669a7f17a1f064ea03ada74ac652"
 },
 "https://tavion.ie/cao/au969-biomedical-science-atu.html": {
-"d": "2026-12-06",
-"h": "87ac7804d909babafd8a6680f343f54ef72e417e"
+"d": "2026-12-24",
+"h": "afc54757e9a474b6399f575f69e387a80e34cafa"
 },
 "https://tavion.ie/cao/au970-forensic-investigation-and-analysis-atu.html": {
-"d": "2026-12-06",
-"h": "051a11533694d7c90eac7706f41210c8d92715da"
+"d": "2026-12-25",
+"h": "6416edba8df8cb2efbd31667b951e6ddad731220"
 },
 "https://tavion.ie/cao/au971-health-science-and-physical-activity-atu.html": {
-"d": "2026-12-06",
-"h": "2d71b926f0718f380a5501ef7aa69d39ce2e6bcf"
+"d": "2026-12-24",
+"h": "8357ba17534d94f7f2833686cd9b23029e9c59ad"
 },
 "https://tavion.ie/cao/au972-human-nutrition-atu.html": {
-"d": "2026-12-06",
-"h": "59531573a071b39d8ea3e27d090fbd65b9825fb1"
+"d": "2026-12-25",
+"h": "78c5ac480be7123ab9e2374543632bbe567aed60"
 },
 "https://tavion.ie/cao/au973-clinical-measurement-physiology-atu.html": {
-"d": "2026-12-06",
-"h": "166d21301b44de57b2fd5eee9b8572c78205ed60"
+"d": "2026-12-24",
+"h": "8bb96019d705dba2d0c160997210c68320e93984"
 },
 "https://tavion.ie/cao/au975-pharmacy-atu.html": {
-"d": "2026-12-06",
-"h": "5098c8c9d8bf0137208ec6933f2941f40d282b86"
+"d": "2026-12-24",
+"h": "4677382180ab0bc590ef8c2a0be594593b634d17"
 },
 "https://tavion.ie/cao/au976-pharmaceutical-science-with-drug-development-atu.html": {
-"d": "2026-12-06",
-"h": "3783f2f27adf3ecd88f2579890bd02d6fc363d78"
+"d": "2026-12-24",
+"h": "f8daae2b2d8254a9e109ff0d74ff2aada1e73c94"
 },
 "https://tavion.ie/cao/au985-education-home-economics-and-biology-with-concurrent-teacher-atu.html": {
-"d": "2026-12-06",
-"h": "563631b42381534adcc1d41b58cc04c3c618e269"
+"d": "2026-12-24",
+"h": "17f60927d62894ffa9d4ccc9fc78b39540f1e9ee"
 },
 "https://tavion.ie/cao/au986-education-home-economics-and-religious-ed-with-concurrent-te-atu.html": {
-"d": "2026-12-06",
-"h": "6ed69273ac1875b4be6eaa1af55ee9d6d8aa0490"
+"d": "2026-12-24",
+"h": "66ec1d563b32a171dc48da4482230898fc4d0691"
 },
 "https://tavion.ie/cao/au987-education-home-economics-and-irish-with-concurrent-teacher-e-atu.html": {
-"d": "2026-12-06",
-"h": "c686224ea0972f239ae1c6495905be1d233c2624"
+"d": "2026-12-24",
+"h": "9924ca3c2cfce1f6ece9225f45e60029cf2e2a8c"
 },
 "https://tavion.ie/cao/au988-education-home-economics-with-concurrent-teacher-education-atu.html": {
-"d": "2026-12-06",
-"h": "824c8b76ded78fafd051fdeb4a4eef5eb294573c"
+"d": "2026-12-24",
+"h": "ac48ffbfa01e545ad73cf84d153dcd4018392439"
 },
 "https://tavion.ie/cao/au989-nutrition-food-and-business-management-atu.html": {
-"d": "2026-12-06",
-"h": "d51568c6dc5846ca70ec2c2945d2686819be24e6"
+"d": "2026-12-24",
+"h": "79c142b066f8f845ebc818e3888db19c2258b2a6"
 },
 "https://tavion.ie/cao/au990-home-economics-atu.html": {
-"d": "2026-12-06",
-"h": "3c038dd18211e71c39189fd48bd866841e61d91a"
+"d": "2026-12-25",
+"h": "4d3eee578432c266a51e10f938d7adbb27d2ba63"
 },
 "https://tavion.ie/cao/au991-general-nursing-atu.html": {
-"d": "2026-12-06",
-"h": "1cc23bcd65cb870a553942bfd73d456c55d50950"
+"d": "2026-12-24",
+"h": "976b6faf446a3bb4a1a4f49cbf6a4f2cf6b7fb63"
 },
 "https://tavion.ie/cao/au992-intellectual-disability-nursing-atu.html": {
-"d": "2026-12-06",
-"h": "892b7572e4944247500a144c3c3b368f62b239e4"
+"d": "2026-12-24",
+"h": "3742ac5802a7a6666555392bbc736cbeda056bf1"
 },
 "https://tavion.ie/cao/by001-business-ibat.html": {
 "d": "2026-12-23",
 "h": "0418fe070387bf08c6c5a5b6b414923eb8710389"
 },
 "https://tavion.ie/cao/by002-business-ibat.html": {
-"d": "2026-12-01",
-"h": "ecf561d97b6a8cfba1127c4a135ca81cec4dee6f"
+"d": "2026-12-26",
+"h": "f123c1ae7cc045e81b8b3b52a6bc07c9aebd5078"
 },
 "https://tavion.ie/cao/career-accounting.html": {
 "d": "2026-12-03",
@@ -1616,60 +1620,60 @@
 "h": "40994cb80f32166fb0273259934d829744e3f277"
 },
 "https://tavion.ie/cao/ck010-sustainability-ucc.html": {
-"d": "2026-12-06",
-"h": "9cb38d617376473ffdde3c50151f01d0424f30dc"
+"d": "2026-12-26",
+"h": "df15113e6e57668d322a00a76c9d645f1cc30fbd"
 },
 "https://tavion.ie/cao/ck101-arts-3-years-ucc.html": {
-"d": "2026-12-06",
-"h": "f5d5d70b1ac796be3a7001aee16471206a05410b"
+"d": "2026-12-26",
+"h": "a221a558f27b1ac89cf06bc2f6132ab9bf0c4c3f"
 },
 "https://tavion.ie/cao/ck102-social-science-3-years-or-4-years-international-pathway-ucc.html": {
 "d": "2026-12-23",
 "h": "9d8923b0e84e15f9475d1b5cdb16cd743133fa7c"
 },
 "https://tavion.ie/cao/ck104-arts-music-3-years-or-4-years-bmus-or-chinese-european-inter-ucc.html": {
-"d": "2026-12-06",
-"h": "365eb1a24720a113c272487621baacb07217005b"
+"d": "2026-12-26",
+"h": "151c16a1f2f82aeb6bbc615373b6ca00b399e3b4"
 },
 "https://tavion.ie/cao/ck105-film-and-screen-media-3-years-or-4-years-international-pathw-ucc.html": {
-"d": "2026-12-06",
-"h": "fe97df7301ca9bdef0af7197956b596b29ae4bff"
+"d": "2026-12-26",
+"h": "5cbc385c7628363f76678621bf6a14ea69c95bbd"
 },
 "https://tavion.ie/cao/ck108-arts-international-4-years-ucc.html": {
-"d": "2026-12-06",
-"h": "34d1235ac689b09f60c1f26c4932850d9e7b752b"
+"d": "2026-12-26",
+"h": "98e0b71f7ec28bc6ed66d9323aa4cac0a5e2ac6a"
 },
 "https://tavion.ie/cao/ck109-english-3-years-or-4-years-international-pathway-ucc.html": {
-"d": "2026-12-06",
-"h": "24ed1133efb168f2064bfcda283cb31c3056dcc8"
+"d": "2026-12-26",
+"h": "29c1e9246dabeb59fa459e75e03f75305aac261f"
 },
 "https://tavion.ie/cao/ck110-world-languages-ucc.html": {
-"d": "2026-12-06",
-"h": "af3b9a38a0656ff721074630a973b6ecc38dc2cd"
+"d": "2026-12-26",
+"h": "a8b03e45a0e921ca77e52f159d02c5ba57b9c2fc"
 },
 "https://tavion.ie/cao/ck111-early-years-and-childhood-studies-ucc.html": {
-"d": "2026-12-06",
-"h": "540eb27c0ee8437bf0faa90ef2f148312e3ab089"
+"d": "2026-12-26",
+"h": "224f56aaec13d7482e8c0602b9a782c05cec2648"
 },
 "https://tavion.ie/cao/ck112-theatre-and-performative-practices-3-years-or-4-years-intern-ucc.html": {
-"d": "2026-12-06",
-"h": "967d9e07513f20e687ed6fcaf3a66a5388793a76"
+"d": "2026-12-26",
+"h": "033a917b1f1ba5be3865311c06c305a160152e86"
 },
 "https://tavion.ie/cao/ck113-criminology-3-years-or-4-years-international-pathway-ucc.html": {
-"d": "2026-12-06",
-"h": "fa4ce48ef7293cf1559aa5123d2afa749d05aecb"
+"d": "2026-12-26",
+"h": "e2d311bf07969285fbc8d6c0cf02a6cf9a8666e8"
 },
 "https://tavion.ie/cao/ck114-social-science-youth-and-community-work-ucc.html": {
 "d": "2026-12-23",
 "h": "cde59eb2d1e489182ae1bd7f4e2c5357ea233caf"
 },
 "https://tavion.ie/cao/ck115-social-work-mature-applicants-only-ucc.html": {
-"d": "2026-12-01",
-"h": "4de6df8d7de79f638afdd4c464d0652a5a06bf0c"
+"d": "2026-12-26",
+"h": "ca9336977975a8ec17054b55f5eaed2d6e948660"
 },
 "https://tavion.ie/cao/ck118-digital-humanities-and-information-technology-3-years-or-4-y-ucc.html": {
-"d": "2026-12-06",
-"h": "36826d7d6c509ecba062b2f386e47f6b47605c8e"
+"d": "2026-12-26",
+"h": "95db2cbfca4a84740347c0a0a087a7a7c61c0be4"
 },
 "https://tavion.ie/cao/ck120-applied-psychology-ucc.html": {
 "d": "2026-12-23",
@@ -1684,8 +1688,8 @@
 "h": "483f8424484a8a64ef47435534062303ef0b96da"
 },
 "https://tavion.ie/cao/ck123-anthropology-3-years-or-4-years-international-pathway-ucc.html": {
-"d": "2026-12-06",
-"h": "88de4652cd7c0e23b1a3423bde9911c5e0c5ac6d"
+"d": "2026-12-26",
+"h": "fd9fa118877626e474af6b81c2f101e4e5209b7f"
 },
 "https://tavion.ie/cao/ck124-education-gaeilge-ucc.html": {
 "d": "2026-12-23",
@@ -1708,16 +1712,16 @@
 "h": "81ca401f73e4f7b088c144948798a33570e51af3"
 },
 "https://tavion.ie/cao/ck204-finance-ucc.html": {
-"d": "2026-12-06",
-"h": "4d0fc612db5aaed19660a6d8a4241f617229e795"
+"d": "2026-12-26",
+"h": "2c938a5acf7e9298aeb2f0566bd0c4835f745ec7"
 },
 "https://tavion.ie/cao/ck212-applied-economics-ucc.html": {
-"d": "2026-12-06",
-"h": "75ebd1d2bd8d6eff0e34222ef7d96a1c8b8e569b"
+"d": "2026-12-26",
+"h": "bd337fa3028b0109ece716113f11fd26eb704bb2"
 },
 "https://tavion.ie/cao/ck213-food-marketing-and-entrepreneurship-ucc.html": {
-"d": "2026-12-06",
-"h": "225d15c1e973ce1e4ab687f311812af81a039b73"
+"d": "2026-12-26",
+"h": "1ea0cdc64929137238c1d4d3cacffadaa5b97119"
 },
 "https://tavion.ie/cao/ck215-international-business-with-languages-ucc.html": {
 "d": "2026-12-23",
@@ -1752,8 +1756,8 @@
 "h": "5d4e5eff9ffb8ef3ca517189c93df5fb38e0da9e"
 },
 "https://tavion.ie/cao/ck405-genetics-ucc.html": {
-"d": "2026-12-06",
-"h": "bb847cc38722308c9f1a891800d85fb8fab9a96c"
+"d": "2026-12-26",
+"h": "d5d4754173d73ee935fccb03d8d7546e3ceee62d"
 },
 "https://tavion.ie/cao/ck406-chemical-sciences-ucc.html": {
 "d": "2026-12-24",
@@ -1764,92 +1768,92 @@
 "h": "2a7d55810b2386282ebf391743e61f96b14d7966"
 },
 "https://tavion.ie/cao/ck408-physics-and-astrophysics-ucc.html": {
-"d": "2026-12-06",
-"h": "299bf58520a3185c464c39d86d74c84be5b4d42e"
+"d": "2026-12-26",
+"h": "ff8cc2cefc38286199a0c307e7b96471b65710c8"
 },
 "https://tavion.ie/cao/ck411-data-science-and-artificial-intelligence-ucc.html": {
-"d": "2026-12-06",
-"h": "308258b00bec9ec4b9637b2e16ede729e48993cd"
+"d": "2026-12-24",
+"h": "30a5280bfe651f6393d72e2a4381aca98d2e6afb"
 },
 "https://tavion.ie/cao/ck412-agricultural-science-ucc.html": {
-"d": "2026-12-06",
-"h": "1131d34c396487f44f0d8e2d8523b9e1b7858b2e"
+"d": "2026-12-24",
+"h": "e0afb23498738926e1f36f65992a76ffb45cdfbc"
 },
 "https://tavion.ie/cao/ck413-science-education-ucc.html": {
-"d": "2026-12-06",
-"h": "7363db465ab1ed6c495b1d09c17a2df7435795f6"
+"d": "2026-12-24",
+"h": "fb85b9fadc29cfc2dad6bb2b411337291b0b08ff"
 },
 "https://tavion.ie/cao/ck504-nutritional-sciences-ucc.html": {
-"d": "2026-12-06",
-"h": "c18a21d03af5c59d563eea2b0d32c9222aaf4b6e"
+"d": "2026-12-24",
+"h": "1c9008eb8d2458374e8df96325d53a0d67829eae"
 },
 "https://tavion.ie/cao/ck505-food-science-ucc.html": {
-"d": "2026-12-06",
-"h": "f013f972a3919c1a1bc98bfc952687bbd9797203"
+"d": "2026-12-24",
+"h": "3451a823c4867a82e562e073011f8251446135c3"
 },
 "https://tavion.ie/cao/ck600-engineering-ucc.html": {
-"d": "2026-12-06",
-"h": "17ee0e6a244e9189ae74a83e0d0d3d655fd21395"
+"d": "2026-12-24",
+"h": "f4764393f877e13a473e99c1c2831e70ea46b9d5"
 },
 "https://tavion.ie/cao/ck606-architecture-offered-jointly-by-ucc-and-mtu-ucc.html": {
-"d": "2026-12-06",
-"h": "57a86f5686dc01c43e57098097b0be872607d66f"
+"d": "2026-12-24",
+"h": "f34d632d42a74a2be9add8c96b7b4f952350a62a"
 },
 "https://tavion.ie/cao/ck701-medicine-undergraduate-entry-ucc.html": {
-"d": "2026-12-06",
-"h": "9dbcdaba7cd664e1e8723d3569ad0f92d13187fd"
+"d": "2026-12-24",
+"h": "499481d415af540a77735bffd5f346dc596910c8"
 },
 "https://tavion.ie/cao/ck702-dentistry-ucc.html": {
-"d": "2026-12-06",
-"h": "1496b9f5b280fc67cf4a641a8641c3e5f4e5712e"
+"d": "2026-12-26",
+"h": "dfac20a670c491f9c6534d8307c797fe3f3d0bd5"
 },
 "https://tavion.ie/cao/ck703-pharmacy-ucc.html": {
-"d": "2026-12-06",
-"h": "7f7080bdd0bf18d11f335a076b7f0796ffbd4e87"
+"d": "2026-12-24",
+"h": "bad39ae704d978267aeabb63d38a2e2b81e5ecc5"
 },
 "https://tavion.ie/cao/ck704-occupational-therapy-ucc.html": {
-"d": "2026-12-06",
-"h": "e8fe72da6322b81d1d7bb52f1a11f57240d478ce"
+"d": "2026-12-24",
+"h": "b53cf25846a7ef563e250c8e10f2af6798722c8a"
 },
 "https://tavion.ie/cao/ck705-speech-and-language-therapy-ucc.html": {
-"d": "2026-12-06",
-"h": "44f596263fd4848ebe295f4015eaf28e7ddb9d80"
+"d": "2026-12-24",
+"h": "2a1af65b7ca0dba6d18b63df819b312bf84ad35e"
 },
 "https://tavion.ie/cao/ck706-public-health-sciences-ucc.html": {
-"d": "2026-12-06",
-"h": "847915c9b5d4ee1f057541eed63cf08a22a8cc4c"
+"d": "2026-12-24",
+"h": "f58b52c7054ee59cda6bff3a8e0528c656422c44"
 },
 "https://tavion.ie/cao/ck707-medical-and-health-sciences-ucc.html": {
-"d": "2026-12-06",
-"h": "0e90155537762e50c4d2679202a237f24750960b"
+"d": "2026-12-25",
+"h": "02a646f7b7925b98f1fb2d629f6cdc0db923331a"
 },
 "https://tavion.ie/cao/ck708-paramedicine-ucc.html": {
-"d": "2026-12-06",
-"h": "8c3deae70b88e8de18cf0cb69edf83892b7a7548"
+"d": "2026-12-25",
+"h": "738a25394abe5810443c18191d16fb505b0ac4d1"
 },
 "https://tavion.ie/cao/ck710-general-nursing-ucc.html": {
-"d": "2026-12-06",
-"h": "310a2773b7f1690d4860e1f1b42c1ededcd1db3e"
+"d": "2026-12-25",
+"h": "a05d2ba0f299f21ac8dd5f7c3551de7f4b7592a4"
 },
 "https://tavion.ie/cao/ck712-childrens-and-general-nursing-integrated-ucc.html": {
-"d": "2026-12-06",
-"h": "3f155713d3d233c94eb5d41f66b34dbf16c075da"
+"d": "2026-12-25",
+"h": "a5e7a0abfe5a07b6ef52d425d3b9ed28eb4008d6"
 },
 "https://tavion.ie/cao/ck720-mental-health-nursing-ucc.html": {
-"d": "2026-12-06",
-"h": "efe92c985716ebead81a80b6aba17d70127f56df"
+"d": "2026-12-25",
+"h": "d4c3a37d772279fc9a4632386286df37abcbe29c"
 },
 "https://tavion.ie/cao/ck730-intellectual-disability-nursing-ucc.html": {
-"d": "2026-12-06",
-"h": "e118e0cc8c4eb9f31be1508baab22bffa358e021"
+"d": "2026-12-25",
+"h": "3e98fdf5a86eda15032e0c6853133e9d52943dbe"
 },
 "https://tavion.ie/cao/ck740-midwifery-ucc.html": {
-"d": "2026-12-06",
-"h": "aa7dffa72637146860579ee2633a77c15fefc1f0"
+"d": "2026-12-25",
+"h": "79d9b558974df252c5a436a2e73e6a834ee357ab"
 },
 "https://tavion.ie/cao/ck791-medicine-graduate-entry-ucc.html": {
-"d": "2026-12-06",
-"h": "cd1307461added2e651f2ef960e96ad1069a7fb4"
+"d": "2026-12-25",
+"h": "ef983192cc972b2a604f071172f97e04bd6e9fd0"
 },
 "https://tavion.ie/cao/cm001-education-primary-teaching-marino.html": {
 "d": "2026-12-23",
@@ -1860,20 +1864,20 @@
 "h": "263a3c974feb5a821ebfac53eb8fa7bd89bb7ff3"
 },
 "https://tavion.ie/cao/cm003-oideachas-bunmh-inteoireacht-tr-mhe-n-na-gaeilge-teg-marino.html": {
-"d": "2026-12-06",
-"h": "b74c57a258d14f452e39707cddecb2970375eb08"
+"d": "2026-12-26",
+"h": "12c34107311ffd64ee89eaee7496fb9f4241d65a"
 },
 "https://tavion.ie/cao/cm004-oideachas-bunmh-inteoireacht-tr-mhe-n-na-gaeilge-dalta-gaelt-marino.html": {
-"d": "2026-12-06",
-"h": "6f020e1f06fc264b807421b70813796903f11be8"
+"d": "2026-12-26",
+"h": "d03dc34fcd31617ad8b839426b3f88023c9038eb"
 },
 "https://tavion.ie/cao/cm010-education-studies-marino.html": {
-"d": "2026-12-06",
-"h": "981b13e799858273ccfec792efadf914487fa44c"
+"d": "2026-12-24",
+"h": "6bd4f208b103208e15a918419cc4340b0b4e302a"
 },
 "https://tavion.ie/cao/cm020-early-childhood-education-marino.html": {
-"d": "2026-12-06",
-"h": "7447d140af85e413af8e25e5fcf63fda3b6d3f1f"
+"d": "2026-12-24",
+"h": "2a097a14b9c8bc5c6ab8746892e5bb4f3b345b13"
 },
 "https://tavion.ie/cao/college-american-college-dublin.html": {
 "d": "2026-12-03",
@@ -2112,8 +2116,8 @@
 "h": "de7111fc67dbc6ad2fa7868b57803cedab1de8e0"
 },
 "https://tavion.ie/cao/ct325-business-cct.html": {
-"d": "2026-12-06",
-"h": "b928c60c8ce4b77e6ec1b679e259fc86149a7ed2"
+"d": "2026-12-24",
+"h": "718cf71f36216008d5fa97a6543e97a659c1692a"
 },
 "https://tavion.ie/cao/dates-2027.html": {
 "d": "2026-12-23",
@@ -2236,8 +2240,8 @@
 "h": "d1f17c0a89e492a2f47b6303a5db47c63d542c59"
 },
 "https://tavion.ie/cao/dc009-arts-joint-honours-humanities-dcu.html": {
-"d": "2026-12-06",
-"h": "b137af82ff7f1eec5cef8f839c26b13890240305"
+"d": "2026-12-26",
+"h": "1776c4660c13bbd0de8ab8933d4c8f7095d14cb4"
 },
 "https://tavion.ie/cao/dc010-post-primary-teacher-education-religious-education-and-engli-dcu.html": {
 "d": "2026-12-23",
@@ -2256,8 +2260,8 @@
 "h": "86cf69fd876c1b661b47165c5b49e52dd9402965"
 },
 "https://tavion.ie/cao/dc014-jazz-and-contemporary-music-performance-dcu.html": {
-"d": "2026-12-06",
-"h": "99ac4a3f35b945e8101d860216484df21546e584"
+"d": "2026-12-26",
+"h": "996da27589be1088288b94c90cb03a16cace9e5d"
 },
 "https://tavion.ie/cao/dc015-post-primary-teacher-education-technology-engineering-and-gr-dcu.html": {
 "d": "2026-12-23",
@@ -2296,8 +2300,8 @@
 "h": "a9e4db61c06ca16217102b68a973055c007c96b0"
 },
 "https://tavion.ie/cao/dc117-aviation-management-aviation-management-with-pilot-studies-a-dcu.html": {
-"d": "2026-12-06",
-"h": "edc23d566b5b792f0dd190a24ff1438f181d6067"
+"d": "2026-12-26",
+"h": "64f39d43494ee24e08a78e1cd6d379dd78c50387"
 },
 "https://tavion.ie/cao/dc118-gn-agus-gaeilge-business-and-irish-dcu.html": {
 "d": "2026-12-24",
@@ -2320,196 +2324,196 @@
 "h": "52ad5183c06d530f0559ac7bcff4f96f7b588737"
 },
 "https://tavion.ie/cao/dc126-actuarial-mathematics-dcu.html": {
-"d": "2026-12-06",
-"h": "d63918d8229230f68336ddcdec3659597da2efb0"
+"d": "2026-12-26",
+"h": "352108a16213ee7825022ff153c7f6d08ac636a2"
 },
 "https://tavion.ie/cao/dc127-common-entry-into-actuarial-and-financial-mathematics-dcu.html": {
-"d": "2026-12-06",
-"h": "07fe966715295618415eb3f5eb4468e46c82cb41"
+"d": "2026-12-26",
+"h": "193cf6c375abf31517479ebc05340c126e576dc5"
 },
 "https://tavion.ie/cao/dc131-communication-studies-dcu.html": {
-"d": "2026-12-06",
-"h": "20f2aa1622abd3fc0c4d1f09bf07d75d69706fd1"
+"d": "2026-12-26",
+"h": "b8d0fde3127fde6470adda5e5ae020c1f3d1b670"
 },
 "https://tavion.ie/cao/dc132-journalism-dcu.html": {
-"d": "2026-12-06",
-"h": "e6ffdf9f5ed2b36723388ac0d8d55347910b0ff5"
+"d": "2026-12-26",
+"h": "ae9557a8102753ce09e630e15c0e8ab1be1c9c92"
 },
 "https://tavion.ie/cao/dc133-multimedia-dcu.html": {
-"d": "2026-12-06",
-"h": "59c9e67d280d3282c65038256d8d3109d606de65"
+"d": "2026-12-26",
+"h": "650c324881b42c842ef7c04dcd2de009b73a185b"
 },
 "https://tavion.ie/cao/dc155-languages-cultures-and-translation-technologies-dcu.html": {
-"d": "2026-12-06",
-"h": "6c2131eba4c4f482d9987b39473b507a7e2dee6a"
+"d": "2026-12-26",
+"h": "fdcc409e88189abdc69a94f00b3fecb05e213144"
 },
 "https://tavion.ie/cao/dc160-chemistry-with-artificial-intelligence-dcu.html": {
-"d": "2026-12-06",
-"h": "ba848c00e7c1f812ab58f12ec204f8746c90b282"
+"d": "2026-12-26",
+"h": "ddc86297cc75334135b7040708cf076c4bde3171"
 },
 "https://tavion.ie/cao/dc161-analytical-science-dcu.html": {
 "d": "2026-12-24",
 "h": "0be4780f01940ccf00ce24a6c6548f4c5319c4aa"
 },
 "https://tavion.ie/cao/dc162-chemical-and-pharmaceutical-sciences-dcu.html": {
-"d": "2026-12-06",
-"h": "6d7ef767fbb19d3a00194ebf8533d87f2e68ad03"
+"d": "2026-12-24",
+"h": "e9ce1fb2fd86803da68a2ace515fe754e5bb2d3c"
 },
 "https://tavion.ie/cao/dc163-chemical-sciences-general-entry-dcu.html": {
-"d": "2026-12-06",
-"h": "ec777fd72a7b8684ee3f3d4de613885e85aa27a2"
+"d": "2026-12-24",
+"h": "579adaa69c726fdaa0e5229c563991ea52ba2c02"
 },
 "https://tavion.ie/cao/dc166-environmental-science-and-technology-dcu.html": {
-"d": "2026-12-06",
-"h": "32962b60a7e84758b465e4c2d45fdb4679c0eb54"
+"d": "2026-12-24",
+"h": "d2cdaa79af50125d4a0aa84c263f4325017b2167"
 },
 "https://tavion.ie/cao/dc168-genetics-and-cell-biology-dcu.html": {
-"d": "2026-12-06",
-"h": "952a796fdf48ce7dd38044f6f7ffea83672efb1b"
+"d": "2026-12-26",
+"h": "87b91727ec4ca358e58adeed6b5435192aca39a3"
 },
 "https://tavion.ie/cao/dc175-physics-general-entry-dcu.html": {
-"d": "2026-12-06",
-"h": "f62af6723c04e6da93077f10b070a3d6d62faaee"
+"d": "2026-12-26",
+"h": "21c28d96c66aad816e4df6f8617d3e088a43d50b"
 },
 "https://tavion.ie/cao/dc180-biological-sciences-general-entry-dcu.html": {
-"d": "2026-12-06",
-"h": "5551a111c06856e437e517020169ac91f248d9d3"
+"d": "2026-12-24",
+"h": "f1f96cf19e0e8ca40915b6d5056f368637ead564"
 },
 "https://tavion.ie/cao/dc181-biotechnology-dcu.html": {
-"d": "2026-12-06",
-"h": "b4b4a5b3b65d7a72598265abc1efca2af0b97a01"
+"d": "2026-12-26",
+"h": "50a3d4945b7d67c9eba96dbe8252f87f790a4d7d"
 },
 "https://tavion.ie/cao/dc190-electronic-and-computer-engineering-dcu.html": {
-"d": "2026-12-06",
-"h": "fad28d603724d4b44d666e9d47199f62bdf2dc6f"
+"d": "2026-12-24",
+"h": "b5a356a229deb0b7773323cd64ed2a6f94e9bfd2"
 },
 "https://tavion.ie/cao/dc193-mechatronic-engineering-dcu.html": {
-"d": "2026-12-06",
-"h": "86eef99891a2aa44a3caa13d07575ee0655fbda2"
+"d": "2026-12-24",
+"h": "54f41b58ecc7207c08763ca857ba516de39faef6"
 },
 "https://tavion.ie/cao/dc194-mechanical-and-sustainability-engineering-dcu.html": {
-"d": "2026-12-06",
-"h": "765b4b829be5be48b45716eddf1e7ffd062d192a"
+"d": "2026-12-24",
+"h": "b755348452365b1d6b65bc331aa0daa8b2c6b359"
 },
 "https://tavion.ie/cao/dc195-mechanical-and-manufacturing-engineering-dcu.html": {
-"d": "2026-12-06",
-"h": "d38c1e859827143cfea3e807374f5b1673bf5c36"
+"d": "2026-12-24",
+"h": "da1977a37b349f4e2106492a5db2a0f8b2c8c98a"
 },
 "https://tavion.ie/cao/dc197-biomedical-engineering-dcu.html": {
-"d": "2026-12-06",
-"h": "766391115ebc8d569085262f8dffd84064d34d1c"
+"d": "2026-12-24",
+"h": "8d732039a677d337062926e79dbad1ba4c2fe275"
 },
 "https://tavion.ie/cao/dc200-common-entry-into-engineering-undenominated-entry-dcu.html": {
-"d": "2026-12-06",
-"h": "dd2cf0abe81f9bebb1e9f97a761b0d943bd56c58"
+"d": "2026-12-24",
+"h": "b839b9648b658bbbcd80be5ae0308c349d2eab83"
 },
 "https://tavion.ie/cao/dc202-sport-science-and-health-dcu.html": {
-"d": "2026-12-06",
-"h": "15afd43de4db3469f58fa8fdba76860e0e8de86d"
+"d": "2026-12-24",
+"h": "b229a70be1c505e8bc25a7c687bff8380fde6074"
 },
 "https://tavion.ie/cao/dc203-science-and-mathematics-education-dcu.html": {
-"d": "2026-12-06",
-"h": "3ae3452e162ee5dc9b92b82ea5897967c1a068c3"
+"d": "2026-12-24",
+"h": "0688eb3b01c424698ad6637e9a5a2c6cc5609a5e"
 },
 "https://tavion.ie/cao/dc204-athletic-therapy-and-training-dcu.html": {
-"d": "2026-12-06",
-"h": "b45455a227991f52e5b185c381623970a163d457"
+"d": "2026-12-24",
+"h": "6e01847233c5eb17dd5d7a9e8e956e488c4949ff"
 },
 "https://tavion.ie/cao/dc205-physical-education-with-biology-dcu.html": {
-"d": "2026-12-06",
-"h": "fe93c0a96074dd96b3c8c318ad60c373a5a8811f"
+"d": "2026-12-24",
+"h": "d34d30c714e25c53a14467cae4fefde8269b522f"
 },
 "https://tavion.ie/cao/dc206-physical-education-with-mathematics-dcu.html": {
-"d": "2026-12-06",
-"h": "de6cfc53f85328694dab7d6b59ad409b1f57ba4a"
+"d": "2026-12-24",
+"h": "79537250f548ed019c7692753c7c8e290ecb700e"
 },
 "https://tavion.ie/cao/dc207-psychology-and-mathematics-dcu.html": {
-"d": "2026-12-06",
-"h": "b54c666f690422d8adcc34f20b8d1a8e06f2a3c1"
+"d": "2026-12-25",
+"h": "58d1406734bfff611ec62bf2f8a34bcdbac00420"
 },
 "https://tavion.ie/cao/dc208-psychology-dcu.html": {
-"d": "2026-12-06",
-"h": "3269bc8ea30e345a32ff50db3d1fc99efcc2a47f"
+"d": "2026-12-25",
+"h": "a08120e46e3c1fcbf225e10ec40065066e75e3ba"
 },
 "https://tavion.ie/cao/dc209-health-and-society-dcu.html": {
-"d": "2026-12-06",
-"h": "027eaf96e80d428d5265b2666d093c87973a00bb"
+"d": "2026-12-26",
+"h": "97f365010533e2abfcd0ff9b51b134e6e8aaa23f"
 },
 "https://tavion.ie/cao/dc210-psychology-and-disruptive-technologies-dcu.html": {
-"d": "2026-12-06",
-"h": "32670dcc58fa19582c9f5e81190dde2cb9855ba9"
+"d": "2026-12-25",
+"h": "a4fd8739ba2f679ca894b954d46c714837ed2848"
 },
 "https://tavion.ie/cao/dc215-general-nursing-dcu.html": {
-"d": "2026-12-06",
-"h": "33e2c723e0bdab03d8dd4d39251f24fef69bc167"
+"d": "2026-12-25",
+"h": "0bd176dc94c32b19acfd3b2e7b8bb42d98874436"
 },
 "https://tavion.ie/cao/dc216-mental-health-nursing-dcu.html": {
-"d": "2026-12-06",
-"h": "daa97d9be44845cf4283dc7a106ce07a5827e3d2"
+"d": "2026-12-25",
+"h": "790cedab3f39835c9c74964875bc503944657acc"
 },
 "https://tavion.ie/cao/dc217-intellectual-disability-nursing-dcu.html": {
-"d": "2026-12-06",
-"h": "58f83e520c273050de6f937c4829b0f5083ba957"
+"d": "2026-12-25",
+"h": "57542ee7a46ae63b74f74164ebf998cdc3219df6"
 },
 "https://tavion.ie/cao/dc218-childrens-and-general-nursing-integrated-dcu.html": {
-"d": "2026-12-06",
-"h": "d68593db7005be6aa35016d8985aae66c1c7a48b"
+"d": "2026-12-25",
+"h": "9cab22fce5013ddd3039bb70ebf6de0c2545513d"
 },
 "https://tavion.ie/cao/dc230-economics-politics-and-law-dcu.html": {
-"d": "2026-12-06",
-"h": "cb01ccfe0b9c53212ae8c4774c8e69831f346b7e"
+"d": "2026-12-25",
+"h": "49451dc10ce23a95b480729d2b9f87bff85b3101"
 },
 "https://tavion.ie/cao/dc231-international-relations-dcu.html": {
-"d": "2026-12-06",
-"h": "b2060331d27642ab805bc0e356bdebe2696310f8"
+"d": "2026-12-26",
+"h": "7e614cb002086449b4092dd971ad84bcdab56aff"
 },
 "https://tavion.ie/cao/dc232-civil-law-bcl-dcu.html": {
-"d": "2026-12-06",
-"h": "9753873fdfa65d69b7071cb7537a54d643ef7856"
+"d": "2026-12-25",
+"h": "594da21a05ed84687b12b9ac74f62c69928714ff"
 },
 "https://tavion.ie/cao/dc235-education-and-training-dcu.html": {
-"d": "2026-12-06",
-"h": "9b3c6dc1fe7739b034a0b98dfadc9dac465682b2"
+"d": "2026-12-25",
+"h": "bf5bd78209a39e53ff266101a0becb231b482b1f"
 },
 "https://tavion.ie/cao/dc238-social-sciences-and-cultural-innovation-dcu.html": {
-"d": "2026-12-06",
-"h": "1439de6c73f8a40b60e7b02f38d6269881dc0dad"
+"d": "2026-12-25",
+"h": "24875b92e1a76c681b1f16b85afc3eef444996b9"
 },
 "https://tavion.ie/cao/dc240-marketing-innovation-and-technology-dcu.html": {
-"d": "2026-12-06",
-"h": "e2bbef02f33328779d621832fc218b74f98c53cc"
+"d": "2026-12-26",
+"h": "322157e4880ba0ff3a79d8a5ab5678f55e429aba"
 },
 "https://tavion.ie/cao/dc241-digital-business-and-innovation-dcu.html": {
-"d": "2026-12-06",
-"h": "71da755f5b8ecc79e05a9ca3dc567eedbbfaaea3"
+"d": "2026-12-25",
+"h": "57d269be50e9a817974254aa91a53b54e3892695"
 },
 "https://tavion.ie/cao/dc291-arts-joint-honours-media-studies-dcu.html": {
-"d": "2026-12-06",
-"h": "cb36d905776fdaecd963280fe074adba901dd99d"
+"d": "2026-12-26",
+"h": "e3aa0178dc41c2311ca853dd8964914d8b1cdbec"
 },
 "https://tavion.ie/cao/dc292-arts-joint-honours-law-dcu.html": {
-"d": "2026-12-06",
-"h": "da83f7ca9259a5811d2ae5ff02079a04932893ee"
+"d": "2026-12-25",
+"h": "fa165eec6aa833cc8ca02624eb0d1e0f2aa9506b"
 },
 "https://tavion.ie/cao/dc293-arts-joint-honours-international-languages-dcu.html": {
-"d": "2026-12-06",
-"h": "e16b4e93da4ad54c28519026ddaf6a7a5e4609aa"
+"d": "2026-12-26",
+"h": "d6ad8ae8accb2f7a1d0f8b37c73bec92d55c08cb"
 },
 "https://tavion.ie/cao/dc294-climate-and-environmental-sustainability-dcu.html": {
-"d": "2026-12-06",
-"h": "40b7abbc143517ce3e7710caead34d98e4db7b9b"
+"d": "2026-12-26",
+"h": "8bc970bcdf538f09bf66efecb5f8a1806d630f50"
 },
 "https://tavion.ie/cao/dc295-arts-joint-honours-politics-dcu.html": {
-"d": "2026-12-06",
-"h": "6c1777460928100ae091add21702dfadcf203c86"
+"d": "2026-12-26",
+"h": "b012e1cbc6acd8c425c5568f8955efe6142d3601"
 },
 "https://tavion.ie/cao/dk710-business-and-management-dkit.html": {
-"d": "2026-12-01",
-"h": "9e688bbfd97c9d5d0675a8deeeaca378e7ad2bf0"
+"d": "2026-12-26",
+"h": "8875259c9428b4cdcf82941e690b05f9f9f8da2a"
 },
 "https://tavion.ie/cao/dk711-international-business-with-technology-dkit.html": {
-"d": "2026-12-01",
-"h": "4aae41065d8d3b1d584361afce555f82357787ae"
+"d": "2026-12-26",
+"h": "099fe785e4b65c61dd8651fd2135bf16c4d6cd30"
 },
 "https://tavion.ie/cao/dk712-digital-marketing-and-public-relations-dkit.html": {
 "d": "2026-12-01",
@@ -2544,8 +2548,8 @@
 "h": "1fceace13f0f14c5614ba0681b1c696f5beecc59"
 },
 "https://tavion.ie/cao/dk731-architectural-technology-dkit.html": {
-"d": "2026-12-01",
-"h": "c4b891a0b7c82dccb55e2ed048727d45a848e9e5"
+"d": "2026-12-26",
+"h": "e9303c1b360a36b32e6a6fb6b958357a06bade39"
 },
 "https://tavion.ie/cao/dk732-construction-management-dkit.html": {
 "d": "2026-12-01",
@@ -2556,16 +2560,16 @@
 "h": "70810c9fd949e692f0fc2ea8fecfc026bb51470b"
 },
 "https://tavion.ie/cao/dk740-engineering-electrical-and-electronic-systems-dkit.html": {
-"d": "2026-12-01",
-"h": "a5191bda56375ed2442bd84c74e1a6062fa2d578"
+"d": "2026-12-26",
+"h": "f05d97f2244d1494523d3e67a0634c8637db80bf"
 },
 "https://tavion.ie/cao/dk742-engineering-mechanical-engineering-dkit.html": {
-"d": "2026-12-01",
-"h": "28284f896cf87c2919d139b98e9050ac6fca313c"
+"d": "2026-12-26",
+"h": "1c083ea8527790114a77f71db43197b643f24716"
 },
 "https://tavion.ie/cao/dk744-engineering-civil-engineering-dkit.html": {
-"d": "2026-12-01",
-"h": "c5f7f8a1116a0d44c74a21333a43825128a40a67"
+"d": "2026-12-26",
+"h": "69109eec167990f868afbee527f9514cdc613c1e"
 },
 "https://tavion.ie/cao/dk750-hospitality-management-dkit.html": {
 "d": "2026-12-01",
@@ -2608,16 +2612,16 @@
 "h": "b9fd9c630b0bdb739c0ca1902dfbc75713105b16"
 },
 "https://tavion.ie/cao/dk781-science-bioscience-dkit.html": {
-"d": "2026-12-01",
-"h": "fd27dec22d50d234bb6035a9d9a9491da6c317fe"
+"d": "2026-12-26",
+"h": "68853985379ffb13d2bdd6c0a03bb1c20a1eacde"
 },
 "https://tavion.ie/cao/dk783-science-pharmaceutical-science-dkit.html": {
-"d": "2026-12-01",
-"h": "03a84536c358da0c673ba1667c32f38bc33bc822"
+"d": "2026-12-26",
+"h": "b8ad3ccb0a76910adc409783679d59aa37f39df7"
 },
 "https://tavion.ie/cao/dk784-veterinary-nursing-dkit.html": {
-"d": "2026-12-01",
-"h": "beeb08064f7ee414ce2583e8cc0deb5bd4684566"
+"d": "2026-12-26",
+"h": "f9c51d2b0016fc38bf2d69ad0535a214a34b793e"
 },
 "https://tavion.ie/cao/dk801-international-business-with-technology-dkit.html": {
 "d": "2026-12-23",
@@ -2636,8 +2640,8 @@
 "h": "e8d9ce441fe3be3512b238f400bcec566f398ddd"
 },
 "https://tavion.ie/cao/dk818-digital-marketing-and-strategic-communication-dkit.html": {
-"d": "2026-12-06",
-"h": "3b82d6d83797cbd9a5f80403e8972c83ff4f0a30"
+"d": "2026-12-25",
+"h": "7c5fb7d6babacc413411ccd3c4ddab5fbd34450e"
 },
 "https://tavion.ie/cao/dk820-computing-in-games-development-dkit.html": {
 "d": "2026-12-23",
@@ -2664,20 +2668,20 @@
 "h": "00350b6f94d7ce3013d96e74a46712bbcf0fef12"
 },
 "https://tavion.ie/cao/dk830-building-surveying-dkit.html": {
-"d": "2026-12-06",
-"h": "e40de3d2e52bcd82a837d3f1ae13fdf1c8b5c3ec"
+"d": "2026-12-25",
+"h": "6c544a687fe62f993266aaa0291fc241a5702d6a"
 },
 "https://tavion.ie/cao/dk831-architectural-technology-dkit.html": {
 "d": "2026-12-23",
 "h": "bf125a8067f20d94662dc06aab7beacda896d293"
 },
 "https://tavion.ie/cao/dk832-construction-management-dkit.html": {
-"d": "2026-12-06",
-"h": "b09d0c34dbf32388e5547164c2b8451fe8715dbc"
+"d": "2026-12-25",
+"h": "7d99c41909df3fec320049d989011ddb2fa3682e"
 },
 "https://tavion.ie/cao/dk834-quantity-surveying-dkit.html": {
-"d": "2026-12-06",
-"h": "825c2d42fa421c41d0381b079d27963ba87984e5"
+"d": "2026-12-25",
+"h": "8237fae4ea1996c5a149272a33a5ecea1008ec4d"
 },
 "https://tavion.ie/cao/dk843-engineering-common-entry-dkit.html": {
 "d": "2026-12-23",
@@ -2700,40 +2704,40 @@
 "h": "760c7b43bdd4b36a680a05f8bf7d55161fba31e8"
 },
 "https://tavion.ie/cao/dk852-event-management-with-marketing-dkit.html": {
-"d": "2026-12-06",
-"h": "0c58a5516defee68ea02d35f4bf7f64f1e546a62"
+"d": "2026-12-25",
+"h": "3fee5f61747d1cbf917e1134e679ff7b519952c8"
 },
 "https://tavion.ie/cao/dk853-business-marketing-and-tourism-management-dkit.html": {
 "d": "2026-12-23",
 "h": "133dbabfd0b5d1964d51f3ee269d89db36ff944a"
 },
 "https://tavion.ie/cao/dk860-music-and-maths-dkit.html": {
-"d": "2026-11-15",
-"h": "590fd77477728358bce1f85b8a0b8a1de4796185"
+"d": "2026-12-26",
+"h": "c9a762e9452e514f7d5ba1030c27817a869584d8"
 },
 "https://tavion.ie/cao/dk861-arts-dkit.html": {
-"d": "2026-12-06",
-"h": "fef0759cc53951146fbdc8a4a9d8d40722ebbe5e"
+"d": "2026-12-25",
+"h": "301e0b75bfb2e7dcb8930e5c797ad12af63c3118"
 },
 "https://tavion.ie/cao/dk862-social-care-dkit.html": {
 "d": "2026-12-23",
 "h": "73d7f78ea87880cc75ac48c086fbc1b19fe9a4ae"
 },
 "https://tavion.ie/cao/dk863-creative-media-dkit.html": {
-"d": "2026-12-06",
-"h": "1591a89da9ccc6f6377edfc9e2ce56744519734f"
+"d": "2026-12-25",
+"h": "404791cc84792d8a40808e92f1e0c7b006973fb3"
 },
 "https://tavion.ie/cao/dk864-film-and-television-production-dkit.html": {
-"d": "2026-12-06",
-"h": "5fe9312c80e2340d7a51dfe5c06d6a3c9655ebc7"
+"d": "2026-12-25",
+"h": "1a132d7e54665732830f18e3ca552c6c51f328a1"
 },
 "https://tavion.ie/cao/dk865-audio-and-music-production-dkit.html": {
-"d": "2026-12-06",
-"h": "538654912be44c10bcf408d736cbd8621b5d5740"
+"d": "2026-12-25",
+"h": "d9d9e4b712a456720d8e0a79355d6ef02a6f5e7f"
 },
 "https://tavion.ie/cao/dk866-applied-youth-work-dkit.html": {
-"d": "2026-12-06",
-"h": "ecbf85817c3ed8326b3164187e9140942e6a53a8"
+"d": "2026-12-25",
+"h": "70cd1b534c739218c09facbdc17727f79372c30d"
 },
 "https://tavion.ie/cao/dk867-sport-and-exercise-with-business-dkit.html": {
 "d": "2026-12-23",
@@ -2744,8 +2748,8 @@
 "h": "ae446ee0f1a74e772d4635824f2b37852389a478"
 },
 "https://tavion.ie/cao/dk869-musical-theatre-dkit.html": {
-"d": "2026-12-06",
-"h": "d36e56af3bd1b74ee5c606c76dff42d16478cdd7"
+"d": "2026-12-25",
+"h": "c7923b9acbd263cb1d59c70459edbfde3955d6dc"
 },
 "https://tavion.ie/cao/dk870-general-nursing-dkit.html": {
 "d": "2026-12-23",
@@ -2768,28 +2772,28 @@
 "h": "5cc36ac3328406e92482aebf7f99c61e76f8d8ec"
 },
 "https://tavion.ie/cao/dk880-health-and-physical-activity-dkit.html": {
-"d": "2026-12-06",
-"h": "802320f53c38ca91098668650659ce4f01654269"
+"d": "2026-12-25",
+"h": "0c8b7f744e3a55962eb69fe7e9cfec0619b24e88"
 },
 "https://tavion.ie/cao/dk882-sustainable-agriculture-dkit.html": {
-"d": "2026-12-06",
-"h": "10c3d0594918b7b2898591dfb40c7cf5f3340fbd"
+"d": "2026-12-25",
+"h": "ab457dba140c92185d703e1ff13ecf610c555247"
 },
 "https://tavion.ie/cao/dk883-biopharmaceutical-science-dkit.html": {
 "d": "2026-12-24",
 "h": "0bf728306d2a9a4ca541996d3fb91964d913e8b3"
 },
 "https://tavion.ie/cao/dk888-nutrition-and-health-dkit.html": {
-"d": "2026-12-06",
-"h": "7287fbc882cf9d77f945647b7874254279518e7d"
+"d": "2026-12-25",
+"h": "8c9df6176caf4ec5aec12698eecf16965390353e"
 },
 "https://tavion.ie/cao/dk892-music-and-performance-technologies-dkit.html": {
-"d": "2026-12-06",
-"h": "a5cd4153e4b4fc603180ed3840d0a2bcdbbd82eb"
+"d": "2026-12-25",
+"h": "80ddaf9cb197b09bbd5853bfb6a9d8cc4863908c"
 },
 "https://tavion.ie/cao/dl822-arts-management-iadt.html": {
-"d": "2026-12-06",
-"h": "ad1e264626236dfe4c4014744fed446a912ab7f0"
+"d": "2026-12-25",
+"h": "1075a78d0d51b039e58ede9a5842238b66238131"
 },
 "https://tavion.ie/cao/dl823-business-management-iadt.html": {
 "d": "2026-12-23",
@@ -2800,68 +2804,68 @@
 "h": "445a3b9976fd54ca08f67ca948726f059380c797"
 },
 "https://tavion.ie/cao/dl826-graphic-design-iadt.html": {
-"d": "2026-12-06",
-"h": "945830a9e02174c0be44abddc8cb3841b25fef30"
+"d": "2026-12-25",
+"h": "ad5af65ac3868ddd0821239607e9962c6f5b4830"
 },
 "https://tavion.ie/cao/dl827-art-iadt.html": {
-"d": "2026-12-06",
-"h": "33fb9d33dee18636455f033a445481d4da1e43a2"
+"d": "2026-12-25",
+"h": "10b4e8855792547f4078ac556fc7ee0d3785fb0e"
 },
 "https://tavion.ie/cao/dl832-animation-iadt.html": {
-"d": "2026-12-06",
-"h": "e50b91cc5cee3c1084d4e65af7d94fccd116d680"
+"d": "2026-12-25",
+"h": "93985a2117f5f78d850cf01b28f917f811165466"
 },
 "https://tavion.ie/cao/dl833-photography-and-visual-media-iadt.html": {
-"d": "2026-12-06",
-"h": "0928298ac9aa55fd576e83c6150dac6638af1b38"
+"d": "2026-12-25",
+"h": "e593e3a5ed2ab1237d5963b051b7078cdd3bb8c8"
 },
 "https://tavion.ie/cao/dl836-creative-computing-iadt.html": {
 "d": "2026-12-23",
 "h": "dfaa7ffdf3dbc09e44a7b3bbab04858457b7fa12"
 },
 "https://tavion.ie/cao/dl837-new-media-studies-iadt.html": {
-"d": "2026-12-06",
-"h": "553437160065011d6647a1bedee953a6311c0107"
+"d": "2026-12-25",
+"h": "60a93025aa5f28cacd5151aaf2fe78c69d3231d7"
 },
 "https://tavion.ie/cao/dl838-creative-music-production-iadt.html": {
-"d": "2026-12-06",
-"h": "9565b51f039e4458fa4c27942afc24a331da25ef"
+"d": "2026-12-25",
+"h": "89eaa0de5b80a3f54ef09cf529b323d7144c0198"
 },
 "https://tavion.ie/cao/dl840-digital-marketing-iadt.html": {
-"d": "2026-12-06",
-"h": "a1f506eded9a1499a9f8ed8d1b5572245bc8e872"
+"d": "2026-12-25",
+"h": "c01ac028dc490125c1479a28cd8280b91e31834b"
 },
 "https://tavion.ie/cao/dl843-film-iadt.html": {
-"d": "2026-12-06",
-"h": "a4a1ba1ffa774c3c6a1b4d5f6db5d16851f4157e"
+"d": "2026-12-25",
+"h": "86ea5f7016e568318bf2b87c76e659f3a1197a98"
 },
 "https://tavion.ie/cao/dl844-television-iadt.html": {
-"d": "2026-12-06",
-"h": "e93f321b58e280b841f23017fa3ef94e3bb79edd"
+"d": "2026-12-25",
+"h": "e9272e97d1fd11c1b7653b1ee15072d709e7272e"
 },
 "https://tavion.ie/cao/dl845-design-for-film-iadt.html": {
-"d": "2026-12-06",
-"h": "40fbf0b44d93770ff3fe1ffabb7e6cde47f55c86"
+"d": "2026-12-25",
+"h": "6b7233e85ef19c60c05ded621dd8791802608a33"
 },
 "https://tavion.ie/cao/dl847-3d-animation-iadt.html": {
-"d": "2026-12-06",
-"h": "7d0282683824e17e75580d9fd21f4a6a6dbdcc40"
+"d": "2026-12-26",
+"h": "b6b8263cfa976257b67c32c0b9e8c8ec038d2c76"
 },
 "https://tavion.ie/cao/dl848-digital-business-iadt.html": {
 "d": "2026-12-23",
 "h": "078cb4b848ac72138238937bc9494e07b1b1ddb3"
 },
 "https://tavion.ie/cao/dl849-english-and-media-studies-iadt.html": {
-"d": "2026-12-06",
-"h": "13aa3f7d92386ede000e9d52250961a0e94105a7"
+"d": "2026-12-26",
+"h": "400303f4f18fb2e1d77cd98f0ee4ba3242707f32"
 },
 "https://tavion.ie/cao/dl854-game-design-iadt.html": {
-"d": "2026-12-06",
-"h": "cb378e8d9047da7817b35b1105a792c35aa7b1e5"
+"d": "2026-12-26",
+"h": "9b55fa6cbec8c099121dbc1c20c6df0e616f63e1"
 },
 "https://tavion.ie/cao/dl857-film-pathfinder-joint-international-programme-ireland-interv-iadt.html": {
-"d": "2026-12-06",
-"h": "12e26c51db861d9b0e7a5a807bb6ce3dfd0fd68b"
+"d": "2026-12-26",
+"h": "4a887a56d3c1065b37a005ef06a0b0b234c3b8c1"
 },
 "https://tavion.ie/cao/dl858-film-pathfinder-joint-international-programme-belgium-interv-iadt.html": {
 "d": "2026-12-06",
@@ -2880,8 +2884,8 @@
 "h": "17fb23d7c80c78f18ea9194348fe0501ae3b42c3"
 },
 "https://tavion.ie/cao/dl864-film-studies-iadt.html": {
-"d": "2026-12-06",
-"h": "f62cda6049bdc3b2e76424b8ad3c7f93c5a2f987"
+"d": "2026-12-26",
+"h": "101b19579bedd197f7425df3c236679c03160ee6"
 },
 "https://tavion.ie/cao/dl866-environmental-and-social-psychology-iadt.html": {
 "d": "2026-12-23",
@@ -3048,24 +3052,24 @@
 "h": "fa008573940f69e6b2de483fc603db80f8a421a8"
 },
 "https://tavion.ie/cao/ds701-business-dorset-college.html": {
-"d": "2026-12-01",
-"h": "be77530e2fab4073d666a8e42b92b472d201ac84"
+"d": "2026-12-26",
+"h": "ad3199aa6d50cdba26f367ae10e274745eb881a2"
 },
 "https://tavion.ie/cao/ds702-computing-dorset-college.html": {
-"d": "2026-12-01",
-"h": "a5da7bf890c19f7d496cc9eb132625fe0815102e"
+"d": "2026-12-26",
+"h": "834f90a115577b6e817d406a0abf420ef4fff2c0"
 },
 "https://tavion.ie/cao/faq.html": {
 "d": "2026-12-03",
 "h": "d5a9d4418ba9d53c632e4948db817c95abcfa29e"
 },
 "https://tavion.ie/cao/gb001-business-galway-business-school.html": {
-"d": "2026-12-01",
-"h": "7781ee8d9a7e662e4f10876d6abe2d770e575506"
+"d": "2026-12-26",
+"h": "223722f9a67c7aa8177adf27a0aaeacdd7022cf3"
 },
 "https://tavion.ie/cao/gb002-enterprise-management-galway-business-school.html": {
-"d": "2026-12-06",
-"h": "ce89234129459d1a65e67d89add20a89ce814c69"
+"d": "2026-12-25",
+"h": "e4e37651c4746737acff40531a554db1a093f4e4"
 },
 "https://tavion.ie/cao/gc200-business-griffith-college.html": {
 "d": "2026-12-23",
@@ -3080,12 +3084,12 @@
 "h": "089e9861db1fcbc4b52f5d16cb72b57e0a6a8e73"
 },
 "https://tavion.ie/cao/gc213-finance-griffith-college.html": {
-"d": "2026-12-06",
-"h": "4b684dd09e11f05c6f0326acd49fac19f98172b7"
+"d": "2026-12-25",
+"h": "db2c31ef105db5aefcd66f19870f821a055c7bb2"
 },
 "https://tavion.ie/cao/gc222-procurement-and-supply-chain-management-griffith-college.html": {
-"d": "2026-12-06",
-"h": "714e6059cdb04bc7b55db395865dbdcc73bed801"
+"d": "2026-12-25",
+"h": "bae3635939b40415f2391bc5f00d820cfcf147f4"
 },
 "https://tavion.ie/cao/gc230-computing-science-griffith-college.html": {
 "d": "2026-12-23",
@@ -3112,44 +3116,44 @@
 "h": "673288f81317bf643214e8d26b1cf49aff5bcae0"
 },
 "https://tavion.ie/cao/gc409-psychology-griffith-college.html": {
-"d": "2026-12-06",
-"h": "394b34f1b5db8a535ba1e25b296231dcd74544e9"
+"d": "2026-12-24",
+"h": "8bd1de47fb5d9befae6c91c7f96a8ca40bda1b41"
 },
 "https://tavion.ie/cao/gc412-accounting-griffith-college.html": {
-"d": "2026-12-06",
-"h": "f7e47ff0a3df1454330fc34db731ce6ffbd7cdc1"
+"d": "2026-12-24",
+"h": "74330527da1ec4280a7efb500e91ffd69da4d5ac"
 },
 "https://tavion.ie/cao/gc413-finance-griffith-college.html": {
-"d": "2026-12-06",
-"h": "915915e3d6a3725fee623677cd6c7710eb9e631f"
+"d": "2026-12-25",
+"h": "edd81bc4289b90fdac2ff86f1ee1a1a0ce7f0265"
 },
 "https://tavion.ie/cao/gc418-law-criminal-justice-griffith-college.html": {
-"d": "2026-12-06",
-"h": "f61fe2b5707fac88edc90f5e15cf59dc85725a00"
+"d": "2026-12-24",
+"h": "d6450058b711bf7bb11880b114c468a56880daf0"
 },
 "https://tavion.ie/cao/gc419-law-commercial-law-griffith-college.html": {
-"d": "2026-12-06",
-"h": "9a8252a01eb7336917766a197b244c45d1ed11c1"
+"d": "2026-12-24",
+"h": "e3ee251e878885a4f5ed18a087749ab5f57a9c4a"
 },
 "https://tavion.ie/cao/gc430-computing-science-griffith-college.html": {
-"d": "2026-12-06",
-"h": "ee3c294dad1d853316765411c56859dbdb89751b"
+"d": "2026-12-24",
+"h": "20802f8745e36a0a70d3cc8b49ae31eeeb86c595"
 },
 "https://tavion.ie/cao/gc435-computing-griffith-college.html": {
 "d": "2026-12-01",
 "h": "4e3e239e079f9ab2b0c306b86bb1ce0e8259bc90"
 },
 "https://tavion.ie/cao/gc450-communications-and-media-production-griffith-college.html": {
-"d": "2026-12-06",
-"h": "546d80ec62b4d4e1288cd676aaff5d2a1ef6340f"
+"d": "2026-12-26",
+"h": "1c2e9ee1f17e3914ffb60e6596b5d759dba0732f"
 },
 "https://tavion.ie/cao/gc456-film-tv-and-screen-media-production-griffith-college.html": {
-"d": "2026-12-06",
-"h": "35a13839dce478f2abafda6062b7fd15894f1f1c"
+"d": "2026-12-26",
+"h": "95eff6a8f9aea7fb3fdb7ab79627571bea38f11c"
 },
 "https://tavion.ie/cao/gc462-graphic-communication-design-griffith-college.html": {
-"d": "2026-12-06",
-"h": "fadf8133f08ffc6011dd3d8f6e27310c0b5c7d06"
+"d": "2026-12-26",
+"h": "602edfd981d634a28dc5f89f1ff6920a260940de"
 },
 "https://tavion.ie/cao/gc465-communications-griffith-college.html": {
 "d": "2026-12-01",
@@ -3160,16 +3164,16 @@
 "h": "51ea4bbaae6e1eb6da1861d0096b6160ae753681"
 },
 "https://tavion.ie/cao/gc489-interior-architecture-griffith-college.html": {
-"d": "2026-12-06",
-"h": "10585781c9c6b19766cf89745c58650276ae517f"
+"d": "2026-12-24",
+"h": "9e6d356a5d5e540eba781747dffc7a0814c06ea0"
 },
 "https://tavion.ie/cao/gc490-interior-architecture-and-design-griffith-college.html": {
 "d": "2026-12-01",
 "h": "f6b56671cfedf6637a74a4d820022c03c73a6ed8"
 },
 "https://tavion.ie/cao/gc494-fashion-design-griffith-college.html": {
-"d": "2026-12-06",
-"h": "943772f8e029d9d9b570f232eca9b74a25d5c217"
+"d": "2026-12-26",
+"h": "3d8845f4a204bc7ea6e5fe18da1b1ab65adc184a"
 },
 "https://tavion.ie/cao/gc495-fashion-design-griffith-college.html": {
 "d": "2026-12-01",
@@ -3180,84 +3184,84 @@
 "h": "8a11121f0c2b98aa136cd288e4e70ab3f40fe39f"
 },
 "https://tavion.ie/cao/gy101-arts-joint-honours-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "e7bf8d5e144216125cdd7e22acce7c0ce8ac13f4"
+"d": "2026-12-25",
+"h": "f0a9ebc515cb4a9121e8b9323680a778ccb2f558"
 },
 "https://tavion.ie/cao/gy104-psychology-university-of-galway.html": {
 "d": "2026-12-23",
 "h": "af9ca1d01f3438fdc6d9bb5c3eb0ee05690afb33"
 },
 "https://tavion.ie/cao/gy105-arts-history-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "7c235ef954fabec0bd473d4945a5595559532369"
+"d": "2026-12-26",
+"h": "63454b13ddcdfb1767793b35b516e5e45b796a0b"
 },
 "https://tavion.ie/cao/gy109-arts-mathematics-and-education-university-of-galway.html": {
 "d": "2026-12-23",
 "h": "1dfe4760d6256422c55e22b2eda18cfd8ff53bed"
 },
 "https://tavion.ie/cao/gy110-arts-children-and-youth-studies-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "4a756836849c32ff5fbd883cf90a6c8a8ce21d8f"
+"d": "2026-12-26",
+"h": "285b28421bd0dbecba730487af87c9d8c5b6773b"
 },
 "https://tavion.ie/cao/gy111-arts-english-and-creative-writing-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "9ec9e7671b60046ec13df5d9af703649f634f36b"
+"d": "2026-12-26",
+"h": "c7e42791664bf15e46359b18914223e5f087891b"
 },
 "https://tavion.ie/cao/gy113-arts-with-human-rights-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "2bead75132057e90c1f2e1f43365c80d8281df2f"
+"d": "2026-12-26",
+"h": "0c4c380b439929a4e823703ed1b3700bbb55bbe9"
 },
 "https://tavion.ie/cao/gy118-arts-drama-theatre-and-performance-studies-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "083cb7e95cd94b0be4092c65e4d2db449f60a8cd"
+"d": "2026-12-26",
+"h": "45242ec6f8e8c2bf19924f671bf3b03fa5f2f30e"
 },
 "https://tavion.ie/cao/gy119-arts-journalism-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "abdafcae22496714a19054865b9d8700b8b4d2ef"
+"d": "2026-12-26",
+"h": "2561db197f4b689c36d17f104689af0b859558ca"
 },
 "https://tavion.ie/cao/gy122-na-d-na-cumars-id-agus-gaeilge-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "2a3a627c64f9fead85b4da2f35585dad374a4a98"
+"d": "2026-12-26",
+"h": "6470554ae9a3ca3ba8bf62628a7a08c41de64ffd"
 },
 "https://tavion.ie/cao/gy123-social-sciences-and-sustainability-university-of-galway.html": {
 "d": "2026-12-23",
 "h": "91099cf54c550ae57d13e021ce979e12f30fb80d"
 },
 "https://tavion.ie/cao/gy127-arts-film-and-digital-media-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "66eb7116c0fbb8221f749e65b55c02a9b04a8418"
+"d": "2026-12-26",
+"h": "d0b744fae7f3247d73699119088cfcc6bbe27d14"
 },
 "https://tavion.ie/cao/gy128-arts-global-languages-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "a1cdec93f72f5d4b5f255efdf2e7ae5e44471250"
+"d": "2026-12-26",
+"h": "d88eee77b16ef863a2ef1785a1dbd2a5f538cd74"
 },
 "https://tavion.ie/cao/gy129-arts-global-experience-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "94b4c30c14be972412229b93de8bf0d8c98eeff7"
+"d": "2026-12-26",
+"h": "85493adc481b832b4cd031763f4798b26063aeab"
 },
 "https://tavion.ie/cao/gy130-arts-music-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "7f271901f6257cfac4dda6d88d103dfb5fb4064b"
+"d": "2026-12-26",
+"h": "9c0e948568cb0734c3598589dc12e5dbe0b76f62"
 },
 "https://tavion.ie/cao/gy132-government-politics-economics-and-law-university-of-galway.html": {
 "d": "2026-12-23",
 "h": "69c975b4cfb7e7a4d2f732929e2a1f27a41ab7bd"
 },
 "https://tavion.ie/cao/gy134-geography-and-geosystems-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "2ee704424c2909c2f1adc938ce6c4fc1026eb008"
+"d": "2026-12-26",
+"h": "d04e8a4fb2709e3949ebd77a866efad42e4f09f9"
 },
 "https://tavion.ie/cao/gy135-arts-global-media-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "13abcf106868953fa58f55746dfe2d4e1f4ecabf"
+"d": "2026-12-26",
+"h": "ce2bcc5144d69da6440803e4e2da2481f799a8f5"
 },
 "https://tavion.ie/cao/gy136-na-d-na-gaeilge-agus-l-ann-an-aistri-ch-in-university-of-galway.html": {
 "d": "2026-12-06",
 "h": "604eb027e110ce0ee08968a7dd71a5dda30eba66"
 },
 "https://tavion.ie/cao/gy137-arts-child-youth-and-family-policy-and-practice-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "95a4dce7b39a7538abf8b931150f366bdc4fafea"
+"d": "2026-12-26",
+"h": "7eb600afb4e01d677cb757e9bb5c395380a86168"
 },
 "https://tavion.ie/cao/gy201-commerce-university-of-galway.html": {
 "d": "2026-12-23",
@@ -3316,8 +3320,8 @@
 "h": "09bebfcd9885a0b2b6eabebe26af0d6a12e502c5"
 },
 "https://tavion.ie/cao/gy263-bbs-global-luxury-and-experience-management-university-of-galway.html": {
-"d": "2026-11-15",
-"h": "46faaa3519b703991cca92e99f4b93aea878068c"
+"d": "2026-12-26",
+"h": "b624bea97f899e08f913e7f03bba65ff0623ab34"
 },
 "https://tavion.ie/cao/gy301-science-university-of-galway.html": {
 "d": "2026-12-24",
@@ -3328,124 +3332,124 @@
 "h": "4cb68a52943301bda38e105e74b58576f415d438"
 },
 "https://tavion.ie/cao/gy304-biotechnology-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "bf1cfd19b6bd119d00a9126aa79099feca9cc4ef"
+"d": "2026-12-26",
+"h": "b6c043c34d84890611a08430765de17a9b7079af"
 },
 "https://tavion.ie/cao/gy308-environmental-science-university-of-galway.html": {
 "d": "2026-12-24",
 "h": "e93279c3c3e05fa5e35d530bbceb95e34325123d"
 },
 "https://tavion.ie/cao/gy309-financial-mathematics-and-economics-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "f495438f739488608c963d03b20183b067607052"
+"d": "2026-12-26",
+"h": "c2cf99a8b9e30730b28b3ed5b30257bea188034f"
 },
 "https://tavion.ie/cao/gy310-marine-science-university-of-galway.html": {
 "d": "2026-12-24",
 "h": "9ef4beea5a3741c13e6c139be0e82d7251bab361"
 },
 "https://tavion.ie/cao/gy313-occupational-health-and-safety-management-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "1ec59a429ab3181255395007a93b26c669097518"
+"d": "2026-12-26",
+"h": "786c0aa90542c271883a1ce5a9c8dfd523d9e522"
 },
 "https://tavion.ie/cao/gy314-earth-and-ocean-sciences-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "69c219f29dbc76a5a2db4cb8ca4e80d030cf4849"
+"d": "2026-12-24",
+"h": "daf628b4d0b179965d1cbf9d6cde99f5316ee618"
 },
 "https://tavion.ie/cao/gy318-biopharmaceutical-chemistry-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "731e35c8348b3706f6c1b77a9bdcf68387d2ce38"
+"d": "2026-12-24",
+"h": "63f0f53b8e87f718d4a39107e35cecea22ec7826"
 },
 "https://tavion.ie/cao/gy319-mathematical-science-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "9f0c92673e8fec090b7b62b41eb654b5274ad035"
+"d": "2026-12-24",
+"h": "c9a7d1798900137621d797146c617d3d0968d334"
 },
 "https://tavion.ie/cao/gy320-physics-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "126f936a15a7f83d41b574783392e1cad5cfa4a8"
+"d": "2026-12-26",
+"h": "3edf6ece6f72d118d85997b3b05b86dc3d3dc9e5"
 },
 "https://tavion.ie/cao/gy321-genetics-and-genomics-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "a644e01b9817b0e38125fce70ceae5f2d1a1ec08"
+"d": "2026-12-26",
+"h": "590c2724cb3a4c515ced53e28c112bb54eb02764"
 },
 "https://tavion.ie/cao/gy322-agricultural-science-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "a7570d49776fde417325317d3bf6bd9cdedcb913"
+"d": "2026-12-24",
+"h": "d4911c175adb8fff31e7852f03805a63a6f031a0"
 },
 "https://tavion.ie/cao/gy323-zoology-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "1cc5a8c8c2ae9e5b7e07d3d445c9c98421fa0ff1"
+"d": "2026-12-26",
+"h": "e526348e22a4f88f6405e6abeae30f33f5b5e14e"
 },
 "https://tavion.ie/cao/gy350-computer-science-and-information-technology-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "6cb6fba88de9dc92f04aba0dc7c8c09246b4c4d5"
+"d": "2026-12-24",
+"h": "09890f3c6dd302004ece722c548aa5f078685e34"
 },
 "https://tavion.ie/cao/gy401-engineering-undenominated-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "3c96af8e41b1ab2a5963646d77491e9728329432"
+"d": "2026-12-24",
+"h": "093a30359a6e2de283c2a2301bd407c4f32fe916"
 },
 "https://tavion.ie/cao/gy402-civil-engineering-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "33e90488201988080ce8c2ba6770e033aa66aba0"
+"d": "2026-12-24",
+"h": "ef94ddb186e437f594cb6f0a21f4fb06ac6e21e6"
 },
 "https://tavion.ie/cao/gy405-mechanical-engineering-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "44f41262b7dafd6e97e20968a5e80e32e453f0c0"
+"d": "2026-12-24",
+"h": "6b95c0284f84c10764f9af5dffe8f67100a5ab36"
 },
 "https://tavion.ie/cao/gy406-electronic-and-computer-engineering-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "24de9218ce41869f3b7011516749205ef2de434e"
+"d": "2026-12-24",
+"h": "be6c3365df16a0805cb07dae22962c319f7c7c5b"
 },
 "https://tavion.ie/cao/gy408-biomedical-engineering-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "65ea271747046be33bc4509f04a41d0d77dacf1d"
+"d": "2026-12-24",
+"h": "37843269c6a4bb20dbd7b2159a9ed1d47f1a2f27"
 },
 "https://tavion.ie/cao/gy410-project-and-construction-management-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "6ce1d8f9cec10e2ab83e4065b3cfd80e19ccc598"
+"d": "2026-12-26",
+"h": "d7d0383f64291cf0acdfb556ba0743fe6f5704b5"
 },
 "https://tavion.ie/cao/gy413-energy-systems-engineering-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "520f3fe905582ccfcb0aeda0b10ad5e329090e5e"
+"d": "2026-12-24",
+"h": "639bdeb7dc9398e0d67d8bb61d9c2ff55804e200"
 },
 "https://tavion.ie/cao/gy414-electrical-and-electronic-engineering-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "2fd4ec5ea8f72e2a5f8a58ad48f27372e22bee6d"
+"d": "2026-12-24",
+"h": "1d44f30c8608c8f47825087e0e42afee03040a57"
 },
 "https://tavion.ie/cao/gy501-medicine-undergraduate-entry-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "50cced332cec99be023a56f963ebd14b05e3a356"
+"d": "2026-12-24",
+"h": "ba8eb4df0d638fb207b6022687c42c9cbdff5bb2"
 },
 "https://tavion.ie/cao/gy502-occupational-therapy-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "f8defeb94d3cffa0b495da503d73aacff7a9a7c7"
+"d": "2026-12-24",
+"h": "29a62e965ae0dc719fb93bbfa5643744721c6fc3"
 },
 "https://tavion.ie/cao/gy503-speech-and-language-therapy-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "ba3dcd4b7300a1c0fa66f3913fc368be93f28594"
+"d": "2026-12-25",
+"h": "abd01cad2b6e21399f1806bdc1ec8552e6e33fd9"
 },
 "https://tavion.ie/cao/gy504-podiatric-medicine-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "d2210d29ebb9b4271fe030c3f623e7d4ec4ed12f"
+"d": "2026-12-25",
+"h": "326a256946d2af6e09aa6708e9685194df6e0349"
 },
 "https://tavion.ie/cao/gy505-pharmacy-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "13b8fe455d46c81e2bc7ee79aedd3f9226603fe5"
+"d": "2026-12-25",
+"h": "8b6e39ef76abac8669c26ff286ece4f7ea7da5da"
 },
 "https://tavion.ie/cao/gy506-medicine-graduate-entry-rural-and-connected-health-additiona-university-of-galway.html": {
-"d": "2026-11-15",
-"h": "480eb4f78a5081fdff85e882b5f7c4ac57f970dd"
+"d": "2026-12-26",
+"h": "5fdb62e9679d91cfb0958871054982ef0820d025"
 },
 "https://tavion.ie/cao/gy515-general-nursing-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "17dca977bfda0e527c8619bcc3e1e16a85c286eb"
+"d": "2026-12-25",
+"h": "53a4024d97c3afaf794fc493f21eabdf5e4b6c81"
 },
 "https://tavion.ie/cao/gy516-mental-health-nursing-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "2ac410c98a88deb08e6843aeb3613b02343d6455"
+"d": "2026-12-25",
+"h": "20ea3718a42bfbedf7714380b8ae1b3e262b2cca"
 },
 "https://tavion.ie/cao/gy517-midwifery-university-of-galway.html": {
-"d": "2026-12-06",
-"h": "c0fcacf9192cf7616ed4f5faf36b1bb8581064be"
+"d": "2026-12-25",
+"h": "8bab6db7660f6835db917b5572fa2f68b30227e4"
 },
 "https://tavion.ie/cao/hear-dare.html": {
 "d": "2026-12-23",
@@ -3460,16 +3464,16 @@
 "h": "a671c0256f05c9d3c8cba069f80bd3faf8d0f68f"
 },
 "https://tavion.ie/cao/id001-accounting-and-finance-icd-business-school.html": {
-"d": "2026-12-01",
-"h": "0b6e79e515be3c2f089366a3fe8b98474bf9a091"
+"d": "2026-12-26",
+"h": "defd0fcb5d0b800de19a5b6f918458d905cdca90"
 },
 "https://tavion.ie/cao/id002-business-studies-icd-business-school.html": {
-"d": "2026-12-01",
-"h": "031665b61938bfb7f36a43eaaad92daf58457abb"
+"d": "2026-12-26",
+"h": "3f616895b2bb8829c5b83f949a9753176e1bc7e6"
 },
 "https://tavion.ie/cao/lm002-arts-ul.html": {
-"d": "2026-12-06",
-"h": "d0acc0b8cf142bd786e16a851a6a2c98744c434f"
+"d": "2026-12-25",
+"h": "67a0d5773977f2f9613511ed5ddc54ba99b22e82"
 },
 "https://tavion.ie/cao/lm019-social-sciences-ul.html": {
 "d": "2026-12-23",
@@ -3484,16 +3488,16 @@
 "h": "cfc80ede8bdf9729f07c024b6511215581d2b6e9"
 },
 "https://tavion.ie/cao/lm028-criminal-justice-ul.html": {
-"d": "2026-12-06",
-"h": "39cf3dbe5fc268cc60f598d271157e7de52fce83"
+"d": "2026-12-25",
+"h": "3af0af82d56940f1905fe6e0d94f13c73c6a8694"
 },
 "https://tavion.ie/cao/lm029-law-plus-ul.html": {
 "d": "2026-12-23",
 "h": "885883ede5bb5c43b4019eac8b554abd0ebc08bc"
 },
 "https://tavion.ie/cao/lm030-global-politics-ul.html": {
-"d": "2026-12-06",
-"h": "07d2865e3ec4af469c108e61c36ce994319db029"
+"d": "2026-12-25",
+"h": "631bfefca999ce2fee9d9bcb79e655d7369312cc"
 },
 "https://tavion.ie/cao/lm032-llb-law-and-cyber-security-ul.html": {
 "d": "2026-12-23",
@@ -3504,16 +3508,16 @@
 "h": "91d9230ad5010b805c585b94dfbaa397747524b8"
 },
 "https://tavion.ie/cao/lm039-journalism-and-digital-communication-ul.html": {
-"d": "2026-12-06",
-"h": "a433bcbdda37e3ae7b6550bd5921f58787ea47f1"
+"d": "2026-12-26",
+"h": "6c2132e5cd1d11ea25c9da9056a18c3b7bf98650"
 },
 "https://tavion.ie/cao/lm040-european-studies-ul.html": {
-"d": "2026-12-06",
-"h": "7157290c051b077316ceb110a6f5b32ff2235e34"
+"d": "2026-12-26",
+"h": "b032d74a15a690a22a8074fef9c8f30dc115caf6"
 },
 "https://tavion.ie/cao/lm044-applied-languages-ul.html": {
-"d": "2026-12-06",
-"h": "c18fa039ec25664e039964a7ad5c56978c22c00a"
+"d": "2026-12-26",
+"h": "34d6beeee311bd465d03dd82c3593c865818c858"
 },
 "https://tavion.ie/cao/lm050-business-studies-options-ul.html": {
 "d": "2026-12-23",
@@ -3524,12 +3528,12 @@
 "h": "8b3f32e504afb0bb92651509cccdd8d506111307"
 },
 "https://tavion.ie/cao/lm058-financial-mathematics-ul.html": {
-"d": "2026-12-06",
-"h": "fd2946580d7cb0b5edf2949889a3dffb0e3eaae0"
+"d": "2026-12-26",
+"h": "2f12527aca17e7dbf09144ac1310467a92d12345"
 },
 "https://tavion.ie/cao/lm063-technology-management-ul.html": {
-"d": "2026-12-06",
-"h": "5adb8a11199d0dbd1c155cfb924b2b7710a9b81d"
+"d": "2026-12-26",
+"h": "1d1860a46bb0d5193e5fec20f2022c4f4a40e036"
 },
 "https://tavion.ie/cao/lm066-environmental-science-ul.html": {
 "d": "2026-12-23",
@@ -3540,8 +3544,8 @@
 "h": "0ec64b9c581023db59826fae426546782b8dd344"
 },
 "https://tavion.ie/cao/lm076-product-design-and-technology-ul.html": {
-"d": "2026-12-06",
-"h": "2e68d41da111538bbb427c5ec6bfcc545caf0c95"
+"d": "2026-12-26",
+"h": "891bb74253cae762fe68c4b740f92e7a74064fcb"
 },
 "https://tavion.ie/cao/lm077-aeronautical-engineering-ul.html": {
 "d": "2026-12-06",
@@ -3592,128 +3596,128 @@
 "h": "49bbbb12eac964297b22958fb6072327944055be"
 },
 "https://tavion.ie/cao/lm100-physiotherapy-ul.html": {
-"d": "2026-12-06",
-"h": "cdd61b55e502984f4361bae8b6100b79aa839ce6"
+"d": "2026-12-24",
+"h": "9cfc159f78ee98374b0f29cd83093c83cf589882"
 },
 "https://tavion.ie/cao/lm101-medicine-graduate-entry-ul.html": {
 "d": "2026-12-06",
 "h": "fe5726779047106faa61b80876e2e53392280213"
 },
 "https://tavion.ie/cao/lm102-psychology-ul.html": {
-"d": "2026-12-06",
-"h": "83796f63881301ad272f5faf463a336f9151f046"
+"d": "2026-12-24",
+"h": "4949cd93bfba8453576fcec083b031c4b7d7eb1d"
 },
 "https://tavion.ie/cao/lm103-paramedic-studies-clean-driving-licence-required-full-b-and-ul.html": {
 "d": "2026-12-06",
 "h": "c34a6e435f8326b3042491e2944b6cb46884b17c"
 },
 "https://tavion.ie/cao/lm104-occupational-therapy-ul.html": {
-"d": "2026-12-06",
-"h": "66672dac19a8c51236f9ea127fb2eb4117074937"
+"d": "2026-12-24",
+"h": "516fc1113b62fd0fa1b866702c2812824d672686"
 },
 "https://tavion.ie/cao/lm105-exercise-and-health-fitness-management-ul.html": {
-"d": "2026-12-06",
-"h": "3420775dc9f8fdab76398848a60ffff983c9f283"
+"d": "2026-12-26",
+"h": "b2d071cac5ff83cbf2bec8c0a39004d5ef41ade8"
 },
 "https://tavion.ie/cao/lm106-speech-and-language-therapy-ul.html": {
-"d": "2026-12-06",
-"h": "dc8dd8c413f62735f7edea92acc896727ddc3a8b"
+"d": "2026-12-24",
+"h": "fa634053ea12c02b019cdf29f118c18f8c6edd58"
 },
 "https://tavion.ie/cao/lm113-interaction-design-ul.html": {
-"d": "2026-12-06",
-"h": "bbc0863102ebe7a1b4bdee5c61b6bcef596c519f"
+"d": "2026-12-26",
+"h": "6b1e06a007a8629910c85b89793dc25abc50d59a"
 },
 "https://tavion.ie/cao/lm114-music-media-and-performance-technology-ul.html": {
-"d": "2026-12-06",
-"h": "5633aff7ede06853a20f099f8442eeb129953412"
+"d": "2026-12-26",
+"h": "a9bf0e23da48dacba07865f9d9371359d2720ea2"
 },
 "https://tavion.ie/cao/lm115-chemical-and-biochemical-engineering-ul.html": {
-"d": "2026-12-06",
-"h": "35d9dcbd33d9cb2efca60f074a663a245c6a83f6"
+"d": "2026-12-24",
+"h": "53407e80f0f2b8a13467e8a2ffd4fbdcc17a9c9a"
 },
 "https://tavion.ie/cao/lm116-engineering-ul.html": {
-"d": "2026-12-06",
-"h": "d63831df34a3899140628ccec3b0286f0c6461ea"
+"d": "2026-12-24",
+"h": "232ddd5bb140f28126b25db7a9ab7b26e12d5615"
 },
 "https://tavion.ie/cao/lm118-electronic-and-computer-engineering-ul.html": {
-"d": "2026-12-06",
-"h": "803ce7d0f69679ab5ef1fd27fb38ae0b85114c58"
+"d": "2026-12-24",
+"h": "eb4a17e0bb81997903754bddcd9f53206cd3105c"
 },
 "https://tavion.ie/cao/lm121-computer-science-ul.html": {
-"d": "2026-12-06",
-"h": "ef29311958f8067ab8d972b15b38e97a141711bb"
+"d": "2026-12-24",
+"h": "90868c951a7005d7332fc4939a170eb5b9c8b27e"
 },
 "https://tavion.ie/cao/lm123-biological-and-chemical-sciences-ul.html": {
-"d": "2026-12-06",
-"h": "4c8eee04b72994a38bfa2e9f05619b89964583f1"
+"d": "2026-12-24",
+"h": "2cf3218eb2093cafe83b9fd8a22200b617f6d899"
 },
 "https://tavion.ie/cao/lm124-mathematics-ul.html": {
-"d": "2026-12-06",
-"h": "295969cfac088de420c733844070b83b792ddbcd"
+"d": "2026-12-26",
+"h": "c830ef8de1a421dcc0050fc5ec067b88c2751acc"
 },
 "https://tavion.ie/cao/lm125-physics-ul.html": {
-"d": "2026-12-06",
-"h": "0d728588c20ce402941c9244b3855fb3032ab18d"
+"d": "2026-12-26",
+"h": "17ab69a8d29f2633a51796b2d2097a2d9b701931"
 },
 "https://tavion.ie/cao/lm126-electrical-engineering-ul.html": {
-"d": "2026-12-06",
-"h": "9efdeae64f467c4d9ac916fdb9e4c40cf2f2f6c6"
+"d": "2026-12-24",
+"h": "21f8df6cc204e5dcbbd59da0364552c08f7fa341"
 },
 "https://tavion.ie/cao/lm131-irish-music-ul.html": {
-"d": "2026-12-06",
-"h": "03e382fc331e14594e3c231f7efe0f442d12b175"
+"d": "2026-12-26",
+"h": "0985827d30e2cf436b0f864f0c86e500da952dc1"
 },
 "https://tavion.ie/cao/lm132-irish-dance-ul.html": {
-"d": "2026-12-06",
-"h": "d9f360a6c43884a654fef5b767c3db2eaf40e032"
+"d": "2026-12-26",
+"h": "afb7a2099940b341511a920e59b8cb3150f80278"
 },
 "https://tavion.ie/cao/lm133-contemporary-dance-ul.html": {
-"d": "2026-12-06",
-"h": "f365878c0384a631580a59c8cf7f80cd1fd68ca2"
+"d": "2026-12-26",
+"h": "0e650c2a4c8bafa0e4f622a52133714e0f320d20"
 },
 "https://tavion.ie/cao/lm134-voice-ul.html": {
-"d": "2026-12-06",
-"h": "a62156465e6fa77353c1ae2a150090c9138d082f"
+"d": "2026-12-26",
+"h": "376eca5a4b2908b95a67b21c1ac73daabcf3fdd2"
 },
 "https://tavion.ie/cao/lm135-music-ul.html": {
-"d": "2026-12-06",
-"h": "f399d753f34c0c881457a967ddfcab19b41b06ca"
+"d": "2026-12-26",
+"h": "507a7b574a3b7cda924735d1dc1dc450408f91fc"
 },
 "https://tavion.ie/cao/lm150-general-nursing-ul.html": {
-"d": "2026-12-06",
-"h": "abcf825127919f2c9fbc6576ed15eb0ac46b9f53"
+"d": "2026-12-24",
+"h": "8df80f687bbd42be5ea7ca695e3921d391d14aec"
 },
 "https://tavion.ie/cao/lm152-mental-health-nursing-ul.html": {
-"d": "2026-12-06",
-"h": "3d0dac6a766a2da994c3aa0c3ed76c556db7766b"
+"d": "2026-12-24",
+"h": "56af5a2a09d00605b95c356fd15e3d8da7ebbbc0"
 },
 "https://tavion.ie/cao/lm154-intellectual-disability-nursing-ul.html": {
-"d": "2026-12-06",
-"h": "79f8ce3bdaeafda79bde1d6446fdfe4be39dd1d9"
+"d": "2026-12-24",
+"h": "9c51593b5ecf80531a4198d08577f4af5a3c5d65"
 },
 "https://tavion.ie/cao/lm156-midwifery-ul.html": {
-"d": "2026-12-06",
-"h": "6dd4a34791c88b865b2cecd6cf053b630b1ebc93"
+"d": "2026-12-24",
+"h": "7d15682a3b9963d2ef7a40a98002e7bb426b927a"
 },
 "https://tavion.ie/cao/lm173-immersive-software-engineering-ul.html": {
-"d": "2026-12-06",
-"h": "a495396197e5da93999e1f18fc73c99ebb18057a"
+"d": "2026-12-25",
+"h": "f58f9878f6b76d9ab584f5e5088fd8f96b262c21"
 },
 "https://tavion.ie/cao/lm174-artificial-intelligence-and-machine-learning-ul.html": {
-"d": "2026-12-06",
-"h": "5ece7dc4b0a1a035b1f37b687d8162ade4902b49"
+"d": "2026-12-26",
+"h": "f592b74aff83f67e442b6289f40bbc3a2777c5dd"
 },
 "https://tavion.ie/cao/lm175-immersive-bioscience-and-biotherapeutics-ul.html": {
-"d": "2026-12-06",
-"h": "2ad74db334bbf0bd86a0bb3abe15ce21f440875a"
+"d": "2026-12-25",
+"h": "7ff7879f13e3ba1d5c03c58f313de86785c92a92"
 },
 "https://tavion.ie/cao/lm180-equine-science-ul.html": {
 "d": "2026-12-01",
 "h": "b68bb2255a36fa033ab7df283f1405607728803a"
 },
 "https://tavion.ie/cao/lm301-medicine-undergraduate-entry-ul.html": {
-"d": "2026-12-06",
-"h": "f118bbfee699460cdd9e674a7914155faed14a87"
+"d": "2026-12-25",
+"h": "05afffb1f57341aac9da972f86cd81cd1ef2d495"
 },
 "https://tavion.ie/cao/medicine-hpat.html": {
 "d": "2026-12-03",
@@ -3896,8 +3900,8 @@
 "h": "095bff1e3da2d86d343d5ceb28fc79fb1dea32a3"
 },
 "https://tavion.ie/cao/mi002-arts-mic.html": {
-"d": "2026-12-06",
-"h": "4caeac5112627791e7a29177c0ccbd5e187b5410"
+"d": "2026-12-26",
+"h": "3acb164d6f48835a99494a68a0a7bac830294d13"
 },
 "https://tavion.ie/cao/mi003-psychology-mic.html": {
 "d": "2026-12-23",
@@ -3920,60 +3924,60 @@
 "h": "0083fa4d0f6629abecf41b4130348e49d8fc0a5c"
 },
 "https://tavion.ie/cao/mi008-education-and-psychology-primary-teaching-mic.html": {
-"d": "2026-12-06",
-"h": "aefddd0ef16814a8ff3162dd69ce23422068d01f"
+"d": "2026-12-24",
+"h": "b4f7d12670cccfb183003cb96e19c197d5bcc7df"
 },
 "https://tavion.ie/cao/mi010-drama-and-english-mic.html": {
-"d": "2026-12-06",
-"h": "7513e12b9f791cc0c33e05d70fb0014df0dbc8d6"
+"d": "2026-12-26",
+"h": "6ea866198c465ac16b2b2f9396c295e82993f537"
 },
 "https://tavion.ie/cao/mi016-education-business-studies-and-accounting-mic.html": {
-"d": "2026-12-06",
-"h": "917419c9e19574661dbc3899ee7f87599a903880"
+"d": "2026-12-24",
+"h": "e49f7780f2dcc73297c738df223769997e84dc20"
 },
 "https://tavion.ie/cao/mi017-education-business-studies-and-religious-studies-mic.html": {
-"d": "2026-12-06",
-"h": "684ff6996865227dd3059a08bce99837ee761f79"
+"d": "2026-12-24",
+"h": "2e2ffc30541993f2fe49e9f136c2d2196ceb0141"
 },
 "https://tavion.ie/cao/mi018-education-gaeilge-and-religious-studies-mic.html": {
-"d": "2026-12-06",
-"h": "0b29044276a369e1ea179cda3482177957c90fdc"
+"d": "2026-12-24",
+"h": "066e686ac421be0feb348e79e39810291a6f923e"
 },
 "https://tavion.ie/cao/mi019-education-gaeilge-and-business-studies-mic.html": {
-"d": "2026-12-06",
-"h": "2c0c3d87583a0c6aa16dd92dd75f4a19c13bc6e5"
+"d": "2026-12-25",
+"h": "5240f5f57776703be0dc66a06d16b8a640acd945"
 },
 "https://tavion.ie/cao/mi020-education-mathematics-and-gaeilge-mic.html": {
-"d": "2026-12-06",
-"h": "5b196870942d98e5fea49c0ad7acd75dc01298be"
+"d": "2026-12-25",
+"h": "a394cff939e4342fd1787d9d2b4a4b33683731f4"
 },
 "https://tavion.ie/cao/mi021-education-mathematics-and-business-studies-mic.html": {
-"d": "2026-12-06",
-"h": "6c803e788da16cf7b1efd137e6464aed7b2e3315"
+"d": "2026-12-25",
+"h": "000388bcc719bb89d649a6650a097c4e89fbf95c"
 },
 "https://tavion.ie/cao/mi022-education-home-economics-and-business-studies-mic.html": {
-"d": "2026-12-06",
-"h": "5481f18f041a4321901d18483d0dbc994a93197c"
+"d": "2026-12-25",
+"h": "37aa313c603d97b80151ef5bd874111a97d9c9f4"
 },
 "https://tavion.ie/cao/mt510-recreation-and-leisure-management-mtu.html": {
 "d": "2026-12-01",
 "h": "cdad106da3d944da744d44dfb5cd1304ebc0b53b"
 },
 "https://tavion.ie/cao/mt511-health-sport-and-exercise-sciences-mtu.html": {
-"d": "2026-12-01",
-"h": "04907ef2a7cb95192da23883132887eac6adfa6a"
+"d": "2026-12-26",
+"h": "47dc90ca3b6ccac6f7df2d959fa327ba60d005b8"
 },
 "https://tavion.ie/cao/mt512-health-and-exercise-sciences-with-massage-therapy-mtu.html": {
-"d": "2026-12-01",
-"h": "c16e34411fc729e024553b4f8308505b8ae73041"
+"d": "2026-12-26",
+"h": "e6562de061632f013c49009211a9a6a8450cd28c"
 },
 "https://tavion.ie/cao/mt541-business-common-entry-mtu.html": {
-"d": "2026-12-01",
-"h": "8f6551e5dc756f39307479ba6d1f61dfd1b44443"
+"d": "2026-12-26",
+"h": "9395e4b139dd4d391dfa1f502bfd20142bc9f410"
 },
 "https://tavion.ie/cao/mt550-business-common-entry-mtu.html": {
-"d": "2026-12-01",
-"h": "6e77b5c8ee99dee9fdae21a60836b90537392d23"
+"d": "2026-12-26",
+"h": "da0f912f72b964b4b7fb3e67186022e3ac5dd5d9"
 },
 "https://tavion.ie/cao/mt552-tourism-management-mtu.html": {
 "d": "2026-12-01",
@@ -3992,36 +3996,36 @@
 "h": "2da7c7bc3d70922ce0f4848cccd717c317f44a1f"
 },
 "https://tavion.ie/cao/mt571-early-childhood-education-and-care-mtu.html": {
-"d": "2026-12-01",
-"h": "0f07981490b4cc7e96eba68f1e9f32ab23f6a870"
+"d": "2026-12-26",
+"h": "fda78a6a78acba9c588c90eaf39fcfd32dc4a6a1"
 },
 "https://tavion.ie/cao/mt573-social-care-work-mtu.html": {
-"d": "2026-12-01",
-"h": "898944e633a972076412a934864ae29c01783d12"
+"d": "2026-12-26",
+"h": "0137989ff253c93155754c1bfa88683f2fcdd4f2"
 },
 "https://tavion.ie/cao/mt574-social-care-mtu.html": {
-"d": "2026-12-01",
-"h": "96272c65e9f9db3724c9ee9859fe4887cc4fd144"
+"d": "2026-12-26",
+"h": "c812f0b92362baf410cee95f093d47110c9f3763"
 },
 "https://tavion.ie/cao/mt680-biological-and-environmental-studies-mtu.html": {
 "d": "2026-12-01",
 "h": "7542770a4a3073f7612d7878bd48b2e0ea94bb45"
 },
 "https://tavion.ie/cao/mt682-pharmacy-technician-mtu.html": {
-"d": "2026-12-01",
-"h": "17fddf5b831ec7cf4ba665bf31837e6531c822b5"
+"d": "2026-12-26",
+"h": "1df47ce0fb8b50fbb0826e550c852ab686b5613d"
 },
 "https://tavion.ie/cao/mt700-software-development-mtu.html": {
-"d": "2026-12-01",
-"h": "8d42bc22f4c443dc9819946da1a3c0194a57c7fb"
+"d": "2026-12-27",
+"h": "856de4c509048c32fec7372090da21159d8fe47d"
 },
 "https://tavion.ie/cao/mt703-computing-common-entry-mtu.html": {
-"d": "2026-12-01",
-"h": "46ff9d57159c0dd6feee8e8bf628e2bb08e78be3"
+"d": "2026-12-27",
+"h": "3fa7cf03328d5ae21ab27ea21fe9e208ba22d485"
 },
 "https://tavion.ie/cao/mt705-information-technology-and-cybersecurity-mtu.html": {
-"d": "2026-12-01",
-"h": "38b7b4f25486eb0e59fca5948b85d7fa46cfbcbf"
+"d": "2026-12-27",
+"h": "8dc755e628bea0c620b0058b6ca87b2772d5f192"
 },
 "https://tavion.ie/cao/mt711-animation-and-visual-storytelling-mtu.html": {
 "d": "2026-12-01",
@@ -4032,28 +4036,28 @@
 "h": "6fc0e8f2730c2418f095bf7c8161f9e4124ab09f"
 },
 "https://tavion.ie/cao/mt731-civil-engineering-mtu.html": {
-"d": "2026-12-01",
-"h": "a4529688bd26fe50bdcf8480823b160a37b83ac5"
+"d": "2026-12-27",
+"h": "35f57956fd075b137ab83cd9091b55969a6e7cd7"
 },
 "https://tavion.ie/cao/mt732-civil-engineering-mtu.html": {
-"d": "2026-12-01",
-"h": "09aa5080f7af831625039e75ec4948a20802de98"
+"d": "2026-12-27",
+"h": "50fe69e2e3df37ec12d1a912c6e01e9303707049"
 },
 "https://tavion.ie/cao/mt736-mechanical-engineering-mtu.html": {
-"d": "2026-12-01",
-"h": "9776a2e504042fa47a14746f883dda0c1986ba57"
+"d": "2026-12-27",
+"h": "2fbce37ccf5b61297e3c1fa765309c8af808a9ee"
 },
 "https://tavion.ie/cao/mt739-biomedical-engineering-mtu.html": {
-"d": "2026-12-01",
-"h": "1c2c682d538235b1789bf5973efdce892eff84e2"
+"d": "2026-12-27",
+"h": "7d427193b0307dbf13375dd575acba208dddd2b5"
 },
 "https://tavion.ie/cao/mt745-electrical-engineering-mtu.html": {
-"d": "2026-12-01",
-"h": "ecca199d4beb17be367412396ca8251bdbf5c271"
+"d": "2026-12-27",
+"h": "94fc0244e8336c23cc2d1579d6714ef7fd50d000"
 },
 "https://tavion.ie/cao/mt746-electronic-engineering-mtu.html": {
-"d": "2026-12-01",
-"h": "5f8dc9665e7a69bbd62fa1f2dddcc68845690b1f"
+"d": "2026-12-27",
+"h": "b3dc2206e56d2eaab51aedb75d3f44fdab20a4f0"
 },
 "https://tavion.ie/cao/mt747-automotive-technology-and-management-mtu.html": {
 "d": "2026-12-01",
@@ -4068,12 +4072,12 @@
 "h": "340e0203be6003cb7ad9f10994c127588bd6817a"
 },
 "https://tavion.ie/cao/mt759-architectural-technology-mtu.html": {
-"d": "2026-12-01",
-"h": "de9f088dd08234307ec0f78a5db207f01b28171d"
+"d": "2026-12-27",
+"h": "85f1deac4a971adc608cc1f391c292f3c1f769a5"
 },
 "https://tavion.ie/cao/mt760-interior-architecture-mtu.html": {
-"d": "2026-12-01",
-"h": "64b99d5e80675129d44b85a46537c111217b8927"
+"d": "2026-12-27",
+"h": "9263dad9f19253a4e0159d6d77952d3a87703bc4"
 },
 "https://tavion.ie/cao/mt761-environmental-engineering-mtu.html": {
 "d": "2026-12-01",
@@ -4132,36 +4136,36 @@
 "h": "8bdf7cc433a7cb00658635c1642c1662c51643b6"
 },
 "https://tavion.ie/cao/mt811-animation-and-visual-storytelling-mtu.html": {
-"d": "2026-12-06",
-"h": "f0a677ec5bec04682d110cda3010f62cc8a1ab2e"
+"d": "2026-12-25",
+"h": "86ab059101135355e1b741a266f6bb65519a7d25"
 },
 "https://tavion.ie/cao/mt812-film-broadcast-and-online-media-mtu.html": {
-"d": "2026-12-01",
-"h": "ef1ddec0d79e6bf39a5515abcb6dee7da844fe79"
+"d": "2026-12-26",
+"h": "376af51f116ae4ade2719df0eed18e14cb0caa3f"
 },
 "https://tavion.ie/cao/mt815-digital-health-and-informatics-for-healthcare-mtu.html": {
 "d": "2026-11-15",
 "h": "3891187458277283050f2cfe29326f1331bed50b"
 },
 "https://tavion.ie/cao/mt820-contemporary-applied-art-ceramics-glass-textiles-mtu.html": {
-"d": "2026-12-06",
-"h": "b39957ba2b0fef42d00c1b8d3e69e5a35951b8cc"
+"d": "2026-12-25",
+"h": "afbad1d4204e901fc8e35f3ff971ae5f656ce076"
 },
 "https://tavion.ie/cao/mt821-fine-art-mtu.html": {
-"d": "2026-12-06",
-"h": "86ee63314b560b44d7588719a335bd73adc9241b"
+"d": "2026-12-25",
+"h": "8d5d55e7e6d4890bccb2abf7212200492f40548e"
 },
 "https://tavion.ie/cao/mt822-photography-and-media-production-mtu.html": {
-"d": "2026-12-06",
-"h": "169f908abea5105fe07780dfebed29f783876e73"
+"d": "2026-12-25",
+"h": "addf156db1c080a40db6b28b9564261c6583bf4e"
 },
 "https://tavion.ie/cao/mt823-visual-communications-mtu.html": {
-"d": "2026-12-06",
-"h": "fc7358a8e272125242bd15e1d83639072adf8f4e"
+"d": "2026-12-25",
+"h": "4b6fb417cbc7258e4b8ea009b1f2ba3a3ace6e8d"
 },
 "https://tavion.ie/cao/mt824-creative-digital-media-mtu.html": {
-"d": "2026-12-06",
-"h": "86a071b82bffb167db25681927cad1132b920379"
+"d": "2026-12-25",
+"h": "43c27db4561f8cd2c09db21c60d232d36b51d556"
 },
 "https://tavion.ie/cao/mt830-engineering-common-entry-mtu.html": {
 "d": "2026-12-23",
@@ -4216,12 +4220,12 @@
 "h": "ee394374d252deda147b5ae7b048d8383db13e27"
 },
 "https://tavion.ie/cao/mt856-construction-management-mtu.html": {
-"d": "2026-12-06",
-"h": "ec094a247be086bbaf8e88e16afdfaecdf9f08ff"
+"d": "2026-12-25",
+"h": "69faa643945978c4fe7cbf65e9f933d04400f2c6"
 },
 "https://tavion.ie/cao/mt857-quantity-surveying-mtu.html": {
-"d": "2026-12-06",
-"h": "23fd0ad6518f20b934623ca700ac043f567f0a8f"
+"d": "2026-12-25",
+"h": "1efcda012cbc0d4cca1b873a567a7dc462dc267e"
 },
 "https://tavion.ie/cao/mt859-architectural-technology-mtu.html": {
 "d": "2026-12-23",
@@ -4244,8 +4248,8 @@
 "h": "63fa761069d506987a72eda7d9a1a9fee32155b7"
 },
 "https://tavion.ie/cao/mt874-analytical-chemistry-with-quality-assurance-mtu.html": {
-"d": "2026-12-06",
-"h": "eb5e3efdcffe2fbe1c169d802d38143cbf65e3ab"
+"d": "2026-12-25",
+"h": "0eecf40407c7b751f49c4744a9766e95350d780f"
 },
 "https://tavion.ie/cao/mt875-biological-sciences-common-entry-mtu.html": {
 "d": "2026-12-23",
@@ -4264,8 +4268,8 @@
 "h": "e27404342fb6882ca916421f180c59e363fa414f"
 },
 "https://tavion.ie/cao/mt880-wildlife-biology-mtu.html": {
-"d": "2026-12-06",
-"h": "c9be2a6a4d28267d961a4cdd86576971fb84a955"
+"d": "2026-12-25",
+"h": "8e3c07592b00b76d31be4001c616a8897cc160a2"
 },
 "https://tavion.ie/cao/mt881-veterinary-bioscience-mtu.html": {
 "d": "2026-12-24",
@@ -4276,8 +4280,8 @@
 "h": "97c2fe7ecb3b09dfc9796cd40ed7bfe3a8b922e4"
 },
 "https://tavion.ie/cao/mt910-sport-and-exercise-management-mtu.html": {
-"d": "2026-12-06",
-"h": "fd0684c9621bedf0fda8768f48ad66cf4fbf024c"
+"d": "2026-12-25",
+"h": "131e544a10fb3236eedb695cb95de82423ce0dd0"
 },
 "https://tavion.ie/cao/mt911-health-sport-and-exercise-sciences-mtu.html": {
 "d": "2026-12-24",
@@ -4308,108 +4312,108 @@
 "h": "4ae8c9f5456ef16266057b45992712f78ea03094"
 },
 "https://tavion.ie/cao/mt931-popular-music-electric-guitar-entrance-assessment-mtu.html": {
-"d": "2026-12-06",
-"h": "d8e7003a6d9378fd3997ef8ec50b7bff5fca8a86"
+"d": "2026-12-25",
+"h": "d4493e842b71e565be586cc3a378ccd920a02464"
 },
 "https://tavion.ie/cao/mt932-popular-music-electric-bass-entrance-assessment-mtu.html": {
-"d": "2026-12-06",
-"h": "c2d8224d6153c04d78cbe0dec14278fd65ddcb1d"
+"d": "2026-12-25",
+"h": "5c722103388409d54cb748f2b86395434cbbd772"
 },
 "https://tavion.ie/cao/mt933-popular-music-keyboards-entrance-assessment-mtu.html": {
-"d": "2026-12-06",
-"h": "d615d39bbab14f31d26f6b25520d7badf9d27859"
+"d": "2026-12-25",
+"h": "7cef42eb5da59d2021a7c474af896663e48b4652"
 },
 "https://tavion.ie/cao/mt934-popular-music-drums-entrance-assessment-mtu.html": {
-"d": "2026-12-06",
-"h": "4d7a172bd61340c60ddff5510bc68e9751ad2e8c"
+"d": "2026-12-25",
+"h": "d10ad91f0b312a5c39f201dae26435a27937fccb"
 },
 "https://tavion.ie/cao/mt935-popular-music-voice-entrance-assessment-mtu.html": {
-"d": "2026-12-06",
-"h": "9b2081c9bba27cd294b60909fefe26ecc2800998"
+"d": "2026-12-25",
+"h": "e6d4823229d72dc592dcd89125612ce5deccdf07"
 },
 "https://tavion.ie/cao/mt936-music-entrance-assessment-mtu.html": {
-"d": "2026-12-06",
-"h": "c3edd1f51fe75f8a6c1364882d889f0f866db602"
+"d": "2026-12-25",
+"h": "d8ff04c37ddd5e46f72927ba479b35a1fd8281f6"
 },
 "https://tavion.ie/cao/mt938-musical-theatre-entrance-assessment-mtu.html": {
-"d": "2026-12-06",
-"h": "b37031ac816baf5cffa43d1f0463461da06975a8"
+"d": "2026-12-25",
+"h": "78b8a468ee58a1c77491e004dac084e713144d3e"
 },
 "https://tavion.ie/cao/mt939-theatre-and-drama-studies-entrance-assessment-mtu.html": {
-"d": "2026-12-06",
-"h": "9fe6d2e8ad384ee5494d83aa71f42ba24b147d19"
+"d": "2026-12-25",
+"h": "327f74a78e486766602e6842bcd72bc023a58570"
 },
 "https://tavion.ie/cao/mt940-event-management-3-year-programme-mtu.html": {
-"d": "2026-12-06",
-"h": "761bda21980731b6d38ce3803f473ac9f7e94209"
+"d": "2026-12-25",
+"h": "7dfc4d86dee78f9686153fe451570c153edd5cd8"
 },
 "https://tavion.ie/cao/mt941-business-common-entry-mtu.html": {
 "d": "2026-12-24",
 "h": "bb17100f95d2268e33667dea5046e56b33dd46eb"
 },
 "https://tavion.ie/cao/mt942-accounting-mtu.html": {
-"d": "2026-12-06",
-"h": "1f77529117c05ff19490fb7620b4c17a32bfb864"
+"d": "2026-12-24",
+"h": "78ae075d36bb805cb75061aebaec74dc41fab243"
 },
 "https://tavion.ie/cao/mt943-marketing-mtu.html": {
-"d": "2026-12-06",
-"h": "cb0d5e0cf25892f7cc08de9e5211bb38fbf63058"
+"d": "2026-12-25",
+"h": "5a52721e1b402baca6945baf89193a6bd386bbe3"
 },
 "https://tavion.ie/cao/mt944-business-information-systems-mtu.html": {
-"d": "2026-12-06",
-"h": "1da696137d08ac90e808c7d12e78abdfec4e5397"
+"d": "2026-12-24",
+"h": "d46652b40595a4888b70e73fbcac999081c75769"
 },
 "https://tavion.ie/cao/mt945-international-business-with-language-mtu.html": {
-"d": "2026-12-06",
-"h": "eaf2209c6bb4b95d9e0995d6b90c5549a875d719"
+"d": "2026-12-24",
+"h": "d09897e521adfc1e921e8c55c1514cb023269084"
 },
 "https://tavion.ie/cao/mt946-global-business-and-pilot-studies-mtu.html": {
-"d": "2026-12-06",
-"h": "c76c36008cf8dce5b5c193ea04f7c2f6133aa7e2"
+"d": "2026-12-24",
+"h": "fd4cb71d9fee024e16fa041411ff9ff1eb842491"
 },
 "https://tavion.ie/cao/mt947-tourism-management-mtu.html": {
-"d": "2026-12-06",
-"h": "213b2d8e3c09f93faaf70a5ef35d1cb99b4ab733"
+"d": "2026-12-25",
+"h": "c4b39aac9243b7e73239dc1caed00f20e16b4e51"
 },
 "https://tavion.ie/cao/mt948-hospitality-management-mtu.html": {
-"d": "2026-12-06",
-"h": "82a627fb93cb3649e77fd4ab34113bb8f9e4f4f5"
+"d": "2026-12-25",
+"h": "1ff1fcb8504c8598184bf19cfd1fe2a7eb8ef2cc"
 },
 "https://tavion.ie/cao/mt949-bachelor-of-arts-honours-culinary-leadership-and-management-mtu.html": {
-"d": "2026-12-06",
-"h": "1745a5d6af31021469fb4838d4b6cb91108980b0"
+"d": "2026-12-25",
+"h": "a46d1fc51dd52ab719cebcf5ac26b25d4b19e7b1"
 },
 "https://tavion.ie/cao/mt951-business-technology-and-communications-mtu.html": {
-"d": "2026-12-06",
-"h": "f9b8ed5f5d7656ec4bcfa1cd3b3657c828bae6fe"
+"d": "2026-12-24",
+"h": "a6b7213194c4a15a2fcddaade17ca03a2a93ce89"
 },
 "https://tavion.ie/cao/mt970-montessori-education-mtu.html": {
-"d": "2026-12-06",
-"h": "f8dae97c09e0de33c29e1436b50845bd80eb9551"
+"d": "2026-12-24",
+"h": "f8b7b31d09ee0d5f0b97f3c3696ff78cd6dd24c6"
 },
 "https://tavion.ie/cao/mt971-early-childhood-education-and-care-mtu.html": {
-"d": "2026-12-06",
-"h": "34185eb59b309071b7386747b3955400576f25c0"
+"d": "2026-12-24",
+"h": "3d2b17bbc9287ec816a3a0b0cbf8f1e29316ee5d"
 },
 "https://tavion.ie/cao/mt972-early-childhood-education-and-care-mtu.html": {
-"d": "2026-12-06",
-"h": "c05d8682d95660943f49f4501f14660fc401ebd6"
+"d": "2026-12-24",
+"h": "780705afd2e33361bbff824d9c110f9cdf9ceeaa"
 },
 "https://tavion.ie/cao/mt974-social-care-mtu.html": {
-"d": "2026-12-06",
-"h": "7b800ebf5f0d7e20032077820492a8a949561b1b"
+"d": "2026-12-24",
+"h": "ffe39e03d1cbed49ef1c324427d967cc5da966aa"
 },
 "https://tavion.ie/cao/mu001-theology-and-arts-jointly-awarded-with-maynooth-university-st-patricks-pontifical-university.html": {
-"d": "2026-12-06",
-"h": "9de0ab04b68a932fa6a6f32b49d1aad3051445d3"
+"d": "2026-12-25",
+"h": "3bf7ae5ecec8d63aa9d6b9132fdb38bf50597d5f"
 },
 "https://tavion.ie/cao/mu002-theology-st-patricks-pontifical-university.html": {
-"d": "2026-12-06",
-"h": "aabad945c5e75ab8a7120618cdff1004cd237e98"
+"d": "2026-12-25",
+"h": "4e644ffdc5eb83b4d77df329275894d7afd9e906"
 },
 "https://tavion.ie/cao/mu004-philosophy-st-patricks-pontifical-university.html": {
-"d": "2026-12-06",
-"h": "9c58a7d38c4f81631243a3954aa6a04f169daa29"
+"d": "2026-12-26",
+"h": "78734632d9869ad136e8fba7cffecebd83d33cd2"
 },
 "https://tavion.ie/cao/nc003-computing-nci.html": {
 "d": "2026-12-06",
@@ -4484,20 +4488,20 @@
 "h": "71d7b098fa17dea0baaf60c8deb2145e90819c8c"
 },
 "https://tavion.ie/cao/rc005-pharmacy-4-year-bpharm-or-5-year-mpharm-rcsi.html": {
-"d": "2026-12-06",
-"h": "31aa7eb54190291d220429520680088cb3e3d1fe"
+"d": "2026-12-24",
+"h": "b2a70dd7b896119986bf8278999f3c61aae7945d"
 },
 "https://tavion.ie/cao/rc006-advanced-therapeutic-technologies-rcsi.html": {
-"d": "2026-12-06",
-"h": "3cbca7890ff5ba65fc08e2ca8d7c486dba6f445b"
+"d": "2026-12-24",
+"h": "f9eb838148e2b1c8d1b2ef00b704eb725a86fb48"
 },
 "https://tavion.ie/cao/rc007-dentistry-rcsi.html": {
-"d": "2026-12-06",
-"h": "12f93c18342faf029e4ac827ef3f63757a0dc1a3"
+"d": "2026-12-26",
+"h": "1195f3cd641455736926d13cd38bd7c2b5c1ebda"
 },
 "https://tavion.ie/cao/rc101-medicine-graduate-entry-rcsi.html": {
-"d": "2026-12-01",
-"h": "3c7f15b2e49aff78def1d67608f93e8277f788dc"
+"d": "2026-12-26",
+"h": "897a25cae5c008685f728626e8a61b214816285c"
 },
 "https://tavion.ie/cao/sc601-strength-and-conditioning-setanta-college.html": {
 "d": "2026-12-01",
@@ -5140,28 +5144,28 @@
 "h": "8b64106784067eab6941ce2fdce8c3c4d19e5c49"
 },
 "https://tavion.ie/cao/tr002-music-trinity.html": {
-"d": "2026-12-06",
-"h": "6162b58aab49785ab9090cf0644b0952112e75e5"
+"d": "2026-12-25",
+"h": "3486f9feb3fcbcee8d246bca2c365ec56a4f1186"
 },
 "https://tavion.ie/cao/tr003-history-trinity.html": {
-"d": "2026-12-06",
-"h": "5dc9bab1c6d678512f08f80f81f4959d2824a7e5"
+"d": "2026-12-25",
+"h": "1ab440f864ec0785b66aab88567c40c76c3b635e"
 },
 "https://tavion.ie/cao/tr004-law-trinity.html": {
 "d": "2026-12-23",
 "h": "a0c6c946df6c37af8130d3e43d39625c7e5a7653"
 },
 "https://tavion.ie/cao/tr005-philosophy-trinity.html": {
-"d": "2026-12-06",
-"h": "316e17e3ace17bd939d39fec74d636f20537b39e"
+"d": "2026-12-25",
+"h": "9f135cb7d68c026b3a9f95752fbd1f20ebbb554a"
 },
 "https://tavion.ie/cao/tr006-psychology-trinity.html": {
 "d": "2026-12-23",
 "h": "fb2c271ca8e62e69921cec691e1dc5fa2748d6f3"
 },
 "https://tavion.ie/cao/tr007-clinical-speech-and-language-studies-trinity.html": {
-"d": "2026-12-06",
-"h": "32090eccab091906193a97193efee61b1b8550d1"
+"d": "2026-12-25",
+"h": "298a2603e640fbd8c763d3376c302c372fbdb095"
 },
 "https://tavion.ie/cao/tr009-music-education-interview-test-trinity.html": {
 "d": "2026-12-23",
@@ -5172,8 +5176,8 @@
 "h": "06cab6ffc94ca5d77142c486e385c28d2ca802b4"
 },
 "https://tavion.ie/cao/tr016-deaf-studies-trinity.html": {
-"d": "2026-12-06",
-"h": "8e61d65c91c57aebcff08cffc28a8b5d4e8c9d6f"
+"d": "2026-12-25",
+"h": "2e5e3c64831e1b3e9a0d79ce18a6944718d1b329"
 },
 "https://tavion.ie/cao/tr018-law-and-french-trinity.html": {
 "d": "2026-12-23",
@@ -5184,32 +5188,32 @@
 "h": "000261e1d2ef1c3cfc6e6564445de4587ee6f344"
 },
 "https://tavion.ie/cao/tr021-classics-ancient-history-and-archaeology-trinity.html": {
-"d": "2026-12-06",
-"h": "5fc541a60dd3e9c82f8bc185b19943c14d2dbae1"
+"d": "2026-12-25",
+"h": "527ba1446eb947955c780987bdf83f94be8ca4f0"
 },
 "https://tavion.ie/cao/tr022-early-and-modern-irish-trinity.html": {
-"d": "2026-12-06",
-"h": "aa4d89dcc21674cd077c2a8868022b584eada9c0"
+"d": "2026-12-25",
+"h": "e39764b07c9fcee465f407b324bd8f74c1b7d730"
 },
 "https://tavion.ie/cao/tr023-english-studies-trinity.html": {
-"d": "2026-12-06",
-"h": "2b9e468663443311241a96e905478451e391aeb7"
+"d": "2026-12-25",
+"h": "8ccdf5dee627ac1cf7d6b707b8de963cca952b12"
 },
 "https://tavion.ie/cao/tr024-european-studies-trinity.html": {
-"d": "2026-12-06",
-"h": "993d844cc9058db3252f2f62dd8252fb70731640"
+"d": "2026-12-25",
+"h": "a2b1c5361ffa440237cd55f4e4577f8de574ea44"
 },
 "https://tavion.ie/cao/tr025-drama-and-theatre-studies-trinity.html": {
-"d": "2026-12-06",
-"h": "3225b336858608e0a21e2423aced5967010354f6"
+"d": "2026-12-25",
+"h": "88a6013ce80971ce51902dcb8f5de7fe3d41131d"
 },
 "https://tavion.ie/cao/tr028-ancient-and-medieval-history-and-culture-trinity.html": {
-"d": "2026-12-06",
-"h": "085fbc91f113c7a7db9a236d073796f7dab98c28"
+"d": "2026-12-25",
+"h": "61f3e439ad9f6da40158bf92ca93e8a50b1085c9"
 },
 "https://tavion.ie/cao/tr031-mathematics-trinity.html": {
-"d": "2026-12-06",
-"h": "de22f158d4a96ea058e372df8abaee4946ad312d"
+"d": "2026-12-25",
+"h": "fed0ca352ace4f53fea0cd2b8cc4d22db64556a3"
 },
 "https://tavion.ie/cao/tr032-engineering-trinity.html": {
 "d": "2026-12-23",
@@ -5224,8 +5228,8 @@
 "h": "d33840772898e6661d0724da961a13a3530f0c19"
 },
 "https://tavion.ie/cao/tr035-theoretical-physics-trinity.html": {
-"d": "2026-12-06",
-"h": "f914b2727f839cfe969197479ed63f607c605a47"
+"d": "2026-12-25",
+"h": "9309f0a3b2a7d2a0201f2e959f9d4dc2288ab2b1"
 },
 "https://tavion.ie/cao/tr038-engineering-with-management-trinity.html": {
 "d": "2026-12-23",
@@ -5236,16 +5240,16 @@
 "h": "1436192837ea5912687fdb934109b992654d78dc"
 },
 "https://tavion.ie/cao/tr040-middle-eastern-and-european-languages-and-cultures-trinity.html": {
-"d": "2026-12-06",
-"h": "c826474161de4fb06969e181fab8be6a49856ba0"
+"d": "2026-12-25",
+"h": "656def46f99b3974039287dce1188f717fe17b77"
 },
 "https://tavion.ie/cao/tr041-religion-trinity.html": {
-"d": "2026-12-06",
-"h": "a9302e0c880e74be53230d088c8bf52cdd90b165"
+"d": "2026-12-25",
+"h": "3010c8707a37fc94dd2865f9142d801504c54897"
 },
 "https://tavion.ie/cao/tr042-film-trinity.html": {
-"d": "2026-12-06",
-"h": "a203ec91b90a3ee390fab9ce3a2c5d0b5c5c90b8"
+"d": "2026-12-25",
+"h": "35a29dedbe415c3ecc6a89a5051854893ba20cc5"
 },
 "https://tavion.ie/cao/tr043-history-of-art-and-architecture-trinity.html": {
 "d": "2026-12-23",
@@ -5272,8 +5276,8 @@
 "h": "86236fe91a5eb7c7887310696cc38781b1e1e601"
 },
 "https://tavion.ie/cao/tr056-human-health-and-disease-trinity.html": {
-"d": "2026-12-06",
-"h": "e369ab9ae91b2653fe9ca47d6fb9f9dc554f6aaf"
+"d": "2026-12-25",
+"h": "d53342d2d6b2fb64a401ada34dc5f82a76a93c13"
 },
 "https://tavion.ie/cao/tr060-biological-and-biomedical-sciences-trinity.html": {
 "d": "2026-12-23",
@@ -5308,8 +5312,8 @@
 "h": "c327888b1b760d5817386db08a66b2fab0fb8ae0"
 },
 "https://tavion.ie/cao/tr084-social-studies-social-work-trinity.html": {
-"d": "2026-12-06",
-"h": "1ad1bde95dba3180032a384a7ff42502eb395fd8"
+"d": "2026-12-25",
+"h": "bf4572aea1f238ef4c1f1f2c4e1931c13f7cb659"
 },
 "https://tavion.ie/cao/tr085-business-studies-and-french-trinity.html": {
 "d": "2026-12-23",
@@ -5700,8 +5704,8 @@
 "h": "3abd29ae101bea45c857829fbd3c50db8206c2c8"
 },
 "https://tavion.ie/cao/tr801-dental-nursing-trinity.html": {
-"d": "2026-12-01",
-"h": "58eb23981d67fbf027429e056e7202486991a5f0"
+"d": "2026-12-26",
+"h": "b7232f53c5a2d6104a530c606b7ec2c10dc49167"
 },
 "https://tavion.ie/cao/tr802-dental-hygiene-trinity.html": {
 "d": "2026-12-01",
@@ -5724,72 +5728,72 @@
 "h": "a1120466d792f283a6d1babba78e54d21ae9712e"
 },
 "https://tavion.ie/cao/tu652-computing-tu-dublin.html": {
-"d": "2026-12-01",
-"h": "413e9def62e7c60f85809344901ed34138965b58"
+"d": "2026-12-26",
+"h": "0e3a28c779e0f9079aeb671879b4fc5439c9f599"
 },
 "https://tavion.ie/cao/tu654-pharmacy-technician-studies-tu-dublin.html": {
-"d": "2026-12-01",
-"h": "898a3d75c1e466d682ae4ee86a8726a86495edab"
+"d": "2026-12-26",
+"h": "ce0cbdb44517814512d85b8c5e0167a7821c27dd"
 },
 "https://tavion.ie/cao/tu670-business-campus-options-tu-dublin.html": {
-"d": "2026-12-01",
-"h": "88cb462a0b14948301aac2565bc6d6320c5857e1"
+"d": "2026-12-26",
+"h": "94e99c80a6cd427bd031a66eb00020fdbcafa9fd"
 },
 "https://tavion.ie/cao/tu673-business-management-tu-dublin.html": {
-"d": "2026-12-01",
-"h": "a6296122a716dc4131bc84a11a3021e090b080d9"
+"d": "2026-12-26",
+"h": "2cd55f7724b6991742767ff84dbc6702a479251e"
 },
 "https://tavion.ie/cao/tu674-business-and-finance-tu-dublin.html": {
-"d": "2026-12-01",
-"h": "845309e66ba2405f37235801695c6a8ca93bf22c"
+"d": "2026-12-26",
+"h": "a85c8fb63d72d1e0e08e4d8347eb1192033f9d21"
 },
 "https://tavion.ie/cao/tu675-marketing-tu-dublin.html": {
 "d": "2026-12-01",
 "h": "cd6121996a767a2aaddff4afd29b26b18e02808c"
 },
 "https://tavion.ie/cao/tu701-automation-engineering-and-robotics-tu-dublin.html": {
-"d": "2026-12-01",
-"h": "8441b4efde741463c867c1a0dbc3b258891863a1"
+"d": "2026-12-26",
+"h": "342990069c6626ccf78c10496f33d6f4d02a9fd6"
 },
 "https://tavion.ie/cao/tu703-building-engineering-tu-dublin.html": {
-"d": "2026-12-01",
-"h": "65408368a0afe3876c7de30b73e73e9c0d41b2b3"
+"d": "2026-12-26",
+"h": "b84a7223332c40ac19bf27bfa8d271ca302f898f"
 },
 "https://tavion.ie/cao/tu704-civil-engineering-tu-dublin.html": {
-"d": "2026-12-01",
-"h": "cca2a2e0de38826cd86545d6b939f8b1798c4f72"
+"d": "2026-12-26",
+"h": "178c3e5cec556d4622acb6f3f203115eb0ff7ed7"
 },
 "https://tavion.ie/cao/tu705-electrical-and-control-engineering-tu-dublin.html": {
-"d": "2026-12-01",
-"h": "51c33db0cf4af9184d5cc8e6f386f8f2a55212ea"
+"d": "2026-12-26",
+"h": "f9b225025746afc782b41d40b1d7502d2d139df3"
 },
 "https://tavion.ie/cao/tu706-electrical-services-engineering-tu-dublin.html": {
-"d": "2026-12-01",
-"h": "3477c36a7a8da255753bb21fcfa1223dec47a33b"
+"d": "2026-12-26",
+"h": "063d69d38806359c442186f4e8396b2ae5f5be0e"
 },
 "https://tavion.ie/cao/tu708-engineering-general-entry-tu-dublin.html": {
-"d": "2026-12-01",
-"h": "1135ece16259c5a6a49d57779546f2f4622e93ea"
+"d": "2026-12-26",
+"h": "8458b0706fe4828df5eddc21447809199d41c602"
 },
 "https://tavion.ie/cao/tu709-engineering-general-entry-tu-dublin.html": {
-"d": "2026-12-01",
-"h": "3b3c84f1f8d65a685c14c27fd5ac7b0b42609e57"
+"d": "2026-12-26",
+"h": "2c82b980ca35ce522836d80864ddcf33226e4583"
 },
 "https://tavion.ie/cao/tu713-computer-engineering-tu-dublin.html": {
-"d": "2026-12-01",
-"h": "6a51d9af34c137dee78b455bb784c3dd893772ee"
+"d": "2026-12-27",
+"h": "91fa239f20d621844e084262b06c2245660dced7"
 },
 "https://tavion.ie/cao/tu714-electronics-and-communications-engineering-tu-dublin.html": {
-"d": "2026-12-01",
-"h": "3eee33006ee8142c6c9122bf31ecae7fba1382ad"
+"d": "2026-12-27",
+"h": "be5e96f41b12f85ac931b0f98ae3f73cca02581b"
 },
 "https://tavion.ie/cao/tu716-networking-technologies-tu-dublin.html": {
 "d": "2026-12-01",
 "h": "338432c3d068e776fa21516700a2843e6edca748"
 },
 "https://tavion.ie/cao/tu717-mechanical-engineering-tu-dublin.html": {
-"d": "2026-12-01",
-"h": "dbe40ae1f6e2ab0153a892fc8e721ac07a95f6ea"
+"d": "2026-12-27",
+"h": "2ebd5d07ae072e86c1d183e59a563ec367d6e5c4"
 },
 "https://tavion.ie/cao/tu720-automotive-management-and-technology-tu-dublin.html": {
 "d": "2026-12-01",
@@ -5804,12 +5808,12 @@
 "h": "a6169ae2b43476f6eca89ccdab14a5c9b6bcbad2"
 },
 "https://tavion.ie/cao/tu725-mechanical-engineering-tu-dublin.html": {
-"d": "2026-12-01",
-"h": "832c48bb526cd3b21f57ad897984654e2cb4a8eb"
+"d": "2026-12-27",
+"h": "cdbd683c740acf527745a94dfb01aae3d4e62cd2"
 },
 "https://tavion.ie/cao/tu726-electronic-engineering-and-engineering-software-general-entr-tu-dublin.html": {
-"d": "2026-12-01",
-"h": "86ee0e1a9ad56179ef3761d43c5346112cbb1c48"
+"d": "2026-12-27",
+"h": "ee2d2f21e1dc9bb7c6327f10f0e9410b8b186fca"
 },
 "https://tavion.ie/cao/tu731-auctioneering-valuation-and-estate-agency-tu-dublin.html": {
 "d": "2026-12-01",
@@ -5820,8 +5824,8 @@
 "h": "40f503b6a3c788b6ebb389b020abe4f0af1cdd47"
 },
 "https://tavion.ie/cao/tu736-sports-science-and-health-tu-dublin.html": {
-"d": "2026-12-01",
-"h": "b5523071fac7c01483c57a5c1f47128cf854fcb7"
+"d": "2026-12-27",
+"h": "4018bb60c96cb2989d1c93654d1d944abf7755f7"
 },
 "https://tavion.ie/cao/tu737-sports-studies-tu-dublin.html": {
 "d": "2026-12-01",
@@ -5844,8 +5848,8 @@
 "h": "ddf70cc90adf5982b8dc471a2642f5d8d693b416"
 },
 "https://tavion.ie/cao/tu751-biosciences-tu-dublin.html": {
-"d": "2026-12-01",
-"h": "5e43bd800d3c8758907f8394b37554d36b755523"
+"d": "2026-12-27",
+"h": "81fcbe560c3e593289ae0ca127d244aa6f5e3f66"
 },
 "https://tavion.ie/cao/tu752-dna-and-forensic-analysis-tu-dublin.html": {
 "d": "2026-12-01",
@@ -5856,20 +5860,20 @@
 "h": "d42da5808e9921452009fb35b3a38e9a14363ca4"
 },
 "https://tavion.ie/cao/tu755-science-general-entry-tu-dublin.html": {
-"d": "2026-12-01",
-"h": "66caa0e6b8ad2fe572aed7bb770f5ab91992a473"
+"d": "2026-12-27",
+"h": "e9ac4efb36177ba87b650ff423b4b0819d9de690"
 },
 "https://tavion.ie/cao/tu756-computing-general-entry-tu-dublin.html": {
-"d": "2026-12-01",
-"h": "f71c719e223dbbacd8d5854ff15b932bb61290e5"
+"d": "2026-12-27",
+"h": "3eb30ace4964e6715af48e4c770d60b6fb5230cc"
 },
 "https://tavion.ie/cao/tu757-computing-information-technology-tu-dublin.html": {
-"d": "2026-12-01",
-"h": "684b3b867e195af29cf114f0e886abb2ba2a8011"
+"d": "2026-12-27",
+"h": "074da76f8f2273eb8c15ac3f106f8736fdd29b58"
 },
 "https://tavion.ie/cao/tu758-digital-forensics-and-cyber-security-tu-dublin.html": {
-"d": "2026-12-01",
-"h": "7d0de9625ad0e813823d5510d5636fe60d1ba85c"
+"d": "2026-12-27",
+"h": "abdc8f761670e825aedb0f197bd2df9ecbc452ba"
 },
 "https://tavion.ie/cao/tu760-bioanalysis-tu-dublin.html": {
 "d": "2026-12-01",
@@ -5880,20 +5884,20 @@
 "h": "a8bce75e335a3c423cdaa9fa748f3128339de1cc"
 },
 "https://tavion.ie/cao/tu762-medicinal-chemistry-and-pharmaceutical-sciences-tu-dublin.html": {
-"d": "2026-12-01",
-"h": "412392e526f985c2555782ff964119a11a08c587"
+"d": "2026-12-27",
+"h": "f9f6a81284228fe60bd3dec960c739689fb2e216"
 },
 "https://tavion.ie/cao/tu763-pharmaceutical-science-tu-dublin.html": {
-"d": "2026-12-01",
-"h": "58f36e744a1769c0d69f63f5272bf894ce7c34e9"
+"d": "2026-12-27",
+"h": "e278c5c37eb3794fd8627b9cfff2797d86ff9840"
 },
 "https://tavion.ie/cao/tu767-secure-networking-and-cloud-technologies-learn-and-work-tu-dublin.html": {
 "d": "2026-12-01",
 "h": "1e75cfedde9c5b0a4306122b0e213118677847f8"
 },
 "https://tavion.ie/cao/tu772-business-general-entry-tu-dublin.html": {
-"d": "2026-12-01",
-"h": "f1158ec078ed230362199fb3aa2457f7f5b084f4"
+"d": "2026-12-27",
+"h": "4a7df1607d059e51b9db7f5edbf3c9bae30fe435"
 },
 "https://tavion.ie/cao/tu782-digital-marketing-campus-options-tu-dublin.html": {
 "d": "2026-12-01",
@@ -5932,8 +5936,8 @@
 "h": "cf623974f9ae0ba08292dd1a34fd0f87696a58e3"
 },
 "https://tavion.ie/cao/tu802-electrical-services-and-energy-management-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "88b60bdd7dd5abf4f0a8e1e52179201e3806238d"
+"d": "2026-12-25",
+"h": "a7d17babccc88faa2db34f8abf02df100afbf31d"
 },
 "https://tavion.ie/cao/tu804-engineering-general-entry-tu-dublin.html": {
 "d": "2026-12-23",
@@ -5952,8 +5956,8 @@
 "h": "51eabfdcc6b3a2f686b23ec188057dd86fe3e123"
 },
 "https://tavion.ie/cao/tu811-product-design-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "eab7b5952fd51c0c5a770ceeaf1ecd55d93b7bb1"
+"d": "2026-12-25",
+"h": "7085226ec8eb561598b6a634f70e4098dd0d6356"
 },
 "https://tavion.ie/cao/tu828-mechanical-engineering-tu-dublin.html": {
 "d": "2026-12-23",
@@ -5972,32 +5976,32 @@
 "h": "63e899b351dfa8980e809ffe70a75ab16a5ff091"
 },
 "https://tavion.ie/cao/tu833-construction-management-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "e5650b61703987ac705adcd39805f99b820f0f15"
+"d": "2026-12-25",
+"h": "82f877222917ee31c0818b23767bc325f25d21c7"
 },
 "https://tavion.ie/cao/tu835-spatial-planning-and-environmental-management-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "249aab9cc7c089e8a21723cddd563772962e688e"
+"d": "2026-12-25",
+"h": "908aef1fefa5a3aa0021d51b56e4fc8b65129142"
 },
 "https://tavion.ie/cao/tu836-property-economics-valuation-surveying-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "e7520444c89edff3da1ddb1ad4c4479ca4ea3162"
+"d": "2026-12-25",
+"h": "8521fc934e86a316206961f68b55aed1e34d7fbf"
 },
 "https://tavion.ie/cao/tu837-quantity-surveying-and-construction-economics-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "3de914f24aea5bf8538c8a43b258545faeda76e1"
+"d": "2026-12-25",
+"h": "86b405aa68732064ee9bb838c64dec13e4f6a666"
 },
 "https://tavion.ie/cao/tu841-biomedical-design-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "7d20f1745f6987f376b9a9b88ca149f0563e8205"
+"d": "2026-12-25",
+"h": "461e1f3a9e2083ba7386b76f69a0df9d2516fb0c"
 },
 "https://tavion.ie/cao/tu842-information-systems-with-digital-transformation-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "c78830070be85aab44549c28b6b81c18c18da7bc"
+"d": "2026-12-25",
+"h": "86d00b36b1d1b7f0554ba4819878211c8942738b"
 },
 "https://tavion.ie/cao/tu848-health-informatics-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "b8dd4d7741c024c3a43b8d46c60b9a1c617ab614"
+"d": "2026-12-25",
+"h": "84397a868c2ad9c4c17722a64de7e388737f6d6d"
 },
 "https://tavion.ie/cao/tu850-data-science-and-artificial-intelligence-tu-dublin.html": {
 "d": "2026-12-23",
@@ -6048,8 +6052,8 @@
 "h": "0bb5827357ea531dc07c300af7744d61ce577fbd"
 },
 "https://tavion.ie/cao/tu864-dna-and-forensic-analysis-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "adb64f7c76fe08c38a394af0f253c0c4eee55678"
+"d": "2026-12-25",
+"h": "f3073b9f9edbb9d9c05f8e9225ba3ae868c9a440"
 },
 "https://tavion.ie/cao/tu865-cloud-computing-tu-dublin.html": {
 "d": "2026-12-23",
@@ -6068,24 +6072,24 @@
 "h": "0862666a8a9aac053e2f3a387a87b79c11c60896"
 },
 "https://tavion.ie/cao/tu869-environmental-health-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "0a5809efee2ea3d229c47375fee4bb34e93473a3"
+"d": "2026-12-25",
+"h": "ca42656d66efc484c3152670c46273be0d01a12f"
 },
 "https://tavion.ie/cao/tu870-human-nutrition-and-dietetics-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "e5aa825aa5bd907cb7d265ce9c9e5598fe2b7da9"
+"d": "2026-12-25",
+"h": "82edd9944833a9151243f715a5344c8d6797a2e9"
 },
 "https://tavion.ie/cao/tu871-optometry-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "b409d5da8ab4405e3f71edf947521555b0189b34"
+"d": "2026-12-25",
+"h": "20d9f546bd2dd139b0f7f1f792c109f5fedcdb29"
 },
 "https://tavion.ie/cao/tu872-public-health-nutrition-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "bfa1e9a6602f0a7afa370ba3a2bd43a2ef855455"
+"d": "2026-12-25",
+"h": "5eff26d7f6d700b186d6f60f65ddd75bceea52ae"
 },
 "https://tavion.ie/cao/tu874-mathematics-and-statistics-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "ae81e84effe1c489e6af8f0d61a2bef33ada9a1f"
+"d": "2026-12-25",
+"h": "b79ffdd7b11b1b3f5233bf699024814781f73070"
 },
 "https://tavion.ie/cao/tu875-pharmaceutical-healthcare-tu-dublin.html": {
 "d": "2026-12-23",
@@ -6096,12 +6100,12 @@
 "h": "606fc7cf08eb755f4a53a0183abddd44e5d4cac8"
 },
 "https://tavion.ie/cao/tu877-physics-technology-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "a8bc951b3c378181f071b624df1c4122faecf3a9"
+"d": "2026-12-25",
+"h": "d93366fda431e3c8fee76ac74625b73ff464c27a"
 },
 "https://tavion.ie/cao/tu878-physics-with-energy-and-environment-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "594a1948f3885f328147f2f895f962d3159b2536"
+"d": "2026-12-25",
+"h": "d8104bdc031e145e80d83a99cd2b7734cba5dd5a"
 },
 "https://tavion.ie/cao/tu879-physics-with-medical-physics-and-bioengineering-tu-dublin.html": {
 "d": "2026-12-23",
@@ -6120,8 +6124,8 @@
 "h": "a49fc4474c52a972ef45090546c4c1e1eb3f07db"
 },
 "https://tavion.ie/cao/tu889-biotechnology-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "8a0051467fbd00f97543b48afd9b2a7db64144fa"
+"d": "2026-12-25",
+"h": "08596dcb22117e5b90b2c3c4a8c0f466defd226f"
 },
 "https://tavion.ie/cao/tu902-business-general-entry-tu-dublin.html": {
 "d": "2026-12-23",
@@ -6136,16 +6140,16 @@
 "h": "6a764cd0c9da990afd05b441f8691c6bc9b39946"
 },
 "https://tavion.ie/cao/tu905-economics-and-finance-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "902bf104bae62d3409df6bb72dd7e04d7abc457b"
+"d": "2026-12-25",
+"h": "ee3b485634744d2fa3ad52a2066bf32207b9ba68"
 },
 "https://tavion.ie/cao/tu906-human-resource-management-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "cbb583dd3036d90e03162333b9919a3fdb9f0089"
+"d": "2026-12-25",
+"h": "e13cfcdcf77bd4b9f51ab7206dcd9327af10700a"
 },
 "https://tavion.ie/cao/tu907-logistics-and-supply-chain-management-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "13acfbd5bf23f04ca89816f0b812b0503fc4e90c"
+"d": "2026-12-25",
+"h": "4038f906ac99d4b8ce307317387461fd7975bf6a"
 },
 "https://tavion.ie/cao/tu910-accounting-tu-dublin.html": {
 "d": "2026-12-24",
@@ -6172,16 +6176,16 @@
 "h": "b4235ff48b78c045d4b0dd6a18c64b4a002a2f09"
 },
 "https://tavion.ie/cao/tu919-advertising-and-marketing-communications-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "c794a7f162d40665be37c47310256a06954e57d9"
+"d": "2026-12-25",
+"h": "0a4ca9cd7708f40e4881e2f7be7eec84366b8f49"
 },
 "https://tavion.ie/cao/tu920-digital-marketing-campus-options-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "f3eca9b64691d845761405f7e2d8e0b7444719c8"
+"d": "2026-12-25",
+"h": "5e8be67049dd53bcba960ef3d66511709a1ac981"
 },
 "https://tavion.ie/cao/tu922-marketing-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "02890bddcfb12c855c14f25c4073728015f462db"
+"d": "2026-12-25",
+"h": "f696b5ba6bb833d7a9dbc059c9402e8d7db48589"
 },
 "https://tavion.ie/cao/tu924-e-commerce-in-retailing-tu-dublin.html": {
 "d": "2026-12-24",
@@ -6200,96 +6204,96 @@
 "h": "2f067b025429c9014af3e9e5e9bc69380fc37fdd"
 },
 "https://tavion.ie/cao/tu935-sports-management-and-coaching-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "90ce7696cf10eca686af49ed32542b723ae6b201"
+"d": "2026-12-25",
+"h": "435b4997a92a30c70358afc40c3f16f7e2003277"
 },
 "https://tavion.ie/cao/tu936-sports-science-and-health-tu-dublin.html": {
 "d": "2026-12-24",
 "h": "e47ac9c1dd3feae84d6a3d2ece988ffbd4fa73c0"
 },
 "https://tavion.ie/cao/tu942-culinary-arts-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "2d4228317897afc67a765cf9cedd773a51811133"
+"d": "2026-12-25",
+"h": "7617f30663419eebf17315e8a6050abf291d4190"
 },
 "https://tavion.ie/cao/tu951-international-hospitality-and-tourism-management-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "7736c085c8db80640177fff1e882b5616f22d123"
+"d": "2026-12-25",
+"h": "facfbd2f9ecc99fb624d3cf0aff75bb983a0ad61"
 },
 "https://tavion.ie/cao/tu952-international-hospitality-management-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "993d8bcb04bc3004536599784b1c1b7964d6a6c9"
+"d": "2026-12-25",
+"h": "e212376174458a6d7116af72cb0f3d2e89b1d771"
 },
 "https://tavion.ie/cao/tu953-tourism-and-digital-marketing-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "9e8100c7e93ac4c70bc6ec5d120585f972a07e49"
+"d": "2026-12-25",
+"h": "c2bc8b73c3c5a3f9521c7b6f020b5f62a2689ed6"
 },
 "https://tavion.ie/cao/tu954-event-management-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "d5976a7cadce337bb8d2ef3d2794ea6b079b8ecb"
+"d": "2026-12-25",
+"h": "d064930290431d7c970e4178dee972b1b289f97f"
 },
 "https://tavion.ie/cao/tu955-sports-and-leisure-management-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "eaa5b0988ea662a522c17e2e446e2594c0af9ea6"
+"d": "2026-12-25",
+"h": "8c573954ac6080051afed0398a2d0962aeb455b3"
 },
 "https://tavion.ie/cao/tu961-commercial-modern-music-bimm-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "2b9e75f0bd2c744546b9f68227e31b4bdf9f6c04"
+"d": "2026-12-25",
+"h": "c6dd2f6541de81e506a4440cb678b9e7b2c73025"
 },
 "https://tavion.ie/cao/tu962-drama-performance-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "8738f551e8a22d9de31a8685d6cc3ed2cf076724"
+"d": "2026-12-25",
+"h": "a7cf176787a973e6c87c2e84a942f0d331612c12"
 },
 "https://tavion.ie/cao/tu965-global-business-and-languages-tu-dublin.html": {
 "d": "2026-12-06",
 "h": "278daab730bc972f7208222021e81d43de961b03"
 },
 "https://tavion.ie/cao/tu968-sustainable-tourism-tu-dublin.html": {
-"d": "2026-11-15",
-"h": "a4e3dae7012689477bf26c4828d0197a9f8d5b58"
+"d": "2026-12-26",
+"h": "9bbd92214419e5009249ac1ed02d027ccc19ae84"
 },
 "https://tavion.ie/cao/tu973-design-visual-communication-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "fcb01f322491b13918907b555f86e6cefcce6236"
+"d": "2026-12-25",
+"h": "f649f9f89d8404158088227609e5d5cc09a62d09"
 },
 "https://tavion.ie/cao/tu974-fine-art-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "d39a6ad6ce60539c93d08426412e452cff5f1003"
+"d": "2026-12-25",
+"h": "3ab5b2b79755e0c277dd238589ac783c44574707"
 },
 "https://tavion.ie/cao/tu975-interior-design-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "16b7fcb2d0cead3563c88b01d49ceaa0d857044b"
+"d": "2026-12-25",
+"h": "9436200e83dd3e69ae4fa62ca1964ad189d4fcb6"
 },
 "https://tavion.ie/cao/tu976-photography-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "b61b617fbf2d75a0976b37f4ae7969172e833582"
+"d": "2026-12-25",
+"h": "5e7c8eb8a4c2358fa8a694802dca3d484ac6d3d3"
 },
 "https://tavion.ie/cao/tu978-creative-industries-and-visual-culture-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "f3b187d09d6094508221fa181cfa55208a081349"
+"d": "2026-12-25",
+"h": "d24b6805263a245532485c89644032aa497e889f"
 },
 "https://tavion.ie/cao/tu980-arts-major-minor-options-available-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "89773309bdad8c2371dad755f494d6f7e074a708"
+"d": "2026-12-25",
+"h": "ebd9fdddfeaf4066084538ea3b9a19c3628b4cc7"
 },
 "https://tavion.ie/cao/tu981-creative-digital-media-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "93fdabfafeb659ace28d9d96288c4b1e74bdf024"
+"d": "2026-12-25",
+"h": "2ec9627d30d228601835a41cb595f6a866877d78"
 },
 "https://tavion.ie/cao/tu982-media-production-and-digital-arts-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "429a161983da6201ab5f48270f448bb675fcb527"
+"d": "2026-12-25",
+"h": "69102b295a5039098d664f019ca5ad125c46c252"
 },
 "https://tavion.ie/cao/tu983-film-and-broadcasting-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "60f5f97721f10a642fbd7398dfa8a99c4c872540"
+"d": "2026-12-25",
+"h": "ead8aeb1b55e135805eb7c7822f5391ad314aa8d"
 },
 "https://tavion.ie/cao/tu984-game-design-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "0afd590834659182035d0f64c386a17510f1d939"
+"d": "2026-12-25",
+"h": "679b4190b22cebab4ef9d5be7f47f03bf2ea32c9"
 },
 "https://tavion.ie/cao/tu985-journalism-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "09edca3001c3824efacd49f095008208a214c45f"
+"d": "2026-12-25",
+"h": "3c500b21c79d1df4c8ea29541c86997d1b87b39a"
 },
 "https://tavion.ie/cao/tu989-early-childhood-education-and-care-campus-options-tu-dublin.html": {
 "d": "2026-12-24",
@@ -6300,8 +6304,8 @@
 "h": "1604a86309d37225063917652dc406022b8f3adc"
 },
 "https://tavion.ie/cao/tu992-community-development-and-youth-work-tu-dublin.html": {
-"d": "2026-12-06",
-"h": "dd3c4e766ab3a9691466502efcdb9ec0f2aa6684"
+"d": "2026-12-25",
+"h": "700c6c2fb26684e9586ac43981dea69fe48c8072"
 },
 "https://tavion.ie/cao/tu995-early-childhood-education-tu-dublin.html": {
 "d": "2026-12-24",
@@ -6316,12 +6320,12 @@
 "h": "0ee9a63a95760cfa8f5670d4284ce25206555b80"
 },
 "https://tavion.ie/cao/us610-accounting-and-finance-tus.html": {
-"d": "2026-12-01",
-"h": "7e772d5a961e1acc8a64454942976e0c57ac46c1"
+"d": "2026-12-26",
+"h": "76639d4e37d58ca63f9deeb94263c98ba28390ff"
 },
 "https://tavion.ie/cao/us612-business-studies-marketing-and-management-tus.html": {
-"d": "2026-12-01",
-"h": "20a0a16c94200e8640914f12c2e4ff1b6e7ab81e"
+"d": "2026-12-26",
+"h": "d93d9899b97334769e980f9b79239a6d25d085f7"
 },
 "https://tavion.ie/cao/us630-culinary-arts-tus.html": {
 "d": "2026-12-01",
@@ -6332,12 +6336,12 @@
 "h": "0947cfce2e27792f268b6efe0a012caf74318c6f"
 },
 "https://tavion.ie/cao/us660-pharmacy-technician-tus.html": {
-"d": "2026-12-01",
-"h": "d58c4305ac46a594b520129787858360d0ced202"
+"d": "2026-12-26",
+"h": "3b465c4fe64aff26d06d694ae259e8f31501fa33"
 },
 "https://tavion.ie/cao/us661-dental-nursing-tus.html": {
-"d": "2026-12-01",
-"h": "2a9a185dd72730b0118cc272eb16ed3e86d5d9ee"
+"d": "2026-12-26",
+"h": "cbb03f4638e68e9715ed9b6c6e5e35c2e5432a50"
 },
 "https://tavion.ie/cao/us700-graphic-design-tus.html": {
 "d": "2026-12-01",
@@ -6356,8 +6360,8 @@
 "h": "c5ee11844156d0dcc9831309a400da0a571bb5dd"
 },
 "https://tavion.ie/cao/us704-music-and-sound-engineering-tus.html": {
-"d": "2026-12-01",
-"h": "3d44b898a6858039a1d2c3ff64d7b44e1304e006"
+"d": "2026-12-26",
+"h": "019c9df28f7ac8c3dcb7494ae442a846bc3f7d8f"
 },
 "https://tavion.ie/cao/us705-music-and-the-live-events-industry-tus.html": {
 "d": "2026-12-01",
@@ -6372,36 +6376,36 @@
 "h": "5b475d088e015e65ba0f2eab1d358e843a00f7af"
 },
 "https://tavion.ie/cao/us710-computing-tus.html": {
-"d": "2026-12-01",
-"h": "71484789cbf6d6ab7639d4b5abf7681828d36dd9"
+"d": "2026-12-26",
+"h": "871dd5a41326383f39ba4693f9e23c58deca86bd"
 },
 "https://tavion.ie/cao/us711-computer-engineering-with-cybersecurity-and-networks-tus.html": {
-"d": "2026-12-01",
-"h": "f8eb2963fa425c5f7bd346eb1cd3cddc77d0067d"
+"d": "2026-12-26",
+"h": "b39955e6e6dbef77b1ba489ac701631b76bf047d"
 },
 "https://tavion.ie/cao/us712-software-design-with-artificial-intelligence-for-cloud-compu-tus.html": {
-"d": "2026-12-01",
-"h": "9eb8e521c181e472f390c9c7e133470b74dcee77"
+"d": "2026-12-26",
+"h": "ce659c50b6fef5b771b89abee055a760928793e5"
 },
 "https://tavion.ie/cao/us713-software-design-with-virtual-reality-and-gaming-tus.html": {
-"d": "2026-12-01",
-"h": "a170b8b333d0becdbe37fe8396aa73cb09683908"
+"d": "2026-12-26",
+"h": "8d22c324819477beb86d2b9d619ecb1c2fad2ee8"
 },
 "https://tavion.ie/cao/us714-computer-engineering-tus.html": {
-"d": "2026-12-01",
-"h": "03eb586111e590cab29c74afd6c8af2e5da1c81c"
+"d": "2026-12-26",
+"h": "28318a14b9ca6a20010e128160d334c351c60c49"
 },
 "https://tavion.ie/cao/us715-software-design-with-digitalisation-tus.html": {
-"d": "2026-12-01",
-"h": "10a42844f8c2ee749911a3a168e13452a76cabba"
+"d": "2026-12-27",
+"h": "26a5ee819dd4632fe2165ffdfda7c4451ceb0917"
 },
 "https://tavion.ie/cao/us720-business-tus.html": {
-"d": "2026-12-01",
-"h": "6296940bd43ffd39f753f9bca38a8707ed86b43e"
+"d": "2026-12-27",
+"h": "7997b547c9962973f70a3723e010ca8191aba2fa"
 },
 "https://tavion.ie/cao/us721-business-tus.html": {
-"d": "2026-12-01",
-"h": "e237c0da14ca36773d13071510288815311c8df2"
+"d": "2026-12-27",
+"h": "0020b014c8e7d7b987172c332278994a105f62b7"
 },
 "https://tavion.ie/cao/us723-enterprise-and-innovation-tus.html": {
 "d": "2026-12-01",
@@ -6420,60 +6424,60 @@
 "h": "f850e97df8c0ac3905a25696312908a8240fbd7b"
 },
 "https://tavion.ie/cao/us732-forensic-and-pharmaceutical-sciences-tus.html": {
-"d": "2026-12-01",
-"h": "fbebb4a4270d43d7df93bc4f26cd32082809960d"
+"d": "2026-12-27",
+"h": "586061c640c367dc55b76420922493ee0cb6b918"
 },
 "https://tavion.ie/cao/us733-pharmaceutical-sciences-drug-development-and-analysis-tus.html": {
-"d": "2026-12-01",
-"h": "1785a1e8d2e974869d9f1294847cfefa56bd371d"
+"d": "2026-12-27",
+"h": "fc2602eb672ea51cbb00eb9f349a2a4525955520"
 },
 "https://tavion.ie/cao/us735-medical-technology-tus.html": {
 "d": "2026-12-01",
 "h": "1d4810a2fe9dccd4011251916296b39b81a091f8"
 },
 "https://tavion.ie/cao/us738-veterinary-nursing-tus.html": {
-"d": "2026-12-01",
-"h": "0eaef6e4c44704f7011ff02aeca821b6b4334b16"
+"d": "2026-12-27",
+"h": "fad440b868d496436f2d14f552e7883e31fc0784"
 },
 "https://tavion.ie/cao/us740-agricultural-science-and-sustainability-tus.html": {
-"d": "2026-12-01",
-"h": "aaaaefd1d2d75ae78f313b8f0edf7e2a8c98eaab"
+"d": "2026-12-27",
+"h": "67e886a654d805bfdc30b81a1ae031997687e12b"
 },
 "https://tavion.ie/cao/us750-electrical-engineering-tus.html": {
-"d": "2026-12-01",
-"h": "a06c60d650c5efb154f4c036c1e09af33e74391b"
+"d": "2026-12-27",
+"h": "360ca83112d1f48db911bccd7776992a33aec351"
 },
 "https://tavion.ie/cao/us751-electronic-engineering-with-computer-systems-tus.html": {
-"d": "2026-12-01",
-"h": "e12d8f96369f9c41c233375ee56fbe7c348ffe75"
+"d": "2026-12-27",
+"h": "d917e6d2db4e96684e689a121fa61f1f15eff546"
 },
 "https://tavion.ie/cao/us752-renewable-and-electrical-energy-engineering-tus.html": {
-"d": "2026-12-01",
-"h": "1208c77a6e913cafb26df4dd72772500b220c41b"
+"d": "2026-12-27",
+"h": "1b46cec47fd195dc83c0f4730956012c403e5832"
 },
 "https://tavion.ie/cao/us753-robotics-and-automation-engineering-tus.html": {
-"d": "2026-12-01",
-"h": "bca77f3f778580971530f6fd2d5410966de2a9af"
+"d": "2026-12-27",
+"h": "7f6d77736a2c1ca87c54a44a038c23dd70ad79ba"
 },
 "https://tavion.ie/cao/us760-civil-engineering-tus.html": {
-"d": "2026-12-01",
-"h": "85ca3f1d46d46720a7ddfb2cfeae611bc01664ad"
+"d": "2026-12-27",
+"h": "49ae37e841c5cebc05ceffb0640f40dfd8eb1a43"
 },
 "https://tavion.ie/cao/us761-civil-engineering-tus.html": {
-"d": "2026-12-01",
-"h": "b10ede0776b0d2e01a8e321de87fa985d0f83a8a"
+"d": "2026-12-27",
+"h": "d349f97962c2f8b49e0a47feaab745439c9a5f41"
 },
 "https://tavion.ie/cao/us768-aircraft-maintenance-engineering-tus.html": {
 "d": "2026-11-15",
 "h": "23e066628cdf935ea7049be57e971071d4f89c92"
 },
 "https://tavion.ie/cao/us769-agricultural-engineering-tus.html": {
-"d": "2026-12-01",
-"h": "ef7aca9882e647eaf5392c5e43a435066bcd331e"
+"d": "2026-12-27",
+"h": "eb0b4ace2b8fd628f9ceb3b6c0cf2baaf4b424d9"
 },
 "https://tavion.ie/cao/us771-mechanical-engineering-tus.html": {
-"d": "2026-12-01",
-"h": "791123fdab2f0e2caeccc50063ffee3135456f42"
+"d": "2026-12-27",
+"h": "7099d09f3e77f5b5b14ab759357411a2032879fc"
 },
 "https://tavion.ie/cao/us773-engineering-common-entry-tus.html": {
 "d": "2026-12-01",
@@ -6544,52 +6548,52 @@
 "h": "d09b5c802868f5453b463eb7d82c8a6c175b6a4d"
 },
 "https://tavion.ie/cao/us800-art-and-design-common-entry-tus.html": {
-"d": "2026-12-06",
-"h": "0c1c6f1a125767e8ab9005f654b173e70dd8b3c5"
+"d": "2026-12-25",
+"h": "95e06b647a3052b6ddc0304bffda1ef4ca122f27"
 },
 "https://tavion.ie/cao/us801-art-and-design-teacher-education-offered-jointly-by-tus-and-tus.html": {
 "d": "2026-12-23",
 "h": "fdb3eb68b231ce4062ae528ac62dbfcd74524f2c"
 },
 "https://tavion.ie/cao/us802-animation-and-illustration-tus.html": {
-"d": "2026-12-06",
-"h": "9af254a8d544ac380fea48523ef4a0b033244381"
+"d": "2026-12-25",
+"h": "be93a57068805fce547feaf69a81dc100752f06e"
 },
 "https://tavion.ie/cao/us803-graphic-and-digital-design-tus.html": {
-"d": "2026-12-06",
-"h": "96ab2a6a432680c573015bac73d59ceb8630806f"
+"d": "2026-12-25",
+"h": "22098412de2d4113ee74c4771e9ffd76dff92113"
 },
 "https://tavion.ie/cao/us805-digital-animation-tus.html": {
-"d": "2026-12-06",
-"h": "57908e7113aa8882a08139512e9859d4a9e059c9"
+"d": "2026-12-25",
+"h": "d1d530e8e628438eb1bf0dfed6943273282d44a0"
 },
 "https://tavion.ie/cao/us806-game-art-and-design-tus.html": {
-"d": "2026-12-06",
-"h": "6f5d9e76256f6a01039173f534c4b81f1c816aa9"
+"d": "2026-12-25",
+"h": "650fd302f9d077bf2eaebb0dd320849105b46e46"
 },
 "https://tavion.ie/cao/us807-creative-broadcast-and-film-production-tus.html": {
-"d": "2026-12-06",
-"h": "8a633ab520f3ea6e73d0195808b13d0eec9e476e"
+"d": "2026-12-25",
+"h": "a48aaa99b15e388b1021e46d1f33d99bd54b9f61"
 },
 "https://tavion.ie/cao/us808-music-production-and-technology-tus.html": {
-"d": "2026-12-06",
-"h": "870be4b321f31faf1571794c0d223b4c90ded996"
+"d": "2026-12-25",
+"h": "a14000c0ca2a3dd8b1142a62a467d6f4046b51f8"
 },
 "https://tavion.ie/cao/us809-music-and-sound-engineering-tus.html": {
 "d": "2026-12-23",
 "h": "344522c2dc4f2a4ab9cd45f06b952f5bc3275e40"
 },
 "https://tavion.ie/cao/us810-visual-effects-for-film-tv-and-animation-tus.html": {
-"d": "2026-12-01",
-"h": "94837f53ab051f2509bfc882287f2d76fed91e4f"
+"d": "2026-12-26",
+"h": "f4c82dee5806d238305333c739e734a3aba278c4"
 },
 "https://tavion.ie/cao/us811-interior-design-tus.html": {
-"d": "2026-12-06",
-"h": "04f7446747e80acd897b440480537ec06183fe42"
+"d": "2026-12-25",
+"h": "db7b74b234edddbc8f02d5599aa3e6eff6c1917c"
 },
 "https://tavion.ie/cao/us813-music-and-the-live-events-industry-tus.html": {
-"d": "2026-12-06",
-"h": "1bb886588429e94bc27e6ef52e55df9dc33cf64f"
+"d": "2026-12-25",
+"h": "3c0e084a7b6da3dc5fc543880b851524b92baf65"
 },
 "https://tavion.ie/cao/us819-software-development-with-cyber-security-tus.html": {
 "d": "2026-12-23",
@@ -6664,16 +6668,16 @@
 "h": "d58077205c8322c94dbe60768debdd3f20645006"
 },
 "https://tavion.ie/cao/us844-digital-marketing-tus.html": {
-"d": "2026-12-06",
-"h": "b4a9bafcab780145f1429765dc5fb07c0936c549"
+"d": "2026-12-25",
+"h": "e2bb80afe4a14c1fe3c951b153d142674717d133"
 },
 "https://tavion.ie/cao/us845-accounting-and-finance-tus.html": {
 "d": "2026-12-23",
 "h": "5eba520986859a5ba778a8d628f14faeec4976e8"
 },
 "https://tavion.ie/cao/us846-accounting-and-finance-tus.html": {
-"d": "2026-12-01",
-"h": "dfe0afb6a2c324a109a19a7e5a8ce25b2bf43eaa"
+"d": "2026-12-26",
+"h": "be3fed1d1bc08146809e6ea4da828fe151117fce"
 },
 "https://tavion.ie/cao/us847-accounting-with-finance-with-placement-tus.html": {
 "d": "2026-12-23",
@@ -6708,20 +6712,20 @@
 "h": "49f1d8405e77d7b16904c30237dd351b658815d6"
 },
 "https://tavion.ie/cao/us861-biotechnology-tus.html": {
-"d": "2026-12-06",
-"h": "6975e42ee7955ec87e0f2824cdbe2ce87a0acf35"
+"d": "2026-12-25",
+"h": "2e5133a3f03bc1d4c14cb1c6751c49780a13db13"
 },
 "https://tavion.ie/cao/us862-microbiology-tus.html": {
-"d": "2026-12-06",
-"h": "125774c5808a830b14dfa95c2168d401c407bae5"
+"d": "2026-12-25",
+"h": "3f1fb900e902445bf45e559b3f54ceb8a49c4bb1"
 },
 "https://tavion.ie/cao/us863-forensic-and-pharmaceutical-sciences-tus.html": {
 "d": "2026-12-23",
 "h": "2764e43b006574d773ed004dbf2fca3458ae7b36"
 },
 "https://tavion.ie/cao/us864-drug-and-medicinal-product-analysis-tus.html": {
-"d": "2026-12-06",
-"h": "aaf7ec955e04bddfa2284b5a3f5c43f5aa44b468"
+"d": "2026-12-25",
+"h": "32af974c0227044f22a1b71b0969b9a488364c91"
 },
 "https://tavion.ie/cao/us865-pharmacology-tus.html": {
 "d": "2026-12-23",
@@ -6736,8 +6740,8 @@
 "h": "ef5dd3b73d91a9bcc9ab60a1f27f505985dd32f7"
 },
 "https://tavion.ie/cao/us869-medical-technology-tus.html": {
-"d": "2026-12-06",
-"h": "3ba8601f7d7f3fe4c220c9c638fb1fb386198ed5"
+"d": "2026-12-25",
+"h": "21a523f27de331ce9c4a00193d2faafb0cfebe34"
 },
 "https://tavion.ie/cao/us870-agricultural-science-and-sustainability-tus.html": {
 "d": "2026-12-24",
@@ -6752,28 +6756,28 @@
 "h": "54b1aca01912ba0c7f0fa279b28610c5155a5e55"
 },
 "https://tavion.ie/cao/us880-quantity-surveying-tus.html": {
-"d": "2026-12-06",
-"h": "0fdd5569785305bd47c6fdb0f4d9af574aad7630"
+"d": "2026-12-25",
+"h": "11064821cf8eb72199475a725ca307ed74aaa088"
 },
 "https://tavion.ie/cao/us881-quantity-surveying-tus.html": {
-"d": "2026-12-06",
-"h": "8f2e04a2b38b0b52cedf679a615810d9e91695c8"
+"d": "2026-12-25",
+"h": "48d59dfe5ca026585b277d5673dfed0d59c0ceda"
 },
 "https://tavion.ie/cao/us882-property-valuation-and-management-tus.html": {
-"d": "2026-12-06",
-"h": "46c84e3aef894dba9f2f766281154dacc4ecb34b"
+"d": "2026-12-25",
+"h": "bf3e498c749ae9fdf703a253a814b8f0be090704"
 },
 "https://tavion.ie/cao/us883-built-environment-common-entry-tus.html": {
-"d": "2026-12-06",
-"h": "45ef0a2a83e904ab66e1ffa01ffae7dd0299817e"
+"d": "2026-12-25",
+"h": "e6d0f438d2da2cb3b2b773c777687050f230bbb7"
 },
 "https://tavion.ie/cao/us884-construction-management-tus.html": {
-"d": "2026-12-06",
-"h": "21fd1ea612960b596330a8aee9c6d762ba538c86"
+"d": "2026-12-25",
+"h": "d27c30fb0565685725ea2964f9e151561dea10b7"
 },
 "https://tavion.ie/cao/us885-construction-management-tus.html": {
-"d": "2026-12-06",
-"h": "fa3a6af4eb836dccb46ff3801f9257b073aaf705"
+"d": "2026-12-25",
+"h": "8a0759431266800509c98f7755f8e495c4d5140c"
 },
 "https://tavion.ie/cao/us886-civil-engineering-management-tus.html": {
 "d": "2026-12-24",
@@ -6784,8 +6788,8 @@
 "h": "ea1330b04e5ce3d92466ebab5d4e23ff9c80e3c1"
 },
 "https://tavion.ie/cao/us888-built-environment-common-entry-tus.html": {
-"d": "2026-12-06",
-"h": "a302a515bd0b7cb3ac6e90cd90c23c38784bff2a"
+"d": "2026-12-25",
+"h": "9b2c7bebc169b0c9017f85c2026c7338be83b00a"
 },
 "https://tavion.ie/cao/us900-electrical-engineering-tus.html": {
 "d": "2026-12-24",
@@ -6836,8 +6840,8 @@
 "h": "95cce8993f55ba8586fd2acb15072bdea53a6ca3"
 },
 "https://tavion.ie/cao/us916-automation-and-robotics-tus.html": {
-"d": "2026-12-06",
-"h": "182fa4673a1384d1c9202763c97999671f7d2d83"
+"d": "2026-12-25",
+"h": "0f19f14f4e611ccca43cd6bfb2576b5ad4ee0894"
 },
 "https://tavion.ie/cao/us917-computer-engineering-tus.html": {
 "d": "2026-12-24",
@@ -6848,112 +6852,112 @@
 "h": "33dc167d2fdc9fa9acb958165eb074db78d2b231"
 },
 "https://tavion.ie/cao/us921-social-care-practice-tus.html": {
-"d": "2026-12-06",
-"h": "704b82c21e0a4928169b57a5fd3dda5a0dde0fa9"
+"d": "2026-12-24",
+"h": "155dfb481989b175b01cf073f443f0a099c04226"
 },
 "https://tavion.ie/cao/us922-social-care-work-tus.html": {
-"d": "2026-12-06",
-"h": "73ff4ef0d11cba490d348c87995c3bc5b5d47122"
+"d": "2026-12-24",
+"h": "4b98e8b0635e56661c3e4976c1b46a3c6755862d"
 },
 "https://tavion.ie/cao/us923-social-care-work-tus.html": {
-"d": "2026-12-06",
-"h": "b5317202f2dc986c092c7d473969cde0b364a244"
+"d": "2026-12-24",
+"h": "67511027e3bb174325f9e20899957f057515131a"
 },
 "https://tavion.ie/cao/us924-applied-psychology-tus.html": {
-"d": "2026-12-06",
-"h": "cf6da9dd4e7200871e308f23e8d860a8dee8734a"
+"d": "2026-12-24",
+"h": "c741176c2df03c13e47ca9a64228ea9c1fbb5251"
 },
 "https://tavion.ie/cao/us925-applied-psychology-tus.html": {
-"d": "2026-12-06",
-"h": "3a22d17680fe2f4a4413568ca9a7827956faad48"
+"d": "2026-12-24",
+"h": "3ccff94636e5df529a75c36a346921ecf8e35595"
 },
 "https://tavion.ie/cao/us926-early-childhood-education-and-care-tus.html": {
-"d": "2026-12-06",
-"h": "89198c19195d794dba03249d4d3531630b5a280b"
+"d": "2026-12-24",
+"h": "99ce285b26c9435e83c48fc98b708071600dfbda"
 },
 "https://tavion.ie/cao/us927-early-childhood-education-and-care-tus.html": {
-"d": "2026-12-06",
-"h": "e33ca8d3e9c4fbf2c8e5ac41d5d24ae3c0ce65af"
+"d": "2026-12-24",
+"h": "f4ead21b7c0c17d94e5385b575e140e2af006f64"
 },
 "https://tavion.ie/cao/us928-applied-addiction-recovery-tus.html": {
-"d": "2026-12-06",
-"h": "a5e53ed7b756f5caaffba5b83397c481ba474f65"
+"d": "2026-12-25",
+"h": "68cb7d5db79a0135a2259715ca275cd86123a64a"
 },
 "https://tavion.ie/cao/us929-youth-work-and-community-development-tus.html": {
-"d": "2026-12-06",
-"h": "98c5b4580ec46c9ae0c9bf49f34f1340c8ea0799"
+"d": "2026-12-25",
+"h": "1a157ffbe2929715ffeeee767e321860eca7652f"
 },
 "https://tavion.ie/cao/us931-culinary-entrepreneurship-tus.html": {
-"d": "2026-12-06",
-"h": "7f12b5d9dd973d7c2259163ee8b33aaae1f3b85a"
+"d": "2026-12-25",
+"h": "5187c748cb25010e7dc64d81d9ed8af32a4f661a"
 },
 "https://tavion.ie/cao/us932-hospitality-management-with-international-placement-tus.html": {
-"d": "2026-12-06",
-"h": "b23efc56709a693b23d6dd2601b8eae8bc5732a8"
+"d": "2026-12-25",
+"h": "862586ae637aab3a66e6ea28060f2ad623146376"
 },
 "https://tavion.ie/cao/us933-physical-education-studies-tus.html": {
-"d": "2026-12-06",
-"h": "3073cc2fe298d220a2a6fe4c727db9177127b2ba"
+"d": "2026-12-24",
+"h": "6b94fbfdc4ba1a282ebb50dd90b8464158965649"
 },
 "https://tavion.ie/cao/us934-physical-education-with-business-tus.html": {
-"d": "2026-12-06",
-"h": "f925f242bae92dd55e35818467b8e8b84dc5f4b0"
+"d": "2026-12-24",
+"h": "9a93c435f7ab733ab9cddc8923c871b79a5bba5d"
 },
 "https://tavion.ie/cao/us935-physical-education-with-business-tus.html": {
-"d": "2026-12-06",
-"h": "1bdb2afe995cbc763aa147b27e57966b6a2aafa8"
+"d": "2026-12-24",
+"h": "31066adfe7ce64f1226557e2ca6690530b038866"
 },
 "https://tavion.ie/cao/us941-business-studies-with-event-management-tus.html": {
-"d": "2026-12-06",
-"h": "78332d8a7bc2a9a3866b38324b441a9930993d07"
+"d": "2026-12-24",
+"h": "e9211923bded703eabc8b8306081933b03aa97b9"
 },
 "https://tavion.ie/cao/us942-business-studies-with-event-management-tus.html": {
-"d": "2026-12-06",
-"h": "96b119d81e1b805753bf5a218e07e2e543f8302a"
+"d": "2026-12-24",
+"h": "77b02caff0e0a361864051b01f65e94c95ecd011"
 },
 "https://tavion.ie/cao/us946-business-studies-with-beauty-and-spa-management-tus.html": {
-"d": "2026-12-06",
-"h": "0f07fb9fff6d9620f05eb00a5c0a309867a5ec11"
+"d": "2026-12-24",
+"h": "b9d818127c914430f3d201ac62578c26b2613860"
 },
 "https://tavion.ie/cao/us947-business-with-fashion-management-tus.html": {
-"d": "2026-12-06",
-"h": "1ad40114c4b27cbf17ace1adff374ed73d8d15e3"
+"d": "2026-12-24",
+"h": "5a63a2a9330400a9f84e18b6ef930566347315a8"
 },
 "https://tavion.ie/cao/us950-nutrition-and-health-science-tus.html": {
-"d": "2026-12-06",
-"h": "9138a23c6fd83cfa3cf4281c6cd2085d8a8161f2"
+"d": "2026-12-24",
+"h": "b9c08e53a28c079d4847d8e36887be20791e3be5"
 },
 "https://tavion.ie/cao/us951-sports-science-with-exercise-physiology-tus.html": {
-"d": "2026-12-06",
-"h": "def8c26e4e5798278a004d06e4c349d404da1668"
+"d": "2026-12-24",
+"h": "f92b07ba377cf7dacdec46fc761038bdd38c0fd0"
 },
 "https://tavion.ie/cao/us953-business-studies-with-sports-management-tus.html": {
-"d": "2026-12-06",
-"h": "baa4ecaa5d78324575b2888182a9df2a1c0a9cb0"
+"d": "2026-12-24",
+"h": "760f7cdb49c55e4465087a6581b32426e5ad3685"
 },
 "https://tavion.ie/cao/us954-sports-development-and-performance-tus.html": {
-"d": "2026-12-06",
-"h": "90a3fc6445e800d9a46fbde22f0f4995d79ae206"
+"d": "2026-12-25",
+"h": "a2b65292af74ba68fe0d38a130617f8f224a5cda"
 },
 "https://tavion.ie/cao/us956-athletic-and-rehabilitation-therapy-tus.html": {
-"d": "2026-12-06",
-"h": "418cf1d563731a2f3b2c84545308d0f522e109f0"
+"d": "2026-12-24",
+"h": "d83edd1c13a486a0e6d68f416344173618d301f8"
 },
 "https://tavion.ie/cao/us957-physical-activity-and-health-science-tus.html": {
-"d": "2026-12-06",
-"h": "9195b18e9a82e4086625eac4b33138223030f8da"
+"d": "2026-12-24",
+"h": "18405a7c6724a97a60438f70e9e1f05469f1f697"
 },
 "https://tavion.ie/cao/us958-applied-sports-science-with-strength-and-conditioning-tus.html": {
-"d": "2026-12-06",
-"h": "9939c54d01799a94d5e2317168987e3332fbeb18"
+"d": "2026-12-24",
+"h": "083bec46ad3451c9e0dca4358e047b298b96ed8f"
 },
 "https://tavion.ie/cao/us959-applied-sports-science-with-performance-technology-tus.html": {
-"d": "2026-12-06",
-"h": "4d8092988b7ae574273171f7221777d0c024b763"
+"d": "2026-12-24",
+"h": "8931e5c52193b5be05f1da4ca4983d6ee321376f"
 },
 "https://tavion.ie/cao/us961-applied-sports-science-with-sport-and-exercise-nutrition-tus.html": {
-"d": "2026-12-06",
-"h": "5b0c2a339c6084c458fe207d503731a59ffdec70"
+"d": "2026-12-24",
+"h": "725b4cc971a292bec0e7bae3bdef7636e0f12069"
 },
 "https://tavion.ie/cao/what-can-i-get.html": {
 "d": "2026-12-03",
@@ -7128,8 +7132,8 @@
 "h": "a31d5a58f03574ea7d5e84bc44d36c5c68f65733"
 },
 "https://tavion.ie/contact.html": {
-"d": "2026-12-03",
-"h": "c073ba9136d118c615984731b59d6e4134c6afcf"
+"d": "2026-12-27",
+"h": "51451de5267dc353d36677ee4f45a51cbc928547"
 },
 "https://tavion.ie/driving/": {
 "d": "2026-12-03",
@@ -7144,8 +7148,8 @@
 "h": "312a130eba9af8dd24dab12a0f5197723e997aaf"
 },
 "https://tavion.ie/editorial-policy.html": {
-"d": "2026-12-03",
-"h": "0332c00d820040023128ddc157456599360328ab"
+"d": "2026-12-27",
+"h": "56251f9d6efab3f9989b5a36d5fe14b159c16157"
 },
 "https://tavion.ie/mortgage/": {
 "d": "2026-12-03",
@@ -7492,8 +7496,8 @@
 "h": "5447efd0f74edc9222ab4446e28b0372c3d636cd"
 },
 "https://tavion.ie/privacy.html": {
-"d": "2026-12-03",
-"h": "2c3e5bae2dde876c779af3ec5f669c891b867cfb"
+"d": "2026-12-27",
+"h": "ce526b38c34e4c73e4af9e3ce7479b96890b69a3"
 },
 "https://tavion.ie/rent/": {
 "d": "2026-12-03",
@@ -8372,8 +8376,8 @@
 "h": "300d8e4925e53fa9783a4ed0454d540e37f5d4b8"
 },
 "https://tavion.ie/services.html": {
-"d": "2026-11-10",
-"h": "93ed98cf03e75594accfefcfc3aa44818537bd85"
+"d": "2026-12-27",
+"h": "9ecceeea820f2d7c95934043d11091ba91e8c9e9"
 },
 "https://tavion.ie/solar/": {
 "d": "2026-12-03",
@@ -9688,212 +9692,212 @@
 "h": "0c3915937a14c599bfe2d138375d7f9301e8ba6f"
 },
 "https://tavion.ie/welfare/": {
-"d": "2026-12-24",
-"h": "9b6a578a8f9fe4184fff51f54378837178fddabc"
+"d": "2026-12-27",
+"h": "bc7c9cfc7725d60a35852e9d07064b21c8747ecb"
 },
 "https://tavion.ie/welfare/additional-needs-payment.html": {
-"d": "2026-12-24",
-"h": "f3acfbb447efc68707f55f217626791104e513f6"
+"d": "2026-12-27",
+"h": "ed64bfc7c6ed145de5c8cc6363ddcd2646f4a425"
 },
 "https://tavion.ie/welfare/adoptive-benefit.html": {
-"d": "2026-12-24",
-"h": "331f7eafec16b45fe36d2d96e0bbba88a25c4eab"
+"d": "2026-12-27",
+"h": "9b72ab270e9208888bcfb43ddff7f8af748837af"
 },
 "https://tavion.ie/welfare/all-payments.html": {
-"d": "2026-12-24",
-"h": "b9a40ec325054bb3fe1ef912ba78c56e0dffadd4"
+"d": "2026-12-27",
+"h": "098c133ff2c5bb6d81e2a783de23a682f4df6e0b"
 },
 "https://tavion.ie/welfare/back-to-school-allowance.html": {
-"d": "2026-12-24",
-"h": "f6b0ac3f5efc4213260088d27034fbe91a482d4a"
+"d": "2026-12-27",
+"h": "c507a70f3392ee1c076922cab2ebf919f5fded6b"
 },
 "https://tavion.ie/welfare/bereaved-partners-pension.html": {
-"d": "2026-12-24",
-"h": "919bc198b097918cc606f4959c34da03d00bf27c"
+"d": "2026-12-27",
+"h": "32ab2f1429a99edca4b72d31bc3af9fb2872ea90"
 },
 "https://tavion.ie/welfare/blind-pension.html": {
-"d": "2026-12-24",
-"h": "740ae28d8c99986209bad8718be01fc4d52576d2"
+"d": "2026-12-27",
+"h": "2f985e5d8bf905879f16ce000849e125fa43cf5f"
 },
 "https://tavion.ie/welfare/budget-2027.html": {
-"d": "2026-12-24",
-"h": "07e528491e7fef7eee5cc2e7e1d75fd27daae569"
+"d": "2026-12-27",
+"h": "ce693970c31798a118a77c3d5f19782e25c50078"
 },
 "https://tavion.ie/welfare/carers-allowance.html": {
-"d": "2026-12-24",
-"h": "770af969de80709724247153ed9614793fe70ebd"
+"d": "2026-12-27",
+"h": "94d8ad197d99486adf969cf9bceb15ec52734953"
 },
 "https://tavion.ie/welfare/carers-benefit.html": {
-"d": "2026-12-24",
-"h": "fc89e0abf377ee1c36a257e845ef62d880cfd434"
+"d": "2026-12-27",
+"h": "e7067ab766fbdfd66b5023f053bdab8fb6ff90bb"
 },
 "https://tavion.ie/welfare/carers-support-grant.html": {
-"d": "2026-12-24",
-"h": "0970408fcb4c977972c9cb646851e55c3220282a"
+"d": "2026-12-27",
+"h": "b0cd896d117c5cd9da918eee023c5be579a8bc25"
 },
 "https://tavion.ie/welfare/child-benefit-payment-dates.html": {
-"d": "2026-12-24",
-"h": "3e0bf28222bdfa980b75f65e9ee22b0444244bf4"
+"d": "2026-12-27",
+"h": "427b00ce773c8b5e8a5cd299bf028ff4b03ba4ce"
 },
 "https://tavion.ie/welfare/child-benefit.html": {
-"d": "2026-12-24",
-"h": "747669b7fc04cfee16c8dae971848d3adc3d5bc2"
+"d": "2026-12-27",
+"h": "fef09951c4e77e741274f1e5ce071794e205008c"
 },
 "https://tavion.ie/welfare/child-support-payment.html": {
-"d": "2026-12-24",
-"h": "3c0892db32b355d343ef65c5b2690899c0db13f8"
+"d": "2026-12-27",
+"h": "a794d350491c386637372d6df2e6ebd0d45073f1"
 },
 "https://tavion.ie/welfare/christmas-bonus.html": {
-"d": "2026-12-24",
-"h": "748e11eed20a91333a424397e68a14c22e51fc1c"
+"d": "2026-12-27",
+"h": "43a850add61a4f3ae096525542a7f759c17f9537"
 },
 "https://tavion.ie/welfare/christmas-payment-dates.html": {
-"d": "2026-12-24",
-"h": "0392319835b9f40a81d761be323beadd8d27db8d"
+"d": "2026-12-27",
+"h": "88f3b1e96607fccbaa40853ea822d7e646a17815"
 },
 "https://tavion.ie/welfare/cost-of-disability-payment.html": {
-"d": "2026-12-24",
-"h": "f8d3eb5760d525ea4094803b6c322a12d2a00d21"
+"d": "2026-12-27",
+"h": "aebfa2bf9a22ff65dba45ad67e8ae2a0bb10a8e0"
 },
 "https://tavion.ie/welfare/disability-allowance.html": {
-"d": "2026-12-24",
-"h": "e14338a5f9bc9f15a7f89b06ac55bdbd86c2eda6"
+"d": "2026-12-27",
+"h": "5931704d4d11986c8f9daf1f1e111664813bc2d3"
 },
 "https://tavion.ie/welfare/disablement-benefit.html": {
-"d": "2026-12-24",
-"h": "c580cc443da4695063168ce48b28eba2f2c57182"
+"d": "2026-12-27",
+"h": "f3792136570debe46d88caf3403f2982833650f5"
 },
 "https://tavion.ie/welfare/domiciliary-care-allowance.html": {
-"d": "2026-12-24",
-"h": "c745c05d7530ed3d58350cff7af6e5f4bb295c31"
+"d": "2026-12-27",
+"h": "1c7e801d16a98817ffc17d9cd5b240c524e40488"
 },
 "https://tavion.ie/welfare/faq.html": {
-"d": "2026-12-24",
-"h": "39dfa17461e50141657bc191e4c439321a57be1d"
+"d": "2026-12-27",
+"h": "0913b5001231d86fdaa96b4ee7eca0d6d7253151"
 },
 "https://tavion.ie/welfare/farm-assist.html": {
-"d": "2026-12-24",
-"h": "3d74458728fe5373e9e5abdc4257070af43aeaa9"
+"d": "2026-12-27",
+"h": "48e82d7781de86f00f0001073c3648f129cad66b"
 },
 "https://tavion.ie/welfare/free-dental-check.html": {
-"d": "2026-12-24",
-"h": "e622016b176dd1f6c897487b186c1ccda6e1fcca"
+"d": "2026-12-27",
+"h": "b5a13922b0b49d3d89a72a01c531df560699c586"
 },
 "https://tavion.ie/welfare/free-eye-test.html": {
-"d": "2026-12-24",
-"h": "eab97ffd3aaa03a0ebabe054611dba6b4d21cd83"
+"d": "2026-12-27",
+"h": "a037cd1ca3167304f7f128ff08f6f9e88c684ea7"
 },
 "https://tavion.ie/welfare/fuel-allowance-payment-dates.html": {
-"d": "2026-12-24",
-"h": "7f480e34302b6bda20d885edf1091fbc7ab0c6c8"
+"d": "2026-12-27",
+"h": "b2384edf4b7c940d0ca15022b4706671c402d9ff"
 },
 "https://tavion.ie/welfare/fuel-allowance.html": {
-"d": "2026-12-24",
-"h": "b961b87e8a344843ea4ab9b8e39c96c6ce2d995d"
+"d": "2026-12-27",
+"h": "b60b877b486f906078d21a61a8e1643603989c0e"
 },
 "https://tavion.ie/welfare/guardians-payment.html": {
-"d": "2026-12-24",
-"h": "2bea7f9687b763ad79c1921dcaaf0b57ae71cc2a"
+"d": "2026-12-27",
+"h": "7e215b273678cb80b26e82c614d9273803b259e9"
 },
 "https://tavion.ie/welfare/hearing-aid-grant.html": {
-"d": "2026-12-24",
-"h": "684139b921b564a0f0b24abe525eb152baf5461f"
+"d": "2026-12-27",
+"h": "0fbba8c3a6f6973517b09987b694d963956d9318"
 },
 "https://tavion.ie/welfare/household-benefits-package.html": {
-"d": "2026-12-24",
-"h": "472d8738f78aaf93f4448c4146b5580bf5c80317"
+"d": "2026-12-27",
+"h": "5a409154e60a70a43daf636cf800afe9bd04d0a1"
 },
 "https://tavion.ie/welfare/illness-benefit.html": {
-"d": "2026-12-24",
-"h": "0ef9ec83ff72e76d8b2de13d20c2a1a572f46353"
+"d": "2026-12-27",
+"h": "d872f5ddab14f2d64c5339d2342eabebf6dbe2fc"
 },
 "https://tavion.ie/welfare/invalidity-pension.html": {
-"d": "2026-12-24",
-"h": "5f5ac2f02b2501ecd419608a4a60a86233cd04af"
+"d": "2026-12-27",
+"h": "9cc86284160f851fd8305c1d509febd4d47123c8"
 },
 "https://tavion.ie/welfare/jobseekers-allowance.html": {
-"d": "2026-12-24",
-"h": "9781b670c5808ca0da92c5b63cb9ef98a40bcdc5"
+"d": "2026-12-27",
+"h": "0689f6f1144206df821221bbc41509079e6952d7"
 },
 "https://tavion.ie/welfare/jobseekers-benefit.html": {
-"d": "2026-12-24",
-"h": "36d9b9f3bd5d11da460c6bb97035c5d8ee1c4e7c"
+"d": "2026-12-27",
+"h": "22aafed2558df56e87f7a9fda096b5f830636139"
 },
 "https://tavion.ie/welfare/jobseekers-pay-related-benefit.html": {
-"d": "2026-12-24",
-"h": "77df66bf16d37253c34592b48554a155ef4061d1"
+"d": "2026-12-27",
+"h": "9792ccd14c1c62b606b1e848f3532a6e4bae90b0"
 },
 "https://tavion.ie/welfare/jobseekers-transitional-payment.html": {
-"d": "2026-12-24",
-"h": "4b830407d3c0cf3c72e1272ed6429e49fc5c5007"
+"d": "2026-12-27",
+"h": "43e00fead6cf1d46bd0d64a3bc65f4bdf4013282"
 },
 "https://tavion.ie/welfare/jobseekers-vs-working.html": {
-"d": "2026-12-24",
-"h": "5e75d023165f8be3346660b9448245541c68802f"
+"d": "2026-12-27",
+"h": "a35323bf64611bf0d9bfec6be4ce8f8dd9c44f77"
 },
 "https://tavion.ie/welfare/living-alone-increase.html": {
-"d": "2026-12-24",
-"h": "221b8061346f66e4c2ca3918476e2f4eab397ddb"
+"d": "2026-12-27",
+"h": "c9d15f8df6fc98a064dd9ac5b0c97927ede61177"
 },
 "https://tavion.ie/welfare/lump-sum-payments.html": {
-"d": "2026-12-24",
-"h": "d27f7f04a0a603714ebb9f138f436c42ef674dfc"
+"d": "2026-12-27",
+"h": "bdafcd91fd6384eb3b9e35d1c0d0d99c6216efe1"
 },
 "https://tavion.ie/welfare/maternity-benefit.html": {
-"d": "2026-12-24",
-"h": "3fb402186ec902b258903fa26ba6fa1a3921ec24"
+"d": "2026-12-27",
+"h": "a04375829d65a5c8095932d73e04afb844db4b0b"
 },
 "https://tavion.ie/welfare/one-parent-family-payment.html": {
-"d": "2026-12-24",
-"h": "cacc7e68c2fc5bd6aec573da0084051147eff8f2"
+"d": "2026-12-27",
+"h": "93ca58dd340173be863eedd42300fb7285a260d4"
 },
 "https://tavion.ie/welfare/parents-benefit.html": {
-"d": "2026-12-24",
-"h": "370b3791340bea997ba1eb6999e46615feefeefc"
+"d": "2026-12-27",
+"h": "34ae8fff6552e7e039debaf0e2dfce1159c06aec"
 },
 "https://tavion.ie/welfare/paternity-benefit.html": {
-"d": "2026-12-24",
-"h": "3197613c9f84102e9d252faa3470ecbc9d3b6311"
+"d": "2026-12-27",
+"h": "ab9721921eb65c573104e40e1bec09e4ba2d067e"
 },
 "https://tavion.ie/welfare/payment-dates.html": {
-"d": "2026-12-24",
-"h": "40734cb1afed5c18713109d5e4db35c9d2976873"
+"d": "2026-12-27",
+"h": "b92829f8d1a36756c7e112605cb5aa7365539083"
 },
 "https://tavion.ie/welfare/rates-2027.html": {
-"d": "2026-12-24",
-"h": "54e98a8d92c560920b2279137a4ad4c06d2216ea"
+"d": "2026-12-27",
+"h": "2c0ccc6afdfc1c43c700890bfd21d420fc6a3786"
 },
 "https://tavion.ie/welfare/state-pension-contributory.html": {
-"d": "2026-12-24",
-"h": "03f0d22410c5b0d012a0633862c70672f013093d"
+"d": "2026-12-27",
+"h": "9b27ad5c79bf769cbbd7b439e8d08c5bcc3d9d57"
 },
 "https://tavion.ie/welfare/state-pension-non-contributory.html": {
-"d": "2026-12-24",
-"h": "d3539609a834d863dba163d2bf281ef29191989d"
+"d": "2026-12-27",
+"h": "565169099852a04bd1637e3e310e25b16b02aef9"
 },
 "https://tavion.ie/welfare/supplementary-welfare-allowance.html": {
-"d": "2026-12-24",
-"h": "e0f6d12499b52bc4cef5dfdb7e787d15d133ff23"
+"d": "2026-12-27",
+"h": "9e0e502a5a5bf8cf5ac9ea99d0783c86da7267e7"
 },
 "https://tavion.ie/welfare/telephone-support-allowance.html": {
-"d": "2026-12-24",
-"h": "4eac93199679b87e813b982b2fac49e5836accb1"
+"d": "2026-12-27",
+"h": "fb4d3e9b39cd10dc6eb2baf54b68f3d442d1ac69"
 },
 "https://tavion.ie/welfare/treatment-benefit.html": {
-"d": "2026-12-24",
-"h": "c95c7fac8f28d307ac0285fca201b9e2052a505a"
+"d": "2026-12-27",
+"h": "1f9971f57caa2cd1e6b88aa49f0a403409cd74ff"
 },
 "https://tavion.ie/welfare/what-am-i-entitled-to.html": {
-"d": "2026-12-24",
-"h": "9333a89dd2910b266db4bd9e3619d8bd83f725ce"
+"d": "2026-12-27",
+"h": "7c8e77804f8013748c8fa3169a5da7eefacf51d9"
 },
 "https://tavion.ie/welfare/what-does-prsi-cover.html": {
-"d": "2026-12-24",
-"h": "dc5527382b0e977411580f4431793a8f4ce0ac8d"
+"d": "2026-12-27",
+"h": "d2c55ca689b7c93527dda1f4b46c49521d45d51a"
 },
 "https://tavion.ie/welfare/working-family-payment.html": {
-"d": "2026-12-24",
-"h": "fa3f45f705fdcc12791775303f8fde61713c8b69"
+"d": "2026-12-27",
+"h": "95c6e79011fcf27c2359a98c24b082f8e00acf5d"
 },
 "https://tavion.ie/work-permit/": {
 "d": "2026-12-19",

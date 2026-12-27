@@ -25,9 +25,12 @@ def path_for(url):
     return os.path.join(REPO, *rel.split("/"))
 
 AD_ID = re.compile(r"pub-\d{16}")
+APPS_LINK = re.compile(r'(href="(?:\.\./)+)apps/"')
 
 def fingerprint(html):
     # Ignore build dates and the AdSense publisher ID (swapping ad accounts isn't a content change).
+    # Also ignore the "More Tavion apps" link moving from the home page to /apps/.
+    html = APPS_LINK.sub(r'\1"', html)
     return hashlib.sha1(AD_ID.sub("pub-", DATE_LD.sub('"dateModified": ""', html)).encode("utf-8")).hexdigest()
 
 def run(today=None, quiet=False):
