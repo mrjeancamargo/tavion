@@ -560,6 +560,10 @@
   "DB576": {
    "checked": "2026-12-27",
    "why": "page has almost no readable text"
+  },
+  "DK764": {
+   "checked": "2026-12-27",
+   "why": "HTTP 403 from the CAO link"
   }
  },
  "colleges_blocked": {
