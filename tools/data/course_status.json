@@ -552,6 +552,14 @@
   "DK726": {
    "checked": "2026-12-26",
    "why": "HTTP 403 from the CAO link"
+  },
+  "LM180": {
+   "checked": "2026-12-27",
+   "why": "HTTP 404 from the CAO link"
+  },
+  "DB576": {
+   "checked": "2026-12-27",
+   "why": "page has almost no readable text"
   }
  },
  "colleges_blocked": {
