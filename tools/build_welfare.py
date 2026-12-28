@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sitekit import App, eur, lis, table, faq_ld, faq_html, key_facts, node, og_image, TODAY
 
 ENGINE = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "welfare", "js", "welfare.js"))
-CHECKED = "27 December 2026"
+CHECKED = "28 December 2026"
 CI = "https://www.citizensinformation.ie"
 SRC = {
     "dsp27": ("Department of Social Protection – Budget 2027 factsheet (rates from January 2027)", "https://www.inou.ie/assets/files/pdf/budget_factsheet_2027_-_department_of_social_protection.pdf"),
@@ -438,15 +438,15 @@ def build_dates():
 
     ls_faq = [("Is there an autumn bonus in 2026?", "No. Budget 2027 didn't include an autumn double payment or autumn bonus."),
               ("Is there a double Child Benefit payment in 2026?", "No. Child Benefit stays at €140 a month with no double payment."),
-              ("What extra social welfare payments are there this winter?", "The 100% Christmas Bonus (week of 7 December 2026) and the €500 Cost of Disability payment (week of 15 February 2027) for people on long-term disability payments."),
+              ("What extra social welfare payments are there this winter?", "The 100% Christmas Bonus was paid in the week of 7 December 2026. Still to come: the €500 Cost of Disability payment (week of 15 February 2027) for people on long-term disability payments."),
               ("Is there a cost-of-living lump sum in 2026?", "No general cost-of-living lump sum. Budget 2027 put the money into permanent increases instead: +€10 a week on most payments and +€5 on Fuel Allowance from January 2027.")]
-    paid = [['<a href="christmas-bonus.html">Christmas Bonus</a>', "100% of your weekly payment (min €20)", "Week starting 7 December 2026", "Long-term payments"],
+    paid = [['<a href="christmas-bonus.html">Christmas Bonus</a>', "100% of your weekly payment (min €20)", "Already paid – week starting 7 December 2026", "Long-term payments"],
             ['<a href="cost-of-disability-payment.html">Cost of Disability payment</a>', "€500 lump sum in 2027", "Week starting 15 February 2027", "Disability Allowance, Blind Pension, Invalidity Pension, Partial Capacity Benefit"],
             ['<a href="fuel-allowance-payment-dates.html">Fuel Allowance lump sum</a>', "€602", "January 2027", "Fuel Allowance lump-sum payees"],
             ['<a href="carers-support-grant.html">Carer&#39;s Support Grant</a>', "€2,000", "June 2027 – usually the first Thursday (date to be confirmed by the Department)", "Carers"]]
     body = f"""<p class="lead">Is there an autumn bonus, a double Child Benefit or a Fuel Allowance lump sum this year? Here's what is – and isn't – being paid in 2026 and 2027.</p>
 <p class="updated">Budget 2027 · Checked {CHECKED}</p>
-<h2>Being paid</h2>{table(["Payment", "Amount", "When", "Who"], paid)}
+<h2>Paid and still to come</h2>{table(["Payment", "Amount", "When", "Who"], paid)}
 <h2>Not being paid this year</h2>{lis(["<strong>Autumn bonus / autumn double payment</strong> – not in Budget 2027", "<strong>Double Child Benefit</strong> – not in Budget 2027", "<strong>€300 Fuel Allowance lump sum</strong> – replaced by a €5 weekly increase",
     "<strong>General cost-of-living lump sums</strong> – replaced by permanent weekly increases (+€10 from January 2027)"])}
 <div class="ad" data-slot="content"></div>
