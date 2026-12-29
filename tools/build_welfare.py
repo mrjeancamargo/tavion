@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sitekit import App, eur, lis, table, faq_ld, faq_html, key_facts, node, og_image, TODAY
 
 ENGINE = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "welfare", "js", "welfare.js"))
-CHECKED = "28 December 2026"
+CHECKED = "29 December 2026"
 CI = "https://www.citizensinformation.ie"
 SRC = {
     "dsp27": ("Department of Social Protection – Budget 2027 factsheet (rates from January 2027)", "https://www.inou.ie/assets/files/pdf/budget_factsheet_2027_-_department_of_social_protection.pdf"),
@@ -465,7 +465,7 @@ def build_xmas_dates():
          ("When is the New Year's Day payment paid?", "Payments due on Friday 1 January 2027 are paid on New Year's Eve, Thursday 31 December 2026."),
          ("When do jobseekers get paid over Christmas?", "If you've sent your dockets in advance: Jobseeker's Allowance got two payments on Friday 18 December (signing weeks ending 15 and 22 December), and Jobseeker's Benefit got two payments on Friday 18 December (signing weeks ending 16 and 23 December). Normal payments for the signing weeks ending 29 and 30 December resume on Tuesday 5 January 2027."),
          ("When is Child Benefit paid in December 2026?", "On Tuesday 1 December 2026, then Tuesday 5 January 2027. Child Benefit doesn't get a Christmas double payment or bonus."),
-         ("Are social welfare offices open over Christmas?", "All Department offices, including Intreo Centres and Branch Offices, are closed on 25 and 28 December 2026 and 1 January 2027."),
+         ("Are social welfare offices open over Christmas?", "All Department offices, including Intreo Centres and Branch Offices, were closed on 25 and 28 December 2026. They are open from 10am to 4pm on 29, 30 and 31 December (some close at lunchtime, so check your local office), closed on 1 January 2027, and back to normal hours on Monday 4 January."),
          ("What if I need help with Christmas costs?", "If you're on a low income and not getting the Christmas Bonus, apply for an Additional Needs Payment on MyWelfare.ie or through your Intreo office.")]
     body = f"""<p class="lead">How social welfare is paid over Christmas and New Year 2026: the Christmas Bonus, the double week of 14 December, the early payments from 23 to 31 December and when normal payments resume.</p>
 <p class="updated">Checked {CHECKED} against the Department of Social Protection's official schedule (updated 15 December 2026)</p>
@@ -474,7 +474,7 @@ def build_xmas_dates():
             "<strong>Week of 21 December:</strong> no payment for most people – it was paid in the double week.",
             "<strong>Paid early:</strong> Mon 28 Dec payments were paid on Wed 23 Dec, and Tue 29 Dec payments on Thu 24 Dec. Most Thu 31 Dec payments are paid on Wed 30 Dec, and Fri 1 Jan payments on Thu 31 Dec.",
             "<strong>Jobseekers:</strong> two payments on Friday 18 December; normal payments resume Tuesday 5 January 2027.",
-            "Offices closed on 25 and 28 December 2026 and 1 January 2027."])}
+            "Offices are open 10am to 4pm on 29, 30 and 31 December (some close at lunchtime), and closed on 1 January 2027."])}
 <h2>Week by week</h2>
 {table(["Week", "What's paid"], [
     ["Week of 30 November", "Normal payment. Child Benefit on Tuesday 1 December"],
