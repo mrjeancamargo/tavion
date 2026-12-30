@@ -34,7 +34,7 @@ const seenSign = new Set();
 SIGN_INFO.forEach(s => { if (seenSign.has(s.k)) err(`sign ${s.k} is listed twice`); seenSign.add(s.k); if (!SIGNS[s.k]) err(`sign ${s.k}: no drawing`); if (!SIGN_PT[s.k] || SIGN_PT[s.k].length !== 2) err(`sign ${s.k}: no Portuguese text`); });
 Object.keys(TOPICS).forEach(k => TOPICS_PT[k] || err(`topic ${k}: no Portuguese name`));
 ["checks", "oral", "hand"].forEach(g => PRACTICAL[g].forEach(x => { if (x.en.length !== 2 || x.pt.length !== 2) err(`card ${x.id}: needs question and answer in both languages`); }));
-const guides = {};
+const guides = {}; fs.mkdirSync(path.join(SRC, "guides"), { recursive: true });   // git drops empty folders
 fs.readdirSync(path.join(SRC, "guides")).forEach(f => {
   const m = f.match(/^([a-z0-9-]+)\.(en|pt)\.html$/); if (!m) return err(`guides/${f}: name must be slug.en.html or slug.pt.html`);
   const t = read(path.join(SRC, "guides", f)), h = t.match(/^<!--(\{[\s\S]*?\})-->/); let meta;
