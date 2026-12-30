@@ -1,0 +1,88 @@
+# Backlog for the driving app
+Tick items (`- [x]`) when they are live. If the official handbook doesn't show a sign, or shows it under another name, correct or remove the line.
+
+## Signs
+- [ ] No straight ahead (regulatory)
+- [ ] No overtaking (regulatory)
+- [ ] Clearway (regulatory, printed page 139)
+- [ ] Parking permitted (regulatory, printed page 139)
+- [ ] Disc parking plate (regulatory, printed page 143)
+- [ ] Taxi rank (regulatory)
+- [ ] Maximum weight – safety (regulatory)
+- [ ] Weight restriction – environmental (regulatory)
+- [ ] Height restriction – regulatory
+- [ ] No large vehicles / goods vehicle axle limit (regulatory)
+- [ ] School warden stop sign (regulatory)
+- [ ] Pedestrianised street or zone (regulatory)
+- [ ] Zone ends / restriction ends (regulatory)
+- [ ] 40 km/h limit (speed)
+- [ ] Keep right (mandatory)
+- [ ] Pass either side (mandatory)
+- [ ] Turn left ahead (mandatory)
+- [ ] Turn right ahead (mandatory)
+- [ ] Mini-roundabout (mandatory)
+- [ ] Series of dangerous bends (warning)
+- [ ] Dangerous corner / chevron (warning)
+- [ ] Mini-roundabout ahead (warning)
+- [ ] Merging traffic (warning)
+- [ ] Dual carriageway ends / road divides (warning)
+- [ ] Steep descent (warning)
+- [ ] Steep ascent (warning)
+- [ ] Sharp dip (warning)
+- [ ] Series of bumps / hump-back (warning)
+- [ ] Pedestrian crossing ahead (warning)
+- [ ] School ahead (warning)
+- [ ] Children crossing (warning)
+- [ ] Cyclists (warning)
+- [ ] Cattle or farm animals (warning)
+- [ ] Sheep (warning)
+- [ ] Deer or wild animals (warning)
+- [ ] Horses and riders (warning)
+- [ ] Crosswinds (warning)
+- [ ] Unprotected quay or river (warning)
+- [ ] Falling rocks (warning)
+- [ ] Low-flying aircraft (warning)
+- [ ] Tunnel ahead (warning)
+- [ ] Overhead electric cables (warning)
+- [ ] Low bridge ahead (warning)
+- [ ] Level crossing with gates or barriers (special)
+- [ ] Level crossing without gates or barriers (special)
+- [ ] Level crossing with lights and barriers (special)
+- [ ] Tram crossing ahead (special)
+- [ ] Slippery for cyclists on tram tracks (special)
+- [ ] With-flow bus lane (special)
+- [ ] Contra-flow bus lane (special)
+- [ ] Tram lane (special)
+- [ ] Start of cycle track (special)
+- [ ] Roadworks ahead (roadworks)
+- [ ] Temporary traffic signals ahead (roadworks)
+- [ ] Flagman ahead (roadworks)
+- [ ] Lane closed (roadworks)
+- [ ] Loose chippings (roadworks)
+- [ ] Detour (roadworks)
+- [ ] Motorway ahead (info)
+- [ ] Entry to motorway (info)
+- [ ] End of motorway (info)
+- [ ] Motorway exit countdown markers (info)
+- [ ] Cul-de-sac (info)
+- [ ] Hospital (info)
+- [ ] SOS lay-by (info)
+- [ ] Traffic calming ahead (info)
+- [ ] Red X over a motorway lane (info)
+
+## Guides
+- [ ] driving-test-fails: Why people fail the driving test, heading by heading, with how to fix each fault (RSA Marking Guidelines; RSA pass-rate statistics if published)
+- [ ] learner-permit: How to get a first learner permit, step by step (NDLS: documents, eyesight and medical reports, PPS, fee, how long it takes)
+- [ ] essential-driver-training: The 12 EDT sessions one by one, who can teach them, the logbook, the 7-year reset
+- [ ] book-theory-test: Booking the theory test, ID you need, languages and voiceover, changing the date, what happens in the centre
+- [ ] waiting-times: Driving test waiting times, how invitations work, cancellations and rescheduling, how to be ready early
+- [ ] novice-n-plates: The first two years after passing: N plates, alcohol limit, penalty points, who can sit beside you
+- [ ] penalty-points: Penalty points for learners, novices and full licence holders, how long they last
+- [ ] foreign-licence: Exchanging or using a foreign licence in Ireland; the Portuguese version covers the Brazilian CNH in detail
+- [ ] cost-of-learning: What learning to drive costs: permit, theory test, EDT, practical test, licence; official fees only, and say which prices vary
+- [ ] roundabouts: Roundabouts in Ireland, lane by lane, exit by exit
+- [ ] manoeuvres: The reverse around a corner, turnabout and hill start, with what the tester marks
+- [ ] stopping-distances: Stopping distances and the two-second rule, with the RSA table for dry and wet roads
+- [ ] accompanying-driver: Rules for the person beside a learner, insurance, fines and seizure
+- [ ] motorcycle-ibt: Learning to ride: AM, A1, A2 and A, Initial Basic Training and the test
+- [ ] failed-test: What to do after failing the theory or the practical test, how to read the report, appeals

@@ -7136,16 +7136,60 @@
 "h": "51451de5267dc353d36677ee4f45a51cbc928547"
 },
 "https://tavion.ie/driving/": {
-"d": "2026-12-03",
-"h": "48e18b9ef7c3616463df8f50241d04c96e38b9b5"
+"d": "2026-12-30",
+"h": "06afd3d3628c095b9c6d962dce41570f85a75521"
+},
+"https://tavion.ie/driving/oral-questions.html": {
+"d": "2026-12-30",
+"h": "4db4e00f94c4bd99892c443c3925e9afd08a3034"
+},
+"https://tavion.ie/driving/practical.html": {
+"d": "2026-12-30",
+"h": "4a74202f693a90bd1f79e23fbb7a9170677448bb"
+},
+"https://tavion.ie/driving/practice-drive.html": {
+"d": "2026-12-30",
+"h": "5069623f643fad76e4b5334c2018bbc5be6c3652"
 },
 "https://tavion.ie/driving/privacy.html": {
-"d": "2026-11-10",
-"h": "a34088f4f75d1be063b1ef1006fe6b2a646cbb18"
+"d": "2026-12-30",
+"h": "bb1e995e84cbfbe199fee444083c728c232c65d8"
+},
+"https://tavion.ie/driving/pt/": {
+"d": "2026-12-30",
+"h": "d65a315a9c90ce15d977b25238537353f4fe2b79"
+},
+"https://tavion.ie/driving/pt/oral-questions.html": {
+"d": "2026-12-30",
+"h": "8d38aa58bf4b4d10e134acc0774e1705ef2cd690"
+},
+"https://tavion.ie/driving/pt/practical.html": {
+"d": "2026-12-30",
+"h": "3825a674330a37110dacee5125c96e111b2b0bee"
+},
+"https://tavion.ie/driving/pt/practice-drive.html": {
+"d": "2026-12-30",
+"h": "a81a63a9e7f1502cb111fb3ef5cc95ee790799f2"
+},
+"https://tavion.ie/driving/pt/privacy.html": {
+"d": "2026-12-30",
+"h": "20a180ba61b9c72a6deb95a35bd782b6ef096c52"
+},
+"https://tavion.ie/driving/pt/signs.html": {
+"d": "2026-12-30",
+"h": "e3b4972b4fccc30638bbcead31b8e69b3a6680b7"
+},
+"https://tavion.ie/driving/pt/vehicle-checks.html": {
+"d": "2026-12-30",
+"h": "8286b90e9ede8f4c52e679f427a5080536662b7d"
 },
 "https://tavion.ie/driving/signs.html": {
-"d": "2026-12-03",
-"h": "312a130eba9af8dd24dab12a0f5197723e997aaf"
+"d": "2026-12-30",
+"h": "acf26353bbd69b2becae341f170b5eabe7aae53d"
+},
+"https://tavion.ie/driving/vehicle-checks.html": {
+"d": "2026-12-30",
+"h": "524990704dd81a3ebccc626de4b3272e7c08ebfe"
 },
 "https://tavion.ie/editorial-policy.html": {
 "d": "2026-12-27",

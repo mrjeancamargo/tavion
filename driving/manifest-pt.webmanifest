@@ -1,0 +1,59 @@
+{
+  "name": "Teste Teórico Irlanda",
+  "short_name": "Teste Teórico",
+  "description": "Simulados do teste teórico da Irlanda, placas e ajuda para a prova prática. Funciona sem internet, sem cadastro.",
+  "id": "/driving/",
+  "start_url": "/driving/pt/?source=app",
+  "scope": "/driving/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f5f7f6",
+  "theme_color": "#11734a",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "categories": [
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "/driving/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/driving/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/driving/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Placas",
+      "url": "/driving/pt/signs.html?source=app",
+      "icons": [
+        {
+          "src": "/driving/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Prova prática",
+      "url": "/driving/pt/practical.html?source=app",
+      "icons": [
+        {
+          "src": "/driving/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}

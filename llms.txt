@@ -5,7 +5,7 @@
 ## Apps
 
 - [Irish Take-Home Pay Calculator](https://tavion.ie/salary/): salary after income tax, USC and PRSI for 2025, 2026 and 2027 (Budget 2027); single, single parent, married one/two incomes (joint assessment), medical card USC, pension, Rent Tax Credit. Net pay per year, month, fortnight, week, day and hour.
-- [Driver Theory Test Practice](https://tavion.ie/driving/): free Irish driver theory test practice for car and motorcycle, 40-question mock exams.
+- [Driver Theory Test Practice](https://tavion.ie/driving/): free Irish driver theory test practice for car, motorcycle, truck and bus, with timed mock exams, road signs and practical driving test help. Works offline, no sign-up. Also in Brazilian Portuguese: https://tavion.ie/driving/pt/
 - [Irish Citizenship Calculator](https://tavion.ie/citizenship/): reckonable residence days and earliest naturalisation application date from IRP stamps.
 - [Work Permit Salary Checker](https://tavion.ie/work-permit/): checks a salary against Irish employment permit minimum annual remuneration from 1 March 2026 (GEP, Critical Skills, ICT, Contract for Services, care roles, graduate rates), with renewal rules and 2027 outlook.
 - [Irish Social Welfare Rates 2027](https://tavion.ie/welfare/): Budget 2027 weekly rates for every payment (State Pension €309.30, Jobseeker's €264, Carer's €280, Disability €264), Christmas Bonus 2026, Child Benefit dates and a calculator.

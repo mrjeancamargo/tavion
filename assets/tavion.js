@@ -217,14 +217,18 @@ window.TAVION = {
 (function () {
   var head = document.head;
   function add(tag, attrs) { var el = document.createElement(tag); for (var k in attrs) el.setAttribute(k, attrs[k]); head.appendChild(el); }
-  if (!document.querySelector('link[rel="manifest"]')) add("link", { rel: "manifest", href: "/manifest.webmanifest" });
+  // /driving/ is its own installable app (own manifest, icon and service worker), without the rest of tavion.ie.
+  var DRV = /^\/driving(\/|$)/.test(location.pathname), PT = /^\/driving\/pt\//.test(location.pathname);
+  var APP = DRV ? (PT ? "Teste Teórico" : "Theory Test") : "Tavion", ICON = DRV ? "/driving/icon-192.png" : "/images/icon-192.png";
+  var tr = function (en, pt) { return PT ? pt : en; };
+  if (!document.querySelector('link[rel="manifest"]')) add("link", { rel: "manifest", href: DRV ? "/driving/manifest" + (PT ? "-pt" : "") + ".webmanifest" : "/manifest.webmanifest" });
   add("meta", { name: "apple-mobile-web-app-capable", content: "yes" });
   add("meta", { name: "mobile-web-app-capable", content: "yes" });
-  add("meta", { name: "apple-mobile-web-app-title", content: "Tavion" });
+  add("meta", { name: "apple-mobile-web-app-title", content: APP });
   add("meta", { name: "apple-mobile-web-app-status-bar-style", content: "black-translucent" });
 
   if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost")) {
-    window.addEventListener("load", function () { navigator.serviceWorker.register("/sw.js").catch(function () {}); });
+    window.addEventListener("load", function () { (DRV ? navigator.serviceWorker.register("/driving/sw.js", { scope: "/driving/" }) : navigator.serviceWorker.register("/sw.js")).catch(function () {}); });
   }
 
   var track = function (n, p) { if (window.TAVION && TAVION.track) TAVION.track(n, p || {}); };
@@ -234,7 +238,7 @@ window.TAVION = {
 
   var store = { get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
   var views = (+store.get("tavion_views") || 0) + 1; store.set("tavion_views", views);
-  var snoozed = (+store.get("tavion_install_snooze") || 0) > Date.now();
+  var snoozed = (+store.get(DRV ? "dtt_install_snooze" : "tavion_install_snooze") || 0) > Date.now();
   var ua = navigator.userAgent, ios = /iphone|ipad|ipod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
   var inApp = /fban|fbav|fb_iab|instagram|line\/|whatsapp|snapchat|tiktok|musical_ly|; wv\)/i.test(ua);  // Facebook, Instagram, WhatsApp… browsers can't install
   var iosOther = ios && !inApp && /crios|fxios|edgios|opios/i.test(ua);                                    // Chrome / Firefox / Edge on iPhone
@@ -259,10 +263,10 @@ window.TAVION = {
   function bar(html, onGo) {
     if (document.querySelector(".tv-inst")) return;
     css();
-    var b = document.createElement("div"); b.className = "tv-inst"; b.setAttribute("role", "dialog"); b.setAttribute("aria-label", "Install Tavion");
-    b.innerHTML = '<img src="/images/icon-192.png" alt="">' + html + '<button class="x" aria-label="Not now">×</button>';
+    var b = document.createElement("div"); b.className = "tv-inst"; b.setAttribute("role", "dialog"); b.setAttribute("aria-label", tr("Install ", "Instalar ") + APP);
+    b.innerHTML = '<img src="' + ICON + '" alt="">' + html + '<button class="x" aria-label="' + tr("Not now", "Agora não") + '">×</button>';
     document.body.appendChild(b);
-    b.querySelector(".x").addEventListener("click", function () { b.remove(); store.set("tavion_install_snooze", Date.now() + 21 * 864e5); track("install_dismiss"); });
+    b.querySelector(".x").addEventListener("click", function () { b.remove(); store.set(DRV ? "dtt_install_snooze" : "tavion_install_snooze", Date.now() + 21 * 864e5); track("install_dismiss"); });
     var go = b.querySelector(".go"); if (go) go.addEventListener("click", function () { onGo(b); });
     track("install_bar_shown", { label: ios ? "ios" : "prompt" });
   }
@@ -272,7 +276,7 @@ window.TAVION = {
     if (!mobile) return;                 // computers: leave it to the browser's own install icon
     e.preventDefault(); deferred = e;
     document.querySelectorAll("[data-install]").forEach(function (el) { el.hidden = false; });
-    if (views >= 2 && !snoozed) bar('<p><b>Get the Tavion app</b><small>Free, no sign-up – opens from your home screen</small></p><button class="go">Install</button>', function (b) { install(); b.remove(); });
+    if (views >= 2 && !snoozed) bar('<p><b>' + tr(DRV ? "Get the Theory Test app" : "Get the Tavion app", "Instale o app Teste Teórico") + '</b><small>' + tr(DRV ? "Free, no sign-up, works offline" : "Free, no sign-up – opens from your home screen", "Grátis, sem cadastro, funciona sem internet") + '</small></p><button class="go">' + tr("Install", "Instalar") + '</button>', function (b) { install(); b.remove(); });
   });
   window.addEventListener("appinstalled", function () { track("app_installed"); var b = document.querySelector(".tv-inst"); if (b) b.remove(); });
 
@@ -288,10 +292,11 @@ window.TAVION = {
   var B = function (t) { return '<b style="display:inline">' + t + '</b>'; };
   function tip(forced) {
     var html;
-    if (inApp) html = '<p><b>Open in your browser to install</b><small>Tap ' + B("⋯") + ' (top right) → ' + B("Open in browser") + ' / ' + B("Open in Safari") + ', then tap ' + shareIcon + ' Share → ' + B("Add to Home Screen") + '</small></p>';
-    else if (safari) html = '<p><b>Add Tavion to your home screen</b><small>Tap ' + shareIcon + ' ' + B("Share") + ' (bottom of the screen, or top on iPad), then ' + B("Add to Home Screen") + '</small></p>';
-    else if (iosOther) html = '<p><b>Add Tavion to your home screen</b><small>Tap ' + shareIcon + ' ' + B("Share") + ' in the address bar, then ' + B("Add to Home Screen") + '</small></p>';
-    else html = '<p><b>Install Tavion</b><small>Open your browser menu ' + B("⋮") + ' and choose ' + B("Install app") + ' or ' + B("Add to Home screen") + '</small></p>';
+    var ADD = B(tr("Add to Home Screen", "Adicionar à Tela de Início")), SHARE = shareIcon + " " + B(tr("Share", "Compartilhar"));
+    if (inApp) html = '<p><b>' + tr("Open in your browser to install", "Abra no navegador para instalar") + '</b><small>' + tr("Tap ", "Toque em ") + B("⋯") + tr(" (top right) → ", " (no canto superior direito) → ") + B(tr("Open in browser", "Abrir no navegador")) + ' / ' + B(tr("Open in Safari", "Abrir no Safari")) + tr(", then tap ", ", depois em ") + SHARE + ' → ' + ADD + '</small></p>';
+    else if (safari) html = '<p><b>' + tr("Add " + APP + " to your home screen", "Coloque o app na sua tela de início") + '</b><small>' + tr("Tap ", "Toque em ") + SHARE + tr(" (bottom of the screen, or top on iPad), then ", " (embaixo na tela, ou em cima no iPad) e depois em ") + ADD + '</small></p>';
+    else if (iosOther) html = '<p><b>' + tr("Add " + APP + " to your home screen", "Coloque o app na sua tela de início") + '</b><small>' + tr("Tap ", "Toque em ") + SHARE + tr(" in the address bar, then ", " na barra de endereço e depois em ") + ADD + '</small></p>';
+    else html = '<p><b>' + tr("Install ", "Instalar ") + APP + '</b><small>' + tr("Open your browser menu ", "Abra o menu do navegador ") + B("⋮") + tr(" and choose ", " e escolha ") + B(tr("Install app", "Instalar app")) + tr(" or ", " ou ") + B(tr("Add to Home screen", "Adicionar à tela inicial")) + '</small></p>';
     var old = document.querySelector(".tv-inst"); if (old && forced) old.remove();
     bar(html);
     if (forced) track("install_tip", { label: inApp ? "in_app" : safari ? "ios_safari" : iosOther ? "ios_other" : "other" });

@@ -520,4 +520,7 @@
     { k: "slippery", type: "warning", name: "Slippery road", meaning: "The road may be slippery. Slow down and avoid harsh braking, steering or acceleration." },
     { k: "height", type: "warning", name: "Height restriction", meaning: "Low headroom ahead, such as a bridge. Vehicles taller than the height shown can't pass." }
   ];
+
+  // Used by js/signs-more.js, where further signs are added.
+  window.SIGN_ART = { svg: svg, ring: ring, diamond: diamond, speed: speed };
 })();

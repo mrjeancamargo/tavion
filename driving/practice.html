@@ -7,10 +7,26 @@
 <script src="/assets/tavion.js"></script>
 <title>Practise by Topic – Irish Theory Test</title>
 <meta name="description" content="Practise Irish driver theory test questions by topic with instant answers and explanations.">
+<meta name="theme-color" content="#11734a">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="practice">
+<header class="top"><div class="wrap"><a class="logo" href="index.html"><b>L</b> Theory Test Practice</a><span class="nav-r"><a class="langs" href="pt/practice.html" hreflang="pt-BR" lang="pt-BR" data-lang="pt" data-track="language" data-label="pt">🇧🇷 Português</a></span></div></header>
+<main class="wrap">
+<h1 id="title">Practise by topic</h1>
+  <p class="lead">Pick a topic. You'll see the correct answer after each question.</p>
+  <div class="topic-list" id="list"></div>
+  <div class="ad" id="ad"></div>
+</main>
+<footer><div class="wrap">
+  <p>Practice questions written to help you learn the Rules of the Road. This site is independent and is not affiliated with the Road Safety Authority (RSA) or the official Driver Theory Test. Always check the current <a href="https://www.rsa.ie/road-safety/education/rules-of-the-road" rel="noopener">Rules of the Road</a>.</p>
+  <p><a href="privacy.html">Privacy &amp; cookies</a><span class="site-link"> · <a href="https://www.facebook.com/groups/1654910890013938" target="_blank" rel="noopener" data-track="community_click" data-label="fb_group_footer">👥 Facebook community</a> · <a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../editorial-policy.html">Editorial policy</a> · <a href="../apps/" data-track="apps_click" data-label="driving_footer">More free apps from Tavion</a></span></p>
+</div></footer>
 <script src="js/config.js"></script>
 <script src="js/questions.js"></script>
+<script src="js/signs-more.js"></script>
 <script src="js/q/rules.js"></script>
 <script src="js/q/signs.js"></script>
 <script src="js/q/risk.js"></script>
@@ -23,36 +39,6 @@
 <script src="js/q/bus.js"></script>
 <script src="js/q/heavy.js"></script>
 <script src="js/app.js"></script>
-</head>
-<body>
-<header class="top"><div class="wrap"><a class="logo" href="index.html"><b>L</b> Theory Test Practice</a><span class="nav-r"><a href="index.html" class="small">Home</a><a href="../apps/" class="small" data-track="apps_click" data-label="driving_header">More Tavion apps</a></span></div></header>
-<main class="wrap">
-  <h1 id="title">Practise by topic</h1>
-  <p class="lead">Pick a topic. You'll see the correct answer and an explanation after each question.</p>
-  <div class="topic-list" id="list"></div>
-  <p style="margin-top:16px"><a href="signs.html" data-track="signs_open" data-label="practice">📖 Study the road signs first →</a></p>
-  <div class="ad" id="ad"></div>
-</main>
-<footer><div class="wrap"><p>Independent practice site, not affiliated with the RSA. <a href="https://www.facebook.com/groups/1654910890013938" target="_blank" rel="noopener" data-track="community_click" data-label="fb_group_footer">👥 Facebook community</a> · <a href="../about.html">About</a> · <a href="../contact.html">Contact</a> · <a href="../editorial-policy.html">Editorial policy</a> · <a href="privacy.html">Privacy &amp; cookies</a></p></div></footer>
-<script>
-(function () {
-  var D = DTT;
-  var test = new URLSearchParams(location.search).get("test");
-  if (!TESTS[test] || !TESTS[test].enabled) { location.replace("index.html"); return; }
-  document.getElementById("title").textContent = TESTS[test].icon + " " + TESTS[test].name + " – practise by topic";
-
-  var html = '<button class="btn primary block" data-topic="">All topics, mixed <span>' + D.pool(test).length + '</span></button>';
-  Object.keys(TOPICS).forEach(function (k) {
-    var n = D.pool(test, k).length;
-    if (n) html += '<button class="btn block" data-topic="' + k + '">' + TOPICS[k] + ' <span class="muted">' + n + '</span></button>';
-  });
-  var list = document.getElementById("list");
-  list.innerHTML = html;
-  list.querySelectorAll("button").forEach(function (b) {
-    b.onclick = function () { D.startPractice(test, b.getAttribute("data-topic")); };
-  });
-  D.renderAd("ad", "home");
-})();
-</script>
+<script src="js/pages.js"></script>
 </body>
 </html>
