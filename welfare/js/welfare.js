@@ -11,6 +11,7 @@
 (function (root) {
   "use strict";
   // freq: "week" | "month" | "year" | "once"; xmas: gets the Christmas Bonus; iqa / iqa26: increase for a qualified adult (2027 / 2026)
+  // weeks: how many weeks it lasts. orIllness: paid at the Illness Benefit rate (with increases for dependants) when that's higher than the flat rate
   // r26/r27: personal rate; qc: gets Child Support Payment for each child
   var P = {
     "state-pension-contributory": { name: "State Pension (Contributory)", cat: "Pensions", r26: 299.30, r26_80: 309.30, r27: 309.30, r27_80: 319.30, iqa: 206.10, iqa66: 277.40, iqa26: 199.40, iqa26_66: 268.40, qc: true, xmas: true, prsi: true },
@@ -32,10 +33,10 @@
     "working-family-payment": { name: "Working Family Payment", cat: "Families", r26: null, r27: null, xmas: false, special: "wfp" },
     "child-benefit": { name: "Child Benefit", cat: "Families", r26: 140, r27: 140, freq: "month", xmas: false, perChild: true },
     "child-support-payment": { name: "Child Support Payment", cat: "Families", r26: 58, r27: 64, r26_12: 78, r27_12: 84, perChild: true, xmas: false },
-    "maternity-benefit": { name: "Maternity Benefit", cat: "Families", r26: 299, r27: 309, xmas: false, prsi: true },
-    "paternity-benefit": { name: "Paternity Benefit", cat: "Families", r26: 299, r27: 309, xmas: false, prsi: true },
-    "parents-benefit": { name: "Parent's Benefit", cat: "Families", r26: 299, r27: 309, xmas: false, prsi: true },
-    "adoptive-benefit": { name: "Adoptive Benefit", cat: "Families", r26: 299, r27: 309, xmas: false, prsi: true },
+    "maternity-benefit": { name: "Maternity Benefit", cat: "Families", r26: 299, r27: 309, xmas: false, prsi: true, weeks: 26, orIllness: true },
+    "paternity-benefit": { name: "Paternity Benefit", cat: "Families", r26: 299, r27: 309, xmas: false, prsi: true, weeks: 2, orIllness: true },
+    "parents-benefit": { name: "Parent's Benefit", cat: "Families", r26: 299, r27: 309, xmas: false, prsi: true, weeks: 9, orIllness: true },
+    "adoptive-benefit": { name: "Adoptive Benefit", cat: "Families", r26: 299, r27: 309, xmas: false, prsi: true, weeks: 24, orIllness: true },
     "guardians-payment": { name: "Guardian's Payment", cat: "Families", r26: 237, r27: 247, xmas: true },
     "bereaved-partners-pension": { name: "Bereaved Partner's (Contributory) Pension", cat: "Pensions", r26: 259.50, r26_66: 299.30, r26_80: 309.30, r27: 269.50, r27_66: 309.30, r27_80: 319.30, qc: true, xmas: true, prsi: true },
     "farm-assist": { name: "Farm Assist", cat: "Jobseekers", r26: 254, r27: 264, iqa: 175.20, iqa26: 168.60, qc: true, xmas: true, means: true },
@@ -82,6 +83,11 @@
     var total = rows.reduce(function (s, x) { return s + x.amount; }, 0);
     var out = { key: key, name: p.name, year: y, rows: rows, weekly: r2(total), missing: missing };
     if (p.freq === "week") { out.monthly = r2(total * 52 / 12); out.yearly = r2(total * 52); }
+    if (p.weeks) { out.weeks = p.weeks; out.total = r2(total * p.weeks); }
+    if (p.orIllness) {
+      var ib = weekly("illness-benefit", { year: y, adult: o.adult, adultAge66: o.adultAge66, kidsUnder12: o.kidsUnder12, kids12: o.kids12 });
+      if (ib.weekly > out.weekly) out.upTo = { weekly: ib.weekly, total: r2(ib.weekly * p.weeks) };
+    }
     if (o.fuel) out.fuel = { weekly: y === 2026 ? 38 : 43, season: r2((y === 2026 ? 38 : 43) * 28) };
     out.xmas = xmasBonus(key, total);
     return out;

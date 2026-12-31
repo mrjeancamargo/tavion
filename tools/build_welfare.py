@@ -106,7 +106,9 @@ INFO = {
  "child-support-payment": dict(what="The extra weekly amount for each child paid with your main social welfare payment (formerly 'Increase for a Qualified Child').", who=["You get a qualifying social welfare payment", "Your child is under 18 (or under 22 in full-time education)"], dur="Paid with your main payment.", tip="Budget 2027: +€6 a week per child – €64 (under 12) and €84 (12 and over) from January 2027.", rel=["child-benefit", "one-parent-family-payment", "working-family-payment"]),
  "maternity-benefit": dict(what="A weekly payment for 26 weeks while on maternity leave from work.", who=["Employed or self-employed with enough PRSI", "Taking maternity leave"], dur="26 weeks.", tip="Many employers top up your pay – check your contract.", rel=["paternity-benefit", "parents-benefit", "child-benefit"]),
  "paternity-benefit": dict(what="A weekly payment for 2 weeks of paternity leave.", who=["Parent of a child under 6 months (not the parent taking maternity or adoptive leave)", "Enough PRSI contributions"], dur="2 weeks.", tip="Take it within 6 months of the birth or adoption.", rel=["maternity-benefit", "parents-benefit", "child-benefit"]),
- "parents-benefit": dict(what="A weekly payment while on parent's leave in your child's first 2 years.", who=["Parent of a child under 2 (or within 2 years of adoption)", "Enough PRSI contributions"], dur="9 weeks per parent.", tip="Each parent can take their own weeks – they can't be transferred.", rel=["maternity-benefit", "paternity-benefit", "child-benefit"]),
+ "parents-benefit": dict(what="A weekly payment while on parent's leave in your child's first 2 years.", who=["Parent of a child under 2 (or within 2 years of an adoption placement)", "On parent's leave from work, as an employee or self-employed",
+    "Enough PRSI: for most employees, 39 weeks paid in the 12 months before you start (there are other ways to qualify). Self-employed people need 52 Class S contributions in one of three tax years", "If you qualified for Maternity, Paternity or Adoptive Benefit for this child, you already meet the PRSI rules"],
+    dur="9 weeks for each parent, all together or in separate weeks, before your child turns 2. It's still 9 weeks if you have twins.", tip="Each parent has their own 9 weeks – you can't transfer them to each other. Your employer doesn't have to pay you during parent's leave, but some top up the benefit, so check your contract.", rel=["maternity-benefit", "paternity-benefit", "child-benefit"]),
  "adoptive-benefit": dict(what="A weekly payment for adopting parents on adoptive leave.", who=["Adopting a child", "Enough PRSI contributions"], dur="24 weeks.", tip="Adopting parents can also get Paternity and Parent's Benefit.", rel=["maternity-benefit", "parents-benefit", "child-benefit"]),
  "guardians-payment": dict(what="A weekly payment to someone looking after an orphaned child.", who=["Caring for a child whose parents have died (or one parent has died and the other has abandoned the child)"], dur="Until the child is 18, or 22 in full-time education.", tip="Contributory and non-contributory versions are paid at the same rate.", rel=["child-benefit", "bereaved-partners-pension", "one-parent-family-payment"]),
  "bereaved-partners-pension": dict(what="A weekly pension for the spouse, civil partner or qualified cohabitant of someone who died, based on PRSI.", who=["Your spouse, civil partner or cohabitant died", "If you were cohabiting: you lived together for at least 5 years, or 2 years if you have children together (cohabitants qualify since 21 July 2025)", "Enough PRSI contributions – yours or theirs, but the two records can't be combined", "You're not remarried or living with a new partner"], dur="For as long as you qualify – it stops if you remarry or start living with a new partner. The rate goes up at 66 and 80.", tip="A once-off Bereaved Parent Grant (€8,000) may also apply where a child is left without a parent.", rel=["guardians-payment", "state-pension-contributory", "living-alone-increase"]),
@@ -118,6 +120,8 @@ INFO = {
 }
 
 TITLES = {
+    "parents-benefit": ("Parent's Benefit 2027 – €309 a Week for 9 Weeks | Parent's vs Parental Leave",
+        "Parent's leave is 9 weeks, paid at €309 a week from January 2027, before your child turns 2. Parental leave is a separate 26 weeks, unpaid, before they turn 12. How each one works."),
     "bereaved-partners-pension": ("Widow's Pension 2027 Ireland (Bereaved Partner's Pension) – €269.50 a Week",
         "How much is the widow's pension in Ireland? It's now called the Bereaved Partner's Pension: €269.50 a week from January 2027 under 66. Rates at 66 and 80, who qualifies and the Christmas Bonus."),
     "cost-of-disability-payment": ("€500 Disability Payment 2027 – Week of 15 Feb | Who Gets It (DCA & Carers?)",
@@ -128,6 +132,10 @@ TITLES = {
         "Child Benefit is €140 per child per month in 2026 and 2027, paid on the first Tuesday of each month. Twins, triplets, who qualifies and the payment dates."),
 }
 EXTRA_FAQ = {
+    "parents-benefit": [("What's the difference between parent's leave and parental leave?", "Parent's leave is 9 weeks for each parent before the child turns 2, and you can get Parent's Benefit (€309 a week from January 2027) if you have enough PRSI. Parental leave is a separate 26 weeks for each parent, for each child, before the child turns 12. It's unpaid."),
+                        ("Is parental leave paid in Ireland?", "No. Your employer doesn't have to pay you and there's no social welfare payment for it. You can get PRSI credits for the weeks you're off, which protect your record: your employer writes to the Department of Social Protection with the dates."),
+                        ("Can I take both parent's leave and parental leave?", "Yes. They're separate entitlements, so using one doesn't use up the other. You need to give your employer at least 6 weeks' written notice for each."),
+                        ("Is Parent's Benefit taxed?", "Yes, you pay income tax on it, but not USC or PRSI.")],
     "illness-benefit": [("How does sick pay work in Ireland?", "If you've worked for your employer for at least 13 weeks, they must pay Statutory Sick Pay for up to 5 days a year: 70% of your normal pay, up to €110 a day, with a medical cert from day 1. From day 6 you can claim Illness Benefit from the Department of Social Protection if you have enough PRSI."),
                         ("Can I get sick pay from my job and Illness Benefit at the same time?", "Some employers have their own sick pay scheme that pays more than the legal minimum. Many of them top up Illness Benefit to your normal pay and ask you to sign the Illness Benefit over to them – check your contract or ask HR."),
                         ("When does Illness Benefit start?", "From day 6 of your illness if you were entitled to Statutory Sick Pay. If you've already used your 5 sick days this year, it starts from day 4 (after 3 waiting days)."),
@@ -152,13 +160,47 @@ EXTRA_FAQ = {
                       ("Is there a double Child Benefit payment in 2026?", "No. Budget 2027 has no double Child Benefit payment.")],
 }
 
+_LEAVE = CI + "/en/employment/employment-rights-and-conditions/leave-and-holidays"
+SRC.update({
+    "ci_parents_leave": ("Citizens Information – Parent's leave", _LEAVE + "/parents-leave/"),
+    "ci_parental_leave": ("Citizens Information – Parental leave (updated 2 December 2026)", _LEAVE + "/parental-leave/"),
+    "wrc_parental": ("Workplace Relations Commission – Parental leave", "https://www.workplacerelations.ie/en/what_you_should_know/leave/parental-leave/"),
+})
+for _k, _n in (("maternity", "Maternity"), ("paternity", "Paternity"), ("parents", "Parent's"), ("adoptive", "Adoptive")):
+    SRC[f"gov_{_k}-benefit"] = (f"gov.ie – {_n} Benefit", f"https://www.gov.ie/en/department-of-social-protection/services/{_k}-benefit/")
+PARENTAL = ("<h2 id='parental-leave'>Parent's leave or parental leave?</h2><p>The names are nearly the same, but they're two separate schemes. You can use both.</p>" +
+    table(["", "Parent's leave", "Parental leave"], [
+        ["How long", "<strong>9 weeks</strong> for each parent", "<strong>26 weeks</strong> for each parent, for each child"],
+        ["Child's age", "Under <strong>2</strong>, or within 2 years of an adoption placement", "Under <strong>12</strong>, or under 16 with a disability or long-term illness"],
+        ["Is it paid?", "<strong>Yes</strong>: Parent's Benefit, €309 a week from January 2027, if you have enough PRSI", "<strong>No</strong>, it's unpaid. You can get PRSI credits"],
+        ["Time in the job", "No minimum for the leave", "Usually 1 year with your employer"],
+        ["How you take it", "All together, or in separate weeks", "All together, or in 2 blocks of at least 6 weeks with 10 weeks between them. Days or hours only if your employer agrees"],
+        ["Notice", "6 weeks, in writing", "6 weeks, in writing"],
+        ["Share it?", "No", "Only if you both work for the same employer and it agrees: up to 14 weeks"]]) +
+    "<h3>More about parental leave</h3>" + lis([
+        "<strong>More than one child:</strong> you can take up to 26 weeks in any 12 months, unless your employer agrees to more. Parents of twins or triplets can take more.",
+        "<strong>Part-time:</strong> your 26 weeks are reduced in line with your hours. Working half a normal week gives you 13 full working weeks.",
+        "<strong>Less than a year in the job:</strong> if your child is close to the age limit and you've worked there for more than 3 months, you can take a shorter leave: 1 week for each month worked.",
+        "<strong>Changing jobs:</strong> you can use what's left after a year with your new employer, if your child is still under 12.",
+        "<strong>Can your employer say no?</strong> Only if you're not entitled to it. They can postpone it for up to 6 months, for example if there's no cover."]))
+PARENTS_APPLY = ("<ol><li>Give your employer <strong>at least 6 weeks' written notice</strong> with your start date and how you'll take the leave.</li>"
+    "<li>Make sure your child has a PPS number.</li><li>Apply on MyWelfare.ie. You must apply <strong>within 6 months</strong> of taking the leave.</li></ol>"
+    "<p>If you're on maternity leave, Parent's Benefit can start only after your Maternity Benefit ends, and after any unpaid maternity leave you add on.</p>")
+
 def payment_pages():
     for key, p in P.items():
         info = INFO[key]
         r27 = rate_txt(p, 2027); r26 = rate_txt(p, 2026)
         diff = (p["r27"] - p["r26"]) if (p["r26"] is not None and p["r27"] is not None) else None
         rows = []
-        if p["freq"] == "week" and p["r27"] is not None:
+        if p.get("weeks"):
+            # Flat rate, or the Illness Benefit rate with increases for dependants when that's higher (gov.ie)
+            fams = [("Flat rate", {}), ("With 1 child under 12: up to", {"kidsUnder12": 1}), ("With 2 children (under 12 and 12+): up to", {"kidsUnder12": 1, "kids12": 1}),
+                    ("With a dependent partner + 2 children: up to", {"adult": True, "kidsUnder12": 1, "kids12": 1})]
+            res = run([{"k": "w", "key": key, "o": dict(o, year=y)} for y in (2026, 2027) for _, o in fams])
+            top = lambda r: r.get("upTo") or r
+            rows = [[lab, eur(top(res[i])["weekly"], 2), eur(top(res[len(fams) + i])["weekly"], 2), eur(top(res[len(fams) + i])["total"])] for i, (lab, _) in enumerate(fams)]
+        elif p["freq"] == "week" and p["r27"] is not None:
             fams = [("Single", {}), ("With 1 child under 12", {"kidsUnder12": 1}), ("With 2 children (under 12 and 12+)", {"kidsUnder12": 1, "kids12": 1})]
             if p.get("iqa"): fams.append(("With a qualified adult + 2 children", {"adult": True, "kidsUnder12": 1, "kids12": 1}))
             res = run([{"k": "w", "key": key, "o": dict(o, year=2027)} for _, o in fams] + [{"k": "w", "key": key, "o": dict(o, year=2026)} for _, o in fams])
@@ -171,7 +213,11 @@ def payment_pages():
             facts.append("This payment qualified for the <strong>Christmas Bonus</strong> (100% of your weekly payment), paid in the week starting 7 December 2026" + (" if you'd been getting it for 12 months or more." if p["xmas"] == "12m" else "."))
         elif p["freq"] == "week":
             facts.append("This payment does <strong>not</strong> get the Christmas Bonus.")
+        if p.get("weeks"): facts.append("It's taxed as income, but you don't pay USC or PRSI on it.")
+        if key == "parents-benefit": facts.insert(0, "Parent's leave isn't the same as <a href='#parental-leave'>parental leave</a>, which is 26 weeks, <strong>unpaid</strong>, before your child turns 12.")
         extra = ""
+        if key == "parents-benefit": extra += PARENTAL
+        elif p.get("weeks"): extra += "<p>Need more time later? See <a href='parents-benefit.html#parental-leave'>parent's leave and parental leave compared →</a></p>"
         if p.get("r27_80"): extra += f"<p>Aged 80 or over: <strong>{eur(p['r27_80'], 2)}</strong> a week from January 2027.</p>"
         if p.get("r27_66"): extra += f"<p>Aged 66 or over: <strong>{eur(p['r27_66'], 2)}</strong> a week from January 2027.</p>"
         if p.get("u25"): extra += f"<p>Under 25 (in most cases): <strong>{eur(p['u25'], 2)}</strong> a week from January 2027.</p>"
@@ -199,19 +245,19 @@ def payment_pages():
 {key_facts(facts)}
 {('<div class="hero-num"><div><span class="tl">Amount</span><strong>€500</strong></div><div><span class="tl">Paid</span><strong>Week of 15 Feb 2027</strong></div></div>') if p["freq"] == "once" else ('<div class="hero-num"><div><span class="tl">2026</span><strong>' + r26 + '</strong></div><div><span class="tl">From January 2027</span><strong>' + r27 + '</strong></div></div>')}
 {extra}
-{('<h2>What you get, by family (weekly)</h2>' + table(["Situation", "2026", "2027 per week", "2027 per month", "2027 per year"], rows) + '<p class="muted small">Includes the Child Support Payment (€64 under 12, €84 aged 12+ in 2027). A dash means the official tables don&rsquo;t list the 2026 figure.</p>') if rows else ''}
+{(f'<h2>What you get</h2>' + table(["Situation", "2026 per week", "2027 per week", f"2027 total ({p['weeks']} weeks)"], rows) + f'<p class="muted small">You get the flat rate, or the Illness Benefit rate with increases for dependants if that&rsquo;s higher. The &ldquo;up to&rdquo; amounts are for people who&rsquo;d get full-rate Illness Benefit (average earnings of €300 a week or more) and full increases, which have conditions, including your partner&rsquo;s income. The Department works it out when you apply. If you already get certain social welfare payments, you may get half-rate {p["name"]}.</p>') if p.get("weeks") else ('<h2>What you get, by family (weekly)</h2>' + table(["Situation", "2026", "2027 per week", "2027 per month", "2027 per year"], rows) + '<p class="muted small">Includes the Child Support Payment (€64 under 12, €84 aged 12+ in 2027). A dash means the official tables don&rsquo;t list the 2026 figure.</p>') if rows else ''}
 <div class="ad" data-slot="content"></div>
 <h2>Who can get {p['name']}?</h2>{lis(info['who'])}
 <h2>How long is it paid?</h2><p>{info['dur']}</p>
 <h2>Tip</h2><div class="callout">{info['tip']}</div>
 {('<h2>Your questions about ' + p['name'] + '</h2>' + faq_html(EXTRA_FAQ[key])) if key in EXTRA_FAQ else ''}
-<h2>How to apply</h2><p>Most payments can be claimed online on <a href="https://services.mywelfare.ie/" rel="noopener" target="_blank">MyWelfare.ie</a> with a verified MyGovID, or at your local Intreo Centre.</p>
+<h2>How to apply</h2>{PARENTS_APPLY if key == "parents-benefit" else ""}<p>Most payments can be claimed online on <a href="https://services.mywelfare.ie/" rel="noopener" target="_blank">MyWelfare.ie</a> with a verified MyGovID, or at your local Intreo Centre.</p>
 <div class="cta"><h2>Work out your total</h2><p>Add a partner, children, Living Alone Increase and Fuel Allowance.</p><a class="btn" href="./?p={key}" data-track="welfare_page_cta" data-label="{key}">Open the calculator</a></div>
 <h2>Related payments</h2><div class="chip-list">{rel}<a href="all-payments.html">All payments →</a></div>"""
         faqs = ([(f"How much is the {p['name']}?", "€500, paid once in the week starting 15 February 2027.")] if p["freq"] == "once" else [(f"How much is {p['name']} in 2027?", f"{r27} from January 2027" + (f", up {eur(diff, 2 if diff % 1 else 0)} from {r26} in 2026." if diff else "."))] if p["r27"] is not None else []) + [
                 (f"Who qualifies for {p['name']}?", "; ".join(info["who"]) + "."),
                 (f"Do you get the Christmas Bonus on {p['name']}?", ("Yes – 100% of your weekly payment, paid in the week starting 7 December 2026" + (", if you'd been getting it for 12 months." if p['xmas'] == '12m' else ".")) if p.get("xmas") else "No, it isn't a qualifying payment for the Christmas Bonus.")]
-        srcs = ci_src(key) + ["dsp27", "ci_rates27"] + (["ci_xmas"] if p.get("xmas") else []) + ["mywelfare"]
+        srcs = ci_src(key) + (["gov_" + key] if p.get("weeks") else []) + (["ci_parents_leave", "ci_parental_leave", "wrc_parental"] if key == "parents-benefit" else []) + ["dsp27", "ci_rates27"] + (["ci_xmas"] if p.get("xmas") else []) + ["mywelfare"]
         faqs += EXTRA_FAQ.get(key, [])
         t, d = TITLES.get(key, (f"{p['name']} 2027 Rate Ireland – {r27} | Who Qualifies & Christmas Bonus",
                                 f"{p['name']} is {r27} from January 2027 (Budget 2027). Who qualifies, how long it's paid, family rates and whether you get the Christmas Bonus."))
@@ -777,7 +823,8 @@ if __name__ == "__main__":
     app.update_sitemap()
     app.update_llms("- [Irish Social Welfare Rates 2027](https://tavion.ie/welfare/): Budget 2027 weekly rates for every payment (State Pension €309.30, Jobseeker's €264, Carer's €280, Disability €264), Christmas Bonus 2026, Child Benefit dates and a calculator.",
                     "Social welfare: key facts",
-                    """- Budget 2027: +€10 a week on most payments from January 2027. State Pension (Contributory) €309.30 (€319.30 at 80+); Non-Contributory €298; Jobseeker's Allowance/Benefit, Illness Benefit, Disability Allowance, One-Parent Family Payment €264; Carer's Allowance €280 (€318 at 66+); Invalidity Pension €269.50; Maternity/Paternity/Parent's Benefit €309.
+                    """- Budget 2027: +€10 a week on most payments from January 2027. State Pension (Contributory) €309.30 (€319.30 at 80+); Non-Contributory €298; Jobseeker's Allowance/Benefit, Illness Benefit, Disability Allowance, One-Parent Family Payment €264; Carer's Allowance €280 (€318 at 66+); Invalidity Pension €269.50; Maternity/Paternity/Parent's Benefit €309 (or the Illness Benefit rate with increases for dependants, if higher).
+- Parent's leave: 9 weeks per parent before the child is 2, with Parent's Benefit. Parental leave is separate: 26 weeks per parent per child before the child is 12 (16 with a disability or long-term illness), unpaid.
 - Child Support Payment €64 (under 12) / €84 (12+); Child Benefit €140 a month (unchanged), first Tuesday of each month; Fuel Allowance €43; Living Alone Increase €25; €500 Cost of Disability payment in the week starting 15 February 2027 (first of a new permanent payment).
 - Christmas Bonus 2026: 100% of the weekly payment, minimum €20, week starting 7 December 2026, long-term payments only (not Fuel Allowance).
 - Jobseeker's Pay-Related Benefit (unemployed from 31 March 2025): 60% of earnings up to €450 (weeks 1-13), 55% up to €375 (14-26), 50% up to €300 (27-39); minimum €125.
