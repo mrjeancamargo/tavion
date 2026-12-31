@@ -417,7 +417,7 @@ def build_course_pages(only=None):
                      "educationalCredentialAwarded": level_name(c), "inLanguage": "en", "url": app.BASE + c["slug"],
                      "provider": {"@type": "CollegeOrUniversity", "name": DATA["colleges"][c["college"]], "sameAs": col[5]},
                      "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "online" if c["county"] == "Online" else "onsite", "location": where + ", Ireland"},
-                     "offers": {"@type": "Offer", "category": "EU student (free fees scheme applies to eligible students)"}}
+                     "offers": {"@type": "Offer", "category": "Private college (tuition fees apply)" if c["code"][:2] in course_facts.PRIVATE else "EU student (free fees scheme applies to eligible students)"}}
         if c["url"]: course_ld["sameAs"] = c["url"]
         faqs = [(f"How many points do you need for {c['code']} {c['title']}?",
                  (f"{show(p26.get('r1'))} points in 2026 Round 1" + (f" ({show(p25.get('r1'))} in 2025)" if p25.get("r1") else "") + ". Points for 2027 will depend on demand and are set when offers are made in August 2027.") if p26.get("r1") else "There were no 2026 Round 1 points for this course. Check the official course page for entry requirements."),

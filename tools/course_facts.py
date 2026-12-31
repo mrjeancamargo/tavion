@@ -13,6 +13,10 @@ FACTS, CAMPUS, STATUS = _load("course_facts.json"), _load("campus_facts.json"), 
 LABELS = [("duration", "Length"), ("places", "Places"), ("placement", "Work placement"), ("abroad", "Study abroad"),
           ("fees", "Fees"), ("accreditation", "Accreditation"), ("careers", "Where it leads"), ("routes", "Other routes")]
 
+# Free Fees never covers these private colleges (Citizens Information, checked 31 Dec 2026). NCI and RCSI are in the scheme, so they are not listed.
+PRIVATE = {"AC", "BY", "CT", "DB", "DS", "GB", "GC", "ID", "SC"}
+FEES_URL = "https://www.citizensinformation.ie/en/education/third-level-education/fees-and-supports-for-third-level-education/fees/"
+
 def _ul(items): return "<ul>" + "".join(f"<li>{i}</li>" for i in items) + "</ul>"
 
 def nice(d):
@@ -30,7 +34,8 @@ def html(c, short):
     out.append('<p class="muted small">You need these grades as well as the points. Meeting the points alone isn\'t enough.</p>')
     rows = "".join(f'<tr><th scope="row">{lab}</th><td>{f[k]}</td></tr>' for k, lab in LABELS if f.get(k))
     out.append(f'<h2>Course facts</h2><div class="table-wrap"><table class="facts"><tbody>{rows}</tbody></table></div>')
-    if f.get("fees"): out.append('<p class="muted small">Most first-time EU undergraduates have tuition paid under the Free Fees scheme and pay the student contribution. Fees can change each year.</p>')
+    if f.get("fees") and c["code"][:2] in PRIVATE: out.append(f'<p class="muted small">The Free Fees scheme <a href="{FEES_URL}" target="_blank" rel="noopener">doesn\'t cover private colleges</a> such as {short}, so you normally pay the tuition yourself. Ask the college for the full cost and whether you can claim tax relief. Fees can change each year.</p>')
+    elif f.get("fees"): out.append('<p class="muted small">Most first-time EU undergraduates have tuition paid under the Free Fees scheme and pay the student contribution. Fees can change each year.</p>')
     out.append(f'<h2>Getting to {cam["name"]}</h2>{_ul(cam["travel"])}')
     if cam.get("housing"): out.append(f'<p><strong>Where to live:</strong> {cam["housing"]} <a href="{cam["housing_url"]}" target="_blank" rel="noopener">{short} accommodation page ↗</a></p>')
     out.append('<div class="btn-row"><a class="btn" href="https://www.transportforireland.ie/plan-a-journey/" target="_blank" rel="noopener" data-track="journey_planner" data-label="' + c["code"] + '">Plan your commute (TFI) ↗</a>'
