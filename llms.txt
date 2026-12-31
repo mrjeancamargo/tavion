@@ -7,6 +7,7 @@
 - [Irish Take-Home Pay Calculator](https://tavion.ie/salary/): salary after income tax, USC and PRSI for 2025, 2026 and 2027 (Budget 2027); single, single parent, married one/two incomes (joint assessment), medical card USC, pension, Rent Tax Credit. Net pay per year, month, fortnight, week, day and hour.
 - [Driver Theory Test Practice](https://tavion.ie/driving/): free Irish driver theory test practice for car, motorcycle, truck and bus, with timed mock exams, road signs and practical driving test help. Works offline, no sign-up. Also in Brazilian Portuguese: https://tavion.ie/driving/pt/
 - [Irish Citizenship Calculator](https://tavion.ie/citizenship/): reckonable residence days and earliest naturalisation application date from IRP stamps.
+- [Bank Holidays Ireland & Leave Planner](https://tavion.ie/bank-holidays/): all Irish public holidays 2026-2030, an annual leave planner, school holiday dates 2026/27-2028/29, public holiday and annual leave rights.
 - [Work Permit Salary Checker](https://tavion.ie/work-permit/): checks a salary against Irish employment permit minimum annual remuneration from 1 March 2026 (GEP, Critical Skills, ICT, Contract for Services, care roles, graduate rates), with renewal rules and 2027 outlook.
 - [Irish Social Welfare Rates 2027](https://tavion.ie/welfare/): Budget 2027 weekly rates for every payment (State Pension €309.30, Jobseeker's €264, Carer's €280, Disability €264), Christmas Bonus 2026, Child Benefit dates and a calculator.
 - [Tax Refund Checker](https://tavion.ie/tax-refund/): which Irish tax credits and reliefs you can claim back for 2022-2026 (rent, medical, dental, remote working, flat-rate expenses by job, carers, tuition) with estimates.
@@ -125,6 +126,15 @@
 - Only basic salary and employer-paid health insurance count (plus board and accommodation for Contract for Services); bonuses and overtime do not. Thresholds assume a 39-hour week.
 - From 2027 to 2030 thresholds are reviewed annually in line with CSO average weekly earnings; lower-paid care/agri-food rates phased out by 2030. No 2027 figures announced as of November 2026.
 - Pages: [Checker](https://tavion.ie/work-permit/), [2026 minimums](https://tavion.ie/work-permit/salary-thresholds.html), [GEP](https://tavion.ie/work-permit/general-employment-permit.html), [Critical Skills](https://tavion.ie/work-permit/critical-skills-permit.html), [Renewals](https://tavion.ie/work-permit/renewals.html), [FAQ](https://tavion.ie/work-permit/faq.html). Source: enterprise.gov.ie.
+
+## Bank holidays: key facts
+
+- Ireland has 10 public holidays (St Brigid's Day added 2023: first Monday in February, or 1 February if a Friday). Good Friday, Christmas Eve and Halloween are not public holidays.
+- 2027: New Year's Day 2027-01-01; St Brigid's Day 2027-02-01; St Patrick's Day 2027-03-17; Easter Monday 2027-03-29; May Bank Holiday 2027-05-03; June Bank Holiday 2027-06-07; August Bank Holiday 2027-08-02; October Bank Holiday 2027-10-25; Christmas Day 2027-12-25; St Stephen's Day 2027-12-26. Christmas Day and St Stephen's Day 2027 fall on a weekend: employees still get the benefit (paid day off within a month, extra day of annual leave, or extra day's pay) but no automatic next-day off.
+- Entitlement: full-time immediately; part-time after 40 hours in the previous 5 weeks (non-working day = one-fifth of weekly pay). Ask 21 days before which option applies.
+- Annual leave: 4 working weeks; or 1/3 week per month with 117+ hours; or 8% of hours worked (max 4 weeks), whichever is greater.
+- School holidays 2026/27 (Circular 0018/2026): October mid-term 26-30 Oct 2026; Christmas: last day 22 Dec 2026, reopen 6 Jan 2027; February mid-term 15-19 Feb 2027 (primary must close 18-19 Feb); Easter: last day 19 Mar 2027, reopen 5 Apr 2027.
+- Pages: [2027 & planner](https://tavion.ie/bank-holidays/), [Leave planner 2027](https://tavion.ie/bank-holidays/leave-planner-2027.html), [School holidays](https://tavion.ie/bank-holidays/school-holidays.html), [Rights](https://tavion.ie/bank-holidays/public-holiday-rights.html), [Calendar file (.ics)](https://tavion.ie/bank-holidays/ireland-public-holidays.ics). Source: citizensinformation.ie, gov.ie.
 
 ## Optional
 

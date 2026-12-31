@@ -315,3 +315,10 @@ td.code { font-family: ui-monospace, Consolas, monospace; font-size: 14px; white
 tr.school td { color: var(--muted); font-size: 14px; }
 #workDays { grid-template-columns: repeat(7, 1fr); gap: 3px; }
 #workDays span { font-size: 14px; padding: 9px 0; }
+/* Leave planner */
+.pts-hero .tl { color: inherit; opacity: .9; }
+#breakStyle { margin: 6px 0 4px; }
+#breakStyle span { height: 100%; box-sizing: border-box; }
+#breakStyle + .check { margin-top: 14px; }
+#result .btn-row .btn { flex-basis: 100%; justify-content: center; text-align: center; }
+@media (min-width: 640px) { #result .btn-row .btn { flex-basis: 160px; } }

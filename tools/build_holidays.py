@@ -17,7 +17,7 @@ const H = require(process.argv[1]);
 let raw = ""; process.stdin.on("data", d => raw += d).on("end", () => {
   const q = JSON.parse(raw);
   const res = q.map(x => x.k === "hol" ? H.publicHolidays(x.y) : x.k === "plan" ? H.plan(x.y, x.l, x.o || {}) : x.k === "sum" ? H.yearSummary(x.y) :
-    x.k === "ics" ? H.ics(x.ys) : x.k === "easter" ? H.easterSunday(x.y) : null);
+    x.k === "ics" ? H.ics(x.ys) : x.k === "easter" ? H.easterSunday(x.y) : x.k === "around" ? H.around(x.y, x.h) : null);
   process.stdout.write(JSON.stringify({ school: H.SCHOOL, order: H.ORDER, names: H.NAMES, res }));
 });
 """
@@ -92,6 +92,24 @@ def plan_html(p, title=None):
              ", ".join(b["holidays"]) or "–"] for b in p["breaks"]]
     return table(["Time off", "Book leave", "Leave days", "Days off", "Includes"], rows)
 
+def days(n): return f"{n} day{'' if n == 1 else 's'}"
+def both_styles(y, l):
+    """The two ways to use the same leave: most days off, and one or two long breaks."""
+    return res({"k": "plan", "y": y, "l": l}, {"k": "plan", "y": y, "l": l, "o": {"style": "long"}})
+def good_friday_note(p, y):
+    gf = (dt(res({"k": "easter", "y": y})[0]) - datetime.timedelta(days=2)).isoformat()
+    return (f'<p class="small">Good Friday ({short(gf)}) <a href="good-friday.html">isn\'t a bank holiday</a>, but many workplaces close anyway. Check before you use a leave day on it.</p>'
+            if any(gf in b["leaveDays"] for b in p["breaks"]) else "")
+def styles_html(y, l, most, long):
+    n = len(long["breaks"])
+    same = most["breaks"] == long["breaks"]
+    h = f"<h2>{'Best days to book' if same else 'Most days off: ' + str(most['daysOff']) + ' days'}</h2>"
+    if not same: h += "<p>Lots of long weekends, mostly by taking the day before or after a bank holiday.</p>"
+    h += plan_html(most) + good_friday_note(most, y)
+    if not same:
+        h += f"<h2>{'One long break' if n == 1 else 'Two long breaks'}: {long['daysOff']} days off</h2><p>Fewer days off in total, but more of them in a row.</p>" + plan_html(long) + good_friday_note(long, y)
+    return h + '<p class="small muted">Days off include the weekends and bank holidays in each break.</p>'
+
 ICS_LINK = '<a class="btn" href="ireland-public-holidays.ics" download data-track="ics_download" data-label="all">📆 Add all bank holidays to your calendar</a>'
 
 # ---------- Index ----------
@@ -99,7 +117,7 @@ def build_index():
     y = FOCUS
     p9 = res({"k": "plan", "y": y, "l": 9})[0]
     s26, s27 = SUM[2026], SUM[2027]
-    body = f"""<p class="lead">All 10 Irish bank holidays for {y}, a countdown to the next one, and a planner that turns your annual leave into the most days off in a row. Free, no sign-up.</p>
+    body = f"""<p class="lead">All 10 Irish bank holidays for {y}, a countdown to the next one, and a planner that turns your annual leave into the most days off. Free, no sign-up.</p>
 <ul class="facts"><li>10 public holidays</li><li>{s27['longWeekends']} long weekends in {y}</li><li>Christmas {y} on a weekend</li></ul>
 <div id="countdown" class="pts-hero" aria-live="polite"><div class="tl">Next bank holiday</div><div class="amt">–</div><p></p></div>
 <h2>Bank holidays {y}</h2>
@@ -112,12 +130,14 @@ def build_index():
   <label>Year<select id="year">{''.join(f'<option value="{x}"{" selected" if x == y else ""}>{x}</option>' for x in (2026, 2027, 2028))}</select></label></div>
   <label class="big-label" style="margin-top:6px">Days you normally work</label>
   <div class="seg" id="workDays">{''.join(f'<label><input type="checkbox" value="{i}"{" checked" if 1 <= i <= 5 else ""}><span>{n}</span></label>' for i, n in [(1, "Mon"), (2, "Tue"), (3, "Wed"), (4, "Thu"), (5, "Fri"), (6, "Sat"), (0, "Sun")])}</div>
+  <label class="big-label">How do you like your time off?</label>
+  <div class="seg two-seg" id="breakStyle"><label><input type="radio" name="style" value="weekends" checked><span>Long weekends<small>Most days off in total</small></span></label><label><input type="radio" name="style" value="long"><span>Long breaks<small>One or two, more days in a row</small></span></label></div>
   <label class="check"><input type="checkbox" id="school"><span>Show school holidays too (to match the kids' breaks)</span></label>
   <div class="btn-row"><button type="submit" class="btn primary">Plan my time off</button></div>
-  <p class="muted small" style="margin-bottom:0">🔒 Worked out on your phone. Nothing is sent to us.</p>
+  <p class="muted small" style="margin-bottom:0">🔒 Worked out on your phone. We don't store your plan.</p>
 </form>
 <div id="result" aria-live="polite"></div>
-<p>Example: with <strong>{p9['used']} days</strong> of leave in {y} you can get <strong>{p9['daysOff']} days off</strong> in total. <a href="leave-planner-{y}.html">See plans for 1–25 days →</a></p>
+<p>Example: with <strong>{p9['used']} days</strong> of leave in {y} you can get <strong>{p9['daysOff']} days off</strong> in total, weekends and bank holidays included. <a href="leave-planner-{y}.html">See plans for 1–25 days →</a></p>
 <h2>{y} vs 2026</h2>
 {key_facts([f"{y} has <strong>{s27['weekdayHolidays']} bank holidays on weekdays</strong>, against {s26['weekdayHolidays']} in 2026 – because Christmas Day and St Stephen's Day {y} fall on a Saturday and Sunday.",
             "You're still entitled to the public holiday <strong>benefit</strong> for those days (a day's pay, an extra day of leave, or a day off within a month) – but not automatically the Monday off. <a href='bank-holiday-on-weekend.html'>How it works</a>",
@@ -126,7 +146,7 @@ def build_index():
 <div class="cta"><h2>School holidays 2026/27</h2><p>Mid-terms, Christmas and Easter – the official dates.</p><a class="btn" href="school-holidays-2026-27.html">School holiday dates</a></div>"""
     ld = {"@context": "https://schema.org", "@type": "WebApplication", "name": "Irish Bank Holidays & Annual Leave Planner", "url": app.BASE, "applicationCategory": "UtilitiesApplication",
           "operatingSystem": "Any", "isAccessibleForFree": True, "inLanguage": "en-IE", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
-          "description": f"Irish public holidays {y} with a leave planner that finds the best days to book off for the most consecutive days off."}
+          "description": f"Irish public holidays {y} with a leave planner that finds the best days to book off, as long weekends or longer breaks."}
     # No Event markup: a public holiday isn't an event (no organiser/performer/offers), and Google flags it.
     faqs = [(f"How many bank holidays are there in Ireland in {y}?", f"10. {s27['weekdayHolidays']} fall on weekdays; Christmas Day and St Stephen's Day {y} fall on a weekend."),
             (f"When is the next bank holiday in Ireland?", f"See the countdown above. In {y} they are: " + "; ".join(f"{h['name']} {nice(h['date'], False)}" for h in HOL[y]) + ".")]
@@ -140,7 +160,7 @@ def build_index():
 def build_years():
     for y in YEARS:
         s = SUM[y]
-        p = res({"k": "plan", "y": y, "l": 9})[0]
+        p, plong = both_styles(y, 9)
         prev = SUM.get(y - 1)
         facts = [f"There are <strong>10 public holidays</strong> in {y}; <strong>{s['weekdayHolidays']}</strong> fall on weekdays.", f"<strong>{s['longWeekends']} long weekends</strong> (holiday on a Monday or Friday).",
                  f"Easter Monday is <strong>{nice(HOL[y][3]['date'], False)}</strong>.", f"St Brigid's Day holiday: <strong>{nice(HOL[y][1]['date'], False)}</strong>."]
@@ -154,8 +174,10 @@ def build_years():
 <div class="btn-row">{ICS_LINK}</div>
 <div class="ad" data-slot="content"></div>
 <h2>Best way to use 9 days of leave in {y}</h2>
-<p>Book these and you get <strong>{p['daysOff']} days off</strong>:</p>
-{plan_html(p)}
+<p>Take the day before or after each bank holiday for <strong>{p['daysOff']} days off</strong> in long weekends, or go for longer breaks and get <strong>{plong['daysOff']}</strong>.</p>
+<h3>Long weekends</h3>{plan_html(p)}{good_friday_note(p, y)}
+<h3>Long breaks</h3>{plan_html(plong)}{good_friday_note(plong, y)}
+<p class="small muted">Days off include the weekends and bank holidays in each break.</p>
 <div class="cta"><h2>Plan with your own leave</h2><p>Your days, your working week.</p><a class="btn" href="./?year={y}#planner">Open the leave planner</a></div>
 <div class="chip-list">{"".join(f'<a href="bank-holidays-{x}.html">{x}</a>' for x in YEARS if x != y)}</div>"""
         app.page(f"bank-holidays-{y}.html", f"Bank Holidays Ireland {y} – All Public Holiday Dates & Long Weekends",
@@ -181,13 +203,8 @@ def build_holidays():
         for y in (2026, 2027, 2028):
             h = next(x for x in HOL[y] if x["key"] == k)
             x = dt(h["date"]); wd = x.strftime("%A")
-            p = res({"k": "plan", "y": y, "l": 4})[0]
-            around = [b for b in p["breaks"] if NAMES[k] in b["holidays"]]
-            plan_txt = (f"<p>Book <strong>{around[0]['leave']} days</strong> of leave ({short(around[0]['leaveFrom'])} – {short(around[0]['leaveTo'])}) and get <strong>{around[0]['daysOff']} days off</strong> in a row ({short(around[0]['from'])} – {short(around[0]['to'])}).</p>") if around else ""
-            if not plan_txt and not h["weekend"]:
-                one = res({"k": "plan", "y": y, "l": 9})[0]
-                ar = [b for b in one["breaks"] if NAMES[k] in b["holidays"]]
-                if ar: plan_txt = f"<p>Book <strong>{ar[0]['leave']} days</strong> ({short(ar[0]['leaveFrom'])} – {short(ar[0]['leaveTo'])}) for <strong>{ar[0]['daysOff']} days off</strong> in a row.</p>"
+            around = {"breaks": res({"k": "around", "y": y, "h": k})[0]}
+            plan_txt = ("<p>The best days to book around it, for a Monday–Friday week:</p>" + plan_html(around) + good_friday_note(around, y)) if around["breaks"] else ""
             lw = "a long weekend 🏖️" if h["weekday"] in (1, 5) else ("at the weekend – see how the benefit works" if h["weekend"] else "midweek")
             body = f"""<p class="lead">{NAMES[k]} {y} is on <strong>{wd} {x.day} {x.strftime('%B')}</strong> – {lw}.</p>
 <p class="updated">Citizens Information · Checked {CHECKED}</p>
@@ -206,27 +223,29 @@ def build_holidays():
 LEAVES = list(range(1, 11)) + [12, 15, 20, 22, 25]
 def build_planner_pages():
     y = FOCUS
-    plans = res(*[{"k": "plan", "y": y, "l": l} for l in LEAVES])
+    plans = [both_styles(y, l) for l in LEAVES]
     rows = []
-    for l, p in zip(LEAVES, plans):
-        rows.append([f'<a href="annual-leave-{y}-{l}-days.html">{l} day{"s" if l > 1 else ""}</a>', str(p["used"]), f"<strong>{p['daysOff']}</strong>", f"{p['ratio']:.1f}×"])
-        body = f"""<p class="lead">Got {l} day{"s" if l > 1 else ""} of annual leave to use in {y}? Book these and you'll get <strong>{p['daysOff']} days off</strong> in total.</p>
+    for l, (p, plong) in zip(LEAVES, plans):
+        rows.append([f'<a href="annual-leave-{y}-{l}-days.html">{l} day{"s" if l > 1 else ""}</a>', f"<strong>{p['daysOff']}</strong>", str(plong["daysOff"])])
+        body = f"""<p class="lead">Got {l} day{"s" if l > 1 else ""} of annual leave to use in {y}? You can get up to <strong>{p['daysOff']} days off</strong> in total. Here are the exact dates.</p>
 <p class="updated">Bank holidays {y} · Monday–Friday week · Checked {CHECKED}</p>
 {key_facts([f"<strong>{p['used']} leave day{'s' if p['used'] != 1 else ''} → {p['daysOff']} days off</strong> – about {p['ratio']:.1f} days off for every day of leave.",
-            "Each break joins your leave to weekends and bank holidays.", "Ask early – your employer decides when leave is taken, and must consult you at least a month before."])}
-{plan_html(p)}
+            "Each break joins your leave to weekends and bank holidays.", f"Prefer it all together? {'One long break gives' if len(plong['breaks']) == 1 else 'Two long breaks give'} you {plong['daysOff']} days off." if plong["breaks"] != p["breaks"] else "The day before or after a bank holiday weekend is the best value.", "Ask early – your employer decides when leave is taken, and must consult you at least a month before."])}
+{styles_html(y, l, p, plong)}
 <div class="ad" data-slot="content"></div>
 <div class="cta"><h2>Work weekends or part-time?</h2><p>Set your own working days in the planner.</p><a class="btn" href="./?leave={l}#planner">Open the leave planner</a></div>
 <div class="chip-list">{"".join(f'<a href="annual-leave-{y}-{x}-days.html">{x} days</a>' for x in LEAVES if x != l)}</div>"""
-        app.page(f"annual-leave-{y}-{l}-days.html", f"{l} Days Annual Leave {y} → {p['daysOff']} Days Off – Best Dates to Book (Ireland)",
+        app.page(f"annual-leave-{y}-{l}-days.html", f"{days(l).title()} Annual Leave {y} → {p['daysOff']} Days Off – Best Dates to Book (Ireland)",
                  f"How to turn {l} day{'s' if l > 1 else ''} of annual leave into {p['daysOff']} days off in {y} using Irish bank holidays and weekends – exact dates to book.",
-                 body, active="Leave planner", crumbs=[("Bank holidays", "./"), ("Leave planner", "leave-planner-2027.html"), (f"{l} days", None)], h1=f"{l} days of leave → {p['daysOff']} days off in {y}",
+                 body, active="Leave planner", crumbs=[("Bank holidays", "./"), ("Leave planner", "leave-planner-2027.html"), (days(l), None)], h1=f"{days(l)} of leave → {p['daysOff']} days off in {y}",
                  sources=("ci", "ci_leave"), cross=CROSS, priority="0.6")
     body = f"""<p class="lead">How to get the most days off in {y} from your annual leave – using the bank holidays and weekends.</p>
 <p class="updated">Checked {CHECKED}</p>
-{key_facts(["The best value is leave next to a bank holiday weekend – 4 days around a Monday holiday gives you 9 days off.",
+{key_facts(["The best value is one day beside a bank holiday weekend: take the Friday before a Monday holiday and <strong>1 day of leave gives you 4 days off</strong>.",
+            "Want a full week? The 4 working days after a Monday holiday give you 9 days off.",
             f"In {y}, St Brigid's Day (Mon 1 Feb), Easter Monday (29 Mar) and the June, August and October Mondays are the easiest to stretch.", "Christmas {0} falls on a weekend, so the break between Christmas and New Year needs more leave than usual.".format(y)])}
-{table(["Leave", "Used", "Days off", "Value"], rows)}
+{table(["Leave", "Most days off (long weekends)", "One or two long breaks"], rows)}
+<p class="small muted">Monday–Friday week. Days off include the weekends and bank holidays in each break.</p>
 <div class="ad" data-slot="content"></div>
 <div class="cta"><h2>Your own plan</h2><p>Your leave, your working days.</p><a class="btn" href="./#planner">Open the planner</a></div>"""
     app.page("leave-planner-2027.html", f"Annual Leave Planner {y} Ireland – Turn Your Leave Into More Days Off",
@@ -234,13 +253,13 @@ def build_planner_pages():
              body, active="Leave planner", crumbs=[("Bank holidays", "./"), ("Leave planner", None)], h1=f"Annual leave planner {y}", sources=("ci", "ci_leave"), cross=CROSS, priority="0.9")
     for yy in (2027, 2028):
         lw = [h for h in HOL[yy] if h["weekday"] in (1, 5)]
-        body = f"""<p class="lead">Every long weekend in Ireland in {yy} – and how to turn each into a week off.</p>
+        body = f"""<p class="lead">Every long weekend in Ireland in {yy} – and how to make each one longer.</p>
 {table(["Long weekend", "Dates", "Holiday"], [[f'{short((dt(h["date"]) - datetime.timedelta(days=2 if h["weekday"] == 1 else 0)).isoformat())} – {short((dt(h["date"]) + datetime.timedelta(days=0 if h["weekday"] == 1 else 2)).isoformat())}', nice(h["date"]), h["name"]] for h in lw])}
-<p>Book the 4 working days after a Monday holiday (or before a Friday one) and you get 9 days off for 4 days of leave.</p>
+{lis(['<strong>1 day of leave → 4 days off:</strong> take the Friday before a Monday holiday, or the Monday after a Friday one.', '<strong>4 days of leave → 9 days off:</strong> take the 4 working days after a Monday holiday, or before a Friday one.'])}
 <div class="ad" data-slot="content"></div>
 <div class="cta"><h2>Plan it</h2><p>See the exact days to book.</p><a class="btn" href="./?year={yy}#planner">Open the planner</a></div>"""
         app.page(f"long-weekends-{yy}.html", f"Long Weekends Ireland {yy} – {len(lw)} Bank Holiday Weekends",
-                 f"All {len(lw)} long weekends in Ireland in {yy} from bank holidays on a Monday or Friday, and how to turn each into 9 days off with 4 days of leave.",
+                 f"All {len(lw)} long weekends in Ireland in {yy} from bank holidays on a Monday or Friday, and how to turn each into 4 days off with 1 day of leave, or 9 with 4.",
                  body, crumbs=[("Bank holidays", "./"), (f"Long weekends {yy}", None)], h1=f"Long weekends {yy}", sources=("ci",), cross=CROSS, priority="0.7")
 
 # ---------- School holidays ----------
