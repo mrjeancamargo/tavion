@@ -2,10 +2,10 @@
 Tick items (`- [x]`) when they are live. If the official handbook doesn't show a sign, or shows it under another name, correct or remove the line.
 
 ## Signs
-- [ ] No straight ahead (regulatory)
-- [ ] No overtaking (regulatory)
-- [ ] Clearway (regulatory, printed page 139)
-- [ ] Parking permitted (regulatory, printed page 139)
+- [x] No straight ahead (regulatory)
+- [x] No overtaking (regulatory)
+- [x] Clearway (regulatory, printed page 139)
+- [x] Parking permitted (regulatory, printed page 139)
 - [ ] Disc parking plate (regulatory, printed page 143)
 - [ ] Taxi rank (regulatory)
 - [ ] Maximum weight – safety (regulatory)

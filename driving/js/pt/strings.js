@@ -53,5 +53,9 @@ window.SIGN_PT = {
   narrows: ["Estreitamento à esquerda", "A via fica mais estreita do lado esquerdo. Observe o trânsito e ajuste sua posição."],
   narrowsboth: ["Estreitamento dos dois lados", "A via fica mais estreita dos dois lados. Reduza e cuidado com quem vem em sentido contrário."],
   slippery: ["Pista escorregadia", "A pista pode estar escorregadia. Reduza e evite frear, virar ou acelerar com força."],
-  height: ["Altura limitada", "Altura livre reduzida à frente, como em uma ponte. Veículos mais altos que o valor indicado não passam."]
+  height: ["Altura limitada", "Altura livre reduzida à frente, como em uma ponte. Veículos mais altos que o valor indicado não passam."],
+  nostraight: ["Proibido seguir em frente", "Você não pode seguir em frente depois desta placa. O manual oficial a chama de \"No entry\". Uma plaquinha abaixo pode liberar alguns veículos, como bondes (trams) ou ônibus."],
+  noovertaking: ["Proibido ultrapassar", "Você não pode ultrapassar, nem tentar, no trecho depois desta placa."],
+  clearway: ["Via livre (clearway)", "O trecho deve ficar livre para o trânsito nos horários da plaquinha. Nesse período é proibido parar ou estacionar, a não ser que você esteja parado na fila do trânsito."],
+  parkingpermitted: ["Estacionamento permitido", "Você só pode estacionar aqui nos horários indicados na plaquinha abaixo da placa. Em algumas áreas, também precisa de um cartão de estacionamento (parking disc)."]
 };

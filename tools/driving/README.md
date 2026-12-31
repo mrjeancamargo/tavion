@@ -9,7 +9,7 @@
 Official only: rsa.ie, theorytest.ie, ndls.ie, gov.ie, irishstatutebook.ie, citizensinformation.ie. All text and drawings are our own: never copy RSA text, RSA artwork or another site's questions.
 RSA Rules of the Road PDF (opens in the built-in browser; read it by screenshot, PDF page = printed page + 2). Change the `v=` value for each new page or the viewer will not move:
 https://www.rsa.ie/docs/default-source/road-safety/r1---rules-of-the-road/rotr-2022.pdf?v=a1#page=80&zoom=70
-Printed pages: regulatory signs 66, stop/yield 69, lane control 69, one-way 71, road markings 72, warning signs 75, information signs 78, motorway signs 79, traffic calming 82, bus signs 83, tram signs 85, railway crossings 88.
+Printed pages: regulatory signs 66, stop/yield 69, lane control 69, one-way 71, road markings 72, warning signs 75, information signs 78, motorway signs 79, traffic calming 82, bus signs 83, tram signs 85, railway crossings 88. Full picture lists of all signs: regulatory 219–223, warning 224–227, roadworks 228 onwards (quickest place to look; zoom=150 shows the detail).
 rsa.ie and citizensinformation.ie refuse the web-fetch agent; use the built-in browser for them.
 
 ## Translating questions (Brazilian Portuguese)
