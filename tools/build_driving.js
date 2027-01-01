@@ -132,7 +132,7 @@ for (const lang of ["en", "pt"]) {
   <h1>${T("Free Irish driver theory test practice", "Simulado grátis do teste teórico da Irlanda")}</h1>
   <p class="lead">${T("Sit a timed mock exam, practise by topic and revise the questions you got wrong. No sign-up: your progress stays on your own device.", "Faça simulados com tempo, treine por tema e revise as questões que errou. Sem cadastro: seu progresso fica só no seu aparelho.")}</p>
   <ul class="facts"><li>${T("Car &amp; motorbike: 40 questions · 45 min · pass 35", "Carro e moto: 40 questões · 45 min · mínimo 35")}</li><li>${T("Truck &amp; bus: 100 questions · 120 min · pass 74", "Caminhão e ônibus: 100 questões · 120 min · mínimo 74")}</li></ul>
-${pt ? `  <p class="small muted">Já traduzimos ${Object.keys(QPT).length} das ${QB.length} questões, e novas traduções entram todos os dias. As que faltam aparecem em inglês.</p>\n` : ""}
+${pt ? `  <p class="small muted">${Object.keys(QPT).length >= QB.length ? `Todas as ${QB.length} questões estão em português.` : `Já traduzimos ${Object.keys(QPT).length} das ${QB.length} questões, e novas traduções entram todos os dias. As que faltam aparecem em inglês.`}</p>\n` : ""}
   <div id="resume"></div>
   <div id="progress"></div>
 
