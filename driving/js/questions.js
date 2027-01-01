@@ -158,7 +158,7 @@
     { id: "s26", topic: "signs", tests: B, q: "What marks a zebra crossing?",
       o: ["Red lights and a push button", "Blue posts", "Flashing yellow beacons and black and white stripes", "Green stripes on the road"], a: 2,
       e: "Zebra crossings have flashing yellow beacons. You must yield to pedestrians who are on the crossing." },
-    { id: "s27", topic: "signs", tests: B, q: "What do black and white chevron boards on a bend tell you?",
+    { id: "s27", topic: "signs", tests: B, q: "What do yellow and black chevron boards on a bend tell you?",
       o: ["A lay-by is ahead", "There is a sharp change in the direction of the road", "A school is nearby", "A bus stop is ahead"], a: 1,
       e: "Chevrons show the direction and sharpness of a bend. Slow down before you reach it." },
     { id: "s28", topic: "signs", tests: B, q: "During the hours shown on the sign, which of these may normally use a with-flow bus lane?",
