@@ -18,7 +18,8 @@ Style: natural Brazilian Portuguese, "você", short sentences. Keep the Irish te
 Vocabulary: roundabout = rotatória, junction = cruzamento, dipped headlights = farol baixo, full beam = farol alto, indicator = seta, kerb = meio-fio, footpath = calçada, dual carriageway = pista dupla, trailer = reboque, tyre = pneu, lorry/truck = caminhão, bus = ônibus, penalty points = pontos (penalty points), overtake = ultrapassar, right of way = preferência.
 Ireland drives on the left: never "correct" left/right to Brazilian rules. If an English question looks wrong or out of date, do not translate it; report it.
 
-Held back, do not translate until the English is corrected or confirmed (checked 1 Jan 2027; they stay at the top of `--next`, so ask for that many more):
+Held back, do not translate until the English is corrected or confirmed (checked 1 Jan 2027; these are the only ones `--next` still lists):
+- bs17: wrong answer marked. Option 2 ("The queue at the bus stop") is set as correct; it should be option 1 (the painted line).
 - sg29 (red and white chevrons) and sg30–sg33 (road stud colours): not confirmed in the Rules of the Road or the regulations. Check the Traffic Signs Manual, chapter 7, section 7.10 for the studs.
 
 ## Adding a road sign
