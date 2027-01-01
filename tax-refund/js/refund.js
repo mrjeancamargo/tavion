@@ -6,8 +6,8 @@
  * Estimates are "up to" amounts: a credit can only give back Income Tax you actually paid that year.
  */
 (function (root) {
-  var YEARS = [2022, 2023, 2024, 2025, 2026];          // years you can still claim (four-year rule) as at late 2026
-  var DEADLINE = { year: 2022, date: "2026-12-31" };     // claims for 2022 must be made by 31 December 2026
+  var YEARS = [2023, 2024, 2025, 2026];                // years you can still claim (four-year rule) during 2027
+  var DEADLINE = { year: 2023, date: "2027-12-31" };     // claims for 2023 must be made by 31 December 2027
   var NEXT = 2027;
   var CREDITS = {
     personal:      { 2022: 1700, 2023: 1775, 2024: 1875, 2025: 2000, 2026: 2000, 2027: 2125 },
@@ -89,7 +89,7 @@
     if (o.wfhDays > 0 && o.wfhBills > 0) add("wfh", "Remote Working Relief", function (y) { return remoteWorking(y, o.wfhBills, o.wfhDays, (o.wfhAllowance || 0) * o.wfhDays, rate).refund; },
       "30% of electricity, heating and broadband for the days you worked from home.", "remote-working-relief.html");
     if (o.flatRate > 0) add("fre", "Flat-rate expenses for your job", function () { return r0(o.flatRate * rate); }, "A fixed allowance for your job's tools, uniform or fees.", "flat-rate-expenses.html");
-    if (o.tuitionFees > 0) add("tuition", "Third-level tuition fees", function (y) { return tuition(y, o.tuitionFees, o.tuitionPT, o.tuitionCourses); }, o.tuitionPT ? "20% of fees above €1,500 (2022–2025) or €1,175 (2026)." : "20% of fees above €3,000 (2022–2025) or €2,350 (2026).", "tuition-fees.html");
+    if (o.tuitionFees > 0) add("tuition", "Third-level tuition fees", function (y) { return tuition(y, o.tuitionFees, o.tuitionPT, o.tuitionCourses); }, o.tuitionPT ? "20% of fees above €1,500 (2023–2025) or €1,175 (2026)." : "20% of fees above €3,000 (2023–2025) or €2,350 (2026).", "tuition-fees.html");
     if (o.homeCarer && o.couple) add("homecarer", "Home Carer Tax Credit", function (y) { return homeCarer(y, o.carerIncome); }, "For a jointly assessed couple where one cares for a child, someone 65+ or someone incapacitated.", "home-carer-tax-credit.html");
     if (o.singleParent && !o.couple) add("spccc", "Single Person Child Carer Credit", function (y) { return CREDITS.spccc[y] || 0; }, "Only if you weren't already getting it.", "single-person-child-carer-credit.html");
     if (o.incapChild) add("incap", "Incapacitated Child Tax Credit", function (y) { return CREDITS.incapChild[y] || 0; }, "Per child with a permanent disability.", "incapacitated-child-tax-credit.html");

@@ -36,7 +36,7 @@
     var r = R.check(o);
     if (!r.items.length) { out.innerHTML = scroll ? '<div class="callout">Fill in at least one thing you pay for – rent, health, working from home or your job – to see an estimate.</div>' : ""; return r; }
     var h = '<div class="net-hero"><div class="tl">You could be owed up to</div><div class="amt">' + eur(r.total) + '</div><p>for ' + r.years[0] + '–' + r.years[r.years.length - 1] + (r.items.some(function (i) { return i.unknown; }) ? ", plus the items below we can't estimate" : "") + '</p></div>';
-    if (r.deadlineDays > 0) h += '<div class="callout warn">⏰ <strong>' + r.deadlineDays + ' days left</strong> to claim anything for 2022 (deadline 31 December 2026).</div>';
+    if (r.deadlineDays > 0 && r.deadlineDays <= 92) h += '<div class="callout warn">⏰ <strong>' + r.deadlineDays + ' days left</strong> to claim anything for ' + R.DEADLINE.year + ' (deadline 31 December ' + (R.DEADLINE.year + 4) + ').</div>';
     h += '<div class="table-wrap"><table><thead><tr><th>What you can claim</th><th class="num">Up to</th></tr></thead><tbody>' + r.items.map(function (i) {
       var years = i.byYear.length ? '<br><small class="muted">' + i.byYear.map(function (y) { return y.year + ": " + eur(y.amount); }).join(" · ") + "</small>" : "";
       var page = i.key === "fre" && o.jobPage ? o.jobPage : i.page;
