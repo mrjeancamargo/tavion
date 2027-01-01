@@ -19,8 +19,6 @@ Vocabulary: roundabout = rotatória, junction = cruzamento, dipped headlights = 
 Ireland drives on the left: never "correct" left/right to Brazilian rules. If an English question looks wrong or out of date, do not translate it; report it.
 
 Held back, do not translate until the English is corrected or confirmed (checked 1 Jan 2027; they stay at the top of `--next`, so ask for that many more):
-- sg26: wrong. Zig-zags at pedestrian crossings are white (S.I. 200/2024, reg. 46); yellow zig-zags are "School keep clear".
-- sg58: explanation wrong. The edge line (RRM 025) is a broken yellow line, and not on motorways (S.I. 200/2024, reg. 66).
 - sg29 (red and white chevrons) and sg30–sg33 (road stud colours): not confirmed in the Rules of the Road or the regulations. Check the Traffic Signs Manual, chapter 7, section 7.10 for the studs.
 
 ## Adding a road sign
