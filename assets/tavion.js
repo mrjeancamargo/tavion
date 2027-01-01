@@ -21,8 +21,10 @@ window.TAVION = {
   if (section === "index") section = "home";
 
   // ---- Consent Mode v2 ----
-  // EU/EEA/UK/Swiss visitors: nothing is stored until they accept in Google's consent
-  // banner (turn it on in AdSense > Privacy & messaging). Everyone else: allowed by default.
+  // EU/EEA/UK/Swiss visitors: nothing is stored until they accept. Our own banner (below) asks about
+  // Google Analytics only. Ads consent stays with Google's own message (AdSense > Privacy & messaging),
+  // which Google shows only once the site is approved; when it is active, our banner steps aside.
+  // Everyone else: allowed by default.
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
   window.gtag = gtag;
@@ -54,8 +56,75 @@ window.TAVION = {
   var UA = navigator.userAgent || "";
   var BOT = /\bbot\b|bot\/|adsbot|crawl|spider|slurp|facebookexternalhit|meta-externalagent|meta-externalfetcher|facebot|headless|lighthouse|pagespeed|preview|python|curl|wget|phantom|puppeteer|playwright/i.test(UA) || navigator.webdriver === true;
   var gaOn = false, queue = [];
+
+  // ---- Consent banner for analytics ----
+  // Shown to visitors whose clock is on European time. The answer is kept on their device for 6 months.
+  // Until they say yes, Google Analytics isn't loaded at all. "Cookie settings" in the footer reopens it.
+  var CK = "tavion_consent", pending = null, googleCmp = false, tz = "";
+  try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {}
+  var ASK = !tz || /^(Europe\/|Atlantic\/(Reykjavik|Canary|Madeira|Azores|Faroe|Faeroe)|Asia\/(Nicosia|Famagusta)|Africa\/Ceuta|Arctic\/|GB|Eire|Portugal|Iceland|Poland|WET|CET|MET|EET)/.test(tz);
+  function choice() {
+    try { var c = JSON.parse(localStorage.getItem(CK)); return c && Date.now() - c.t < 182 * 864e5 ? c.v : null; } catch (e) { return null; }
+  }
+  function choose(v) {
+    try { localStorage.setItem(CK, JSON.stringify({ v: v, t: Date.now() })); } catch (e) {}
+    if (v === "granted") {
+      window["ga-disable-" + CFG.gaId] = false;
+      gtag("consent", "update", { analytics_storage: "granted" });
+      startGA(pending || "consent");
+    } else {
+      queue = [];
+      gtag("consent", "update", { analytics_storage: "denied" });
+      window["ga-disable-" + CFG.gaId] = true;
+      document.cookie.split(";").forEach(function (c) {
+        var n = c.split("=")[0].trim();
+        if (/^_ga/.test(n)) ["", "; domain=" + location.hostname, "; domain=." + location.hostname.replace(/^www\./, "")].forEach(function (d) { document.cookie = n + "=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/" + d; });
+      });
+    }
+  }
+  function askConsent(forced) {
+    if (document.querySelector(".tv-consent")) return;
+    if (!forced && (choice() || googleCmp)) return;
+    var pt = /^pt/i.test(document.documentElement.lang || "");
+    var s = document.createElement("style");
+    s.textContent = ".tv-consent{position:fixed;left:12px;right:12px;bottom:12px;z-index:10000;max-width:560px;margin:0 auto;box-sizing:border-box;background:#fff;color:#15202b;border:1px solid #c5ced8;border-radius:16px;padding:14px 16px;" +
+      "box-shadow:0 10px 30px rgba(0,0,0,.3);font:15px/1.45 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;text-align:left}.tv-consent p{margin:0 0 12px;color:#15202b;font-size:15px}.tv-consent a{color:#0369a1;text-decoration:underline}" +
+      ".tv-consent div{display:flex;gap:10px}.tv-consent button{flex:1;min-height:44px;margin:0;font:inherit;font-weight:700;border-radius:10px;border:2px solid #0369a1;background:#0369a1;color:#fff;cursor:pointer}" +
+      ".tv-consent button:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}body:has(.tv-consent) .tv-inst{display:none}";
+    var b = document.createElement("section");
+    b.className = "tv-consent"; b.setAttribute("role", "region"); b.setAttribute("aria-label", "Cookies");
+    var privacy = section === "driving" ? (pt ? "/driving/pt/privacy.html" : "/driving/privacy.html") : "/privacy.html";
+    b.innerHTML = "<p>" + (pt ? "Podemos usar cookies do Google Analytics para contar visitas e ver quais páginas ajudam? O site funciona igual se você recusar." : "Can we use Google Analytics cookies to count visits and see which pages help? The site works the same if you say no.") +
+      ' <a href="' + privacy + '">' + (pt ? "Saiba mais" : "Learn more") + "</a></p><div><button type=\"button\" data-v=\"denied\">" + (pt ? "Recusar" : "Decline") + "</button><button type=\"button\" data-v=\"granted\">" + (pt ? "Aceitar" : "Accept") + "</button></div>";
+    b.addEventListener("click", function (e) {
+      var v = e.target.getAttribute && e.target.getAttribute("data-v");
+      if (v) { b.remove(); s.remove(); choose(v); }
+    });
+    document.head.appendChild(s); document.body.appendChild(b);
+  }
+  if (CFG.gaId && !CFG.gtmId && !BOT && ASK) {
+    document.addEventListener("DOMContentLoaded", function () {
+      // Google's own message takes over when it is really on screen or already answered.
+      var n = 0, look = setInterval(function () {
+        var ui = document.querySelector(".fc-consent-root");
+        if (ui) { googleCmp = true; var o = document.querySelector(".tv-consent"); if (o) o.remove(); if (pending) startGA(pending); }
+        if (googleCmp || ++n > 20) clearInterval(look);
+      }, 500);
+      if (!choice()) setTimeout(function () { askConsent(false); }, 1500);
+      var foot = document.querySelectorAll("footer"); foot = foot[foot.length - 1];
+      if (foot) {
+        var a = document.createElement("button"); a.type = "button";
+        a.textContent = /^pt/i.test(document.documentElement.lang || "") ? "Configurar cookies" : "Cookie settings";
+        a.style.cssText = "display:block;margin:10px auto 0;padding:8px;background:none;border:0;color:inherit;font:inherit;font-size:14px;text-decoration:underline;cursor:pointer";
+        a.addEventListener("click", function () { askConsent(true); });
+        foot.appendChild(a);
+      }
+    });
+  }
   function startGA(why) {
     if (gaOn || BOT || !CFG.gaId || CFG.gtmId) return;
+    if (ASK && choice() !== "granted" && !googleCmp) { pending = why; return; }   // wait for a yes
+    if (ASK && choice() === "granted") gtag("consent", "update", { analytics_storage: "granted" });
     gaOn = true;
     load("https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(CFG.gaId));
     gtag("js", new Date());
