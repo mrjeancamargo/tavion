@@ -9,6 +9,8 @@ const read = f => fs.readFileSync(f, "utf8");
 const list = d => fs.readdirSync(path.join(OUT, d)).filter(f => f.endsWith(".js"));
 const ORDER = ["rules", "signs", "risk", "safe", "vulnerable", "control", "moto", "tractor", "truck", "bus", "heavy"];
 const BANK = ["js/config.js", "js/questions.js", "js/signs-more.js", ...ORDER.map(f => `js/q/${f}.js`)];
+// The driving test Facebook group, linked in the footer of every page of this app. Empty = no link. Never use another Tavion group here.
+const FB_GROUP = "";
 const PTQ = list("js/pt/q").map(f => "js/pt/q/" + f), PTJS = ["js/pt/strings.js", ...PTQ];
 
 // ---------- Load the content ----------
@@ -96,7 +98,7 @@ ${o.body(T, up).trim()}
 </main>
 <footer><div class="wrap">
   <p>${T("Practice questions written to help you learn the Rules of the Road. This site is independent and is not affiliated with the Road Safety Authority (RSA) or the official Driver Theory Test. Always check the current", "Questões de treino para ajudar você a aprender as regras de trânsito da Irlanda. Este site é independente e não tem ligação com a Road Safety Authority (RSA) nem com o teste teórico oficial. Sempre confira a versão atual das")} <a href="https://www.rsa.ie/road-safety/education/rules-of-the-road" rel="noopener">Rules of the Road</a>.</p>
-  <p><a href="privacy.html">${T("Privacy &amp; cookies", "Privacidade e cookies")}</a><span class="site-link"> · <a href="https://www.facebook.com/groups/1654910890013938" target="_blank" rel="noopener" data-track="community_click" data-label="fb_group_footer">👥 ${T("Facebook community", "Comunidade no Facebook")}</a> · <a href="${up}../about.html">${T("About", "Sobre")}</a> · <a href="${up}../contact.html">${T("Contact", "Contato")}</a> · <a href="${up}../editorial-policy.html">${T("Editorial policy", "Política editorial")}</a> · <a href="${up}../apps/" data-track="apps_click" data-label="driving_footer">${T("More free apps from Tavion", "Mais apps grátis da Tavion")}</a></span></p>
+  <p><a href="privacy.html">${T("Privacy &amp; cookies", "Privacidade e cookies")}</a><span class="site-link">${FB_GROUP ? ` · <a href="${FB_GROUP}" target="_blank" rel="noopener" data-track="community_click" data-label="fb_group_footer">👥 ${T("Driving test Facebook group", "Grupo da prova de direção no Facebook")}</a>` : ""} · <a href="${up}../about.html">${T("About", "Sobre")}</a> · <a href="${up}../contact.html">${T("Contact", "Contato")}</a> · <a href="${up}../editorial-policy.html">${T("Editorial policy", "Política editorial")}</a> · <a href="${up}../apps/" data-track="apps_click" data-label="driving_footer">${T("More free apps from Tavion", "Mais apps grátis da Tavion")}</a></span></p>
 </div></footer>
 ${data.map(f => `<script src="${up}${f}"></script>`).join("\n")}
 </body>
@@ -231,7 +233,7 @@ ${pt ? '    <p style="margin:16px 0 0"><strong>No teste oficial:</strong> o test
     description: TT("Learn Irish road signs and their meanings for the driver theory test: stop, yield, speed limits, mandatory and warning signs. Quiz yourself, then practise sign questions free.", "Aprenda as placas de trânsito da Irlanda em português: pare, dê a preferência, limites de velocidade, obrigação e advertência. Com modo quiz e questões grátis."),
     body: T => `
   <h1>${T("Irish road signs and their meanings", "Placas de trânsito da Irlanda e seus significados")}</h1>
-  <p class="lead">${T(`${SIGN_INFO.length} signs you can meet in the theory test, with more added regularly. Turn on quiz mode to hide the meanings and test yourself, then practise real sign questions.`, `${SIGN_INFO.length} placas que podem cair no teste teórico, e sempre entram mais. Ligue o modo quiz para esconder os significados e testar você mesmo, depois treine com questões.`)}</p>
+  <p class="lead">${T(`${SIGN_INFO.length} Irish road signs, from the orders in red circles to roadworks and motorway signs. Turn on quiz mode to hide the meanings and test yourself, then practise real sign questions.`, `${SIGN_INFO.length} placas da Irlanda, das ordens em círculos vermelhos às placas de obras e de autoestrada. Ligue o modo quiz para esconder os significados e testar você mesmo, depois treine com questões.`)}</p>
   <div class="sign-tools">
     <label class="toggle"><input type="checkbox" id="quiz"> ${T("Quiz mode – hide meanings", "Modo quiz – esconder significados")}</label>
     <div class="chips" id="chips"><button type="button" class="chip on" data-f="all">${T("All", "Todas")}</button>${live.map(g => `<button type="button" class="chip" data-f="${g[0]}">${T(g[5], g[6])}</button>`).join("")}</div>
