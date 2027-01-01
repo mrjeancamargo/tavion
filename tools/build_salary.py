@@ -129,7 +129,7 @@ def key_facts(items):
 # ---------------------------------------------------------------- engagement: next step + quick checks
 import sys as _sys
 _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from sitekit import engage, quick_check
+from sitekit import engage, quick_check, NOINDEX
 CTY = ["carlow", "cavan", "clare", "cork", "donegal", "dublin", "galway", "kerry", "kildare", "kilkenny", "laois", "leitrim", "limerick", "longford", "louth", "mayo",
        "meath", "monaghan", "offaly", "roscommon", "sligo", "tipperary", "waterford", "westmeath", "wexford", "wicklow"]
 def _cty(slug):
@@ -184,7 +184,7 @@ def page(filename, title, desc, body, active=None, jsonld=(), crumbs=None, slot=
 <script src="/assets/tavion.js"></script>
 <title>{title}</title>
 <meta name="description" content="{desc}">
-<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="robots" content="{'noindex, follow' if 'salary/' + filename in NOINDEX else 'index, follow, max-snippet:-1, max-image-preview:large'}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tavion">
@@ -772,6 +772,7 @@ def build_og():
 
 # ---------------------------------------------------------------- site-wide files (sitemap, llms.txt)
 def update_sitemap(files):
+    files = [f for f in files if 'salary/' + f[0] not in NOINDEX]
     path = os.path.join(REPO, "sitemap.xml")
     with open(path, encoding="utf-8") as f:
         xml = f.read()
