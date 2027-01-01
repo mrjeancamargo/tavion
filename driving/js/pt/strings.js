@@ -57,5 +57,9 @@ window.SIGN_PT = {
   nostraight: ["Proibido seguir em frente", "Você não pode seguir em frente depois desta placa. O manual oficial a chama de \"No entry\". Uma plaquinha abaixo pode liberar alguns veículos, como bondes (trams) ou ônibus."],
   noovertaking: ["Proibido ultrapassar", "Você não pode ultrapassar, nem tentar, no trecho depois desta placa."],
   clearway: ["Via livre (clearway)", "O trecho deve ficar livre para o trânsito nos horários da plaquinha. Nesse período é proibido parar ou estacionar, a não ser que você esteja parado na fila do trânsito."],
-  parkingpermitted: ["Estacionamento permitido", "Você só pode estacionar aqui nos horários indicados na plaquinha abaixo da placa. Em algumas áreas, também precisa de um cartão de estacionamento (parking disc)."]
+  parkingpermitted: ["Estacionamento permitido", "Você só pode estacionar aqui nos horários indicados na plaquinha abaixo da placa. Em algumas áreas, também precisa de um cartão de estacionamento (parking disc)."],
+  discparking: ["Estacionamento com cartão (disc parking)", "Para estacionar aqui nos dias e horários indicados, você precisa de um cartão de estacionamento (parking disc) e deve sair até o fim do tempo permitido. Não estacione de novo na mesma rua menos de uma hora depois de sair."],
+  taxirank: ["Ponto de táxi", "Este espaço é para táxis que esperam passageiros. Não estacione aqui com outro veículo."],
+  maxweight: ["Peso bruto máximo", "Veículos com peso bruto acima do valor indicado não podem passar desta placa. Peso bruto é o peso do veículo junto com a carga. O manual oficial a classifica como placa de gestão do trânsito."],
+  nolargevehicles: ["Entrada proibida para veículos grandes", "Veículos grandes acima do peso indicado não podem entrar nesta via. A faixa vermelha sobre o caminhão indica que a entrada é proibida para eles."]
 };
