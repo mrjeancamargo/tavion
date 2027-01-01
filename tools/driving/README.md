@@ -18,6 +18,11 @@ Style: natural Brazilian Portuguese, "você", short sentences. Keep the Irish te
 Vocabulary: roundabout = rotatória, junction = cruzamento, dipped headlights = farol baixo, full beam = farol alto, indicator = seta, kerb = meio-fio, footpath = calçada, dual carriageway = pista dupla, trailer = reboque, tyre = pneu, lorry/truck = caminhão, bus = ônibus, penalty points = pontos (penalty points), overtake = ultrapassar, right of way = preferência.
 Ireland drives on the left: never "correct" left/right to Brazilian rules. If an English question looks wrong or out of date, do not translate it; report it.
 
+Held back, do not translate until the English is corrected or confirmed (checked 1 Jan 2027; they stay at the top of `--next`, so ask for that many more):
+- sg26: wrong. Zig-zags at pedestrian crossings are white (S.I. 200/2024, reg. 46); yellow zig-zags are "School keep clear".
+- sg58: explanation wrong. The edge line (RRM 025) is a broken yellow line, and not on motorways (S.I. 200/2024, reg. 66).
+- sg29 (red and white chevrons) and sg30–sg33 (road stud colours): not confirmed in the Rules of the Road or the regulations. Check the Traffic Signs Manual, chapter 7, section 7.10 for the studs.
+
 ## Adding a road sign
 1. Look at the sign in the Rules of the Road PDF (shape, colours, symbol) and what it means.
 2. driving/js/signs-more.js: `add("key", "type", "Name", "Meaning.", art)`. Types: regulatory, speed, mandatory, warning, roadworks, info, special. Draw a simplified version with the helpers `ring`, `diamond`, `svg` and `speed` (see how driving/js/questions.js uses them); viewBox is 0 0 100 100. Roadworks signs are orange, information signs are rectangles.
