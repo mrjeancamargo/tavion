@@ -72,7 +72,7 @@ Tick items (`- [x]`) when they are live. If the official handbook doesn't show a
 All sign pages of the 2022 handbook (printed pages 219-234) are covered since 1 Jan 2027. Left out: the 40 km/h sign (the handbook does not show it) and duplicates of a sign that is already there.
 
 ## Guides
-- [ ] find-an-instructor: How to choose a driving instructor: check they are on the RSA's approved register (link to the RSA's own search, https://www.rsa.ie/services/learner-drivers/find-driving-instructor), what to ask before paying, how the 12 EDT sessions and the logbook work, signs of a bad deal, changing instructor. Do not list or name any instructors, and give prices only if an official source publishes them. The Portuguese version adds how to ask for lessons in Portuguese
+- [x] find-an-instructor: How to choose a driving instructor: check they are on the RSA's approved register (link to the RSA's own search, https://www.rsa.ie/services/learner-drivers/driving-lessons/find-an-instructor/approved-driving-instructor), what to ask before paying, how the 12 EDT sessions and the logbook work, signs of a bad deal, changing instructor. Do not list or name any instructors, and give prices only if an official source publishes them. The Portuguese version adds how to ask for lessons in Portuguese
 - [ ] driving-test-fails: Why people fail the driving test, heading by heading, with how to fix each fault (RSA Marking Guidelines; RSA pass-rate statistics if published)
 - [ ] learner-permit: How to get a first learner permit, step by step (NDLS: documents, eyesight and medical reports, PPS, fee, how long it takes)
 - [ ] essential-driver-training: The 12 EDT sessions one by one, who can teach them, the logbook, the 7-year reset
