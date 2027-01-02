@@ -116,6 +116,14 @@
   "DK727": {
    "checked": "2026-12-28",
    "why": "HTTP 403 from the CAO link"
+  },
+  "DB502": {
+   "checked": "2027-01-02",
+   "why": "the college page only covers DB500, not this course"
+  },
+  "DB503": {
+   "checked": "2027-01-02",
+   "why": "the college page only covers DB500, not this course"
   }
  },
  "colleges_blocked": {
