@@ -363,7 +363,7 @@
   <url><loc>https://tavion.ie/cao/db566-social-science-dbs.html</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/db567-film-and-creative-media-dbs.html</loc><lastmod>2027-01-02</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/db568-law-dbs.html</loc><lastmod>2027-01-01</lastmod><priority>0.6</priority></url>
-  <url><loc>https://tavion.ie/cao/db569-business-psychology-dbs.html</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/db569-business-psychology-dbs.html</loc><lastmod>2027-01-02</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc001-education-in-early-childhood-dcu.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc002-education-primary-teaching-dcu.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/dc003-education-primary-teaching-gaeltacht-applicants-dcu.html</loc><lastmod>2026-12-23</lastmod><priority>0.6</priority></url>
@@ -1761,4 +1761,8 @@
   <url><loc>https://tavion.ie/cao/tr173-classical-civilisation-history-of-art-and-architecture-trinity.html</loc><lastmod>2027-01-02</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tr188-computer-science-business-studies-trinity.html</loc><lastmod>2027-01-02</lastmod><priority>0.6</priority></url>
   <url><loc>https://tavion.ie/cao/tr197-economics-computer-science-trinity.html</loc><lastmod>2027-01-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/tr231-classical-languages-history-of-art-and-architecture-trinity.html</loc><lastmod>2027-01-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/tr240-computer-science-geography-trinity.html</loc><lastmod>2027-01-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/tr241-computer-science-linguistics-trinity.html</loc><lastmod>2027-01-02</lastmod><priority>0.6</priority></url>
+  <url><loc>https://tavion.ie/cao/tr263-english-studies-history-of-art-and-architecture-trinity.html</loc><lastmod>2027-01-02</lastmod><priority>0.6</priority></url>
 </urlset>
